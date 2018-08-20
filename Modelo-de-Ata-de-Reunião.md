@@ -27,12 +27,12 @@ Horário de término:
 |2| | |
 |3| | |
 
-## Ações
-|Item|Descrição|Responsável|Data Limite|
-|----|---------|-----------|-----------|
-|1| | | |
-|2| | | |
-|3| | | |
+## Definição
+|Item|Descrição da definição|
+|----|---------|
+|1| |
+|2| |
+|3| |
 
 ## Próxima Reunião
 |Local|Data|Hora|
