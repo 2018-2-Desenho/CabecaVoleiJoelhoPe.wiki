@@ -1,4 +1,4 @@
-Imagem
+﻿Imagem
 
 <p align="justify">Bem vindos a Wiki do <i>TítuloDoJogo</i>! É um jogo <i>descrição do jogo</i> desenvolvido para a matéria de Desenho de Software da Universidade de Brasília(UnB) campus Gama(FGA).</p>
 
@@ -11,6 +11,6 @@ Imagem
 |<img src="https://avatars3.githubusercontent.com/u/23086119?s=400&v=4" width="100" height="100">|Lucas Penido||
 |<img src="https://avatars2.githubusercontent.com/u/19879482?s=400&v=4" width="100" height="100">|Lucas Pereira||
 |<img src="https://avatars1.githubusercontent.com/u/23382026?s=400&v=4" width="100" height="100">|Lucas Siqueira|lucassiqzro@gmail.com|[lucassiqz](https://github.com/lucassiqz)
-|<img src="https://avatars2.githubusercontent.com/u/23237939?s=400&v=4" width="100" height="100">|Paulo Vitor||
+|<img src="https://avatars2.githubusercontent.com/u/23237939?s=400&v=4" width="100" height="100">|Paulo Victor|pv.paulovictor.vp@gmail.com|[Poulvilho](https://github.com/Poulvilho)|
 |<img src="https://avatars2.githubusercontent.com/u/26505480?s=400&v=4" width="100" height="100">|Thiago Ferreira|
 
