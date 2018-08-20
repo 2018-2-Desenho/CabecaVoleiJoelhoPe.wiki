@@ -12,5 +12,5 @@
 |<img src="https://avatars2.githubusercontent.com/u/19879482?s=400&v=4" width="100" height="100">|Lucas Pereira||
 |<img src="https://avatars1.githubusercontent.com/u/23382026?s=400&v=4" width="100" height="100">|Lucas Siqueira|lucassiqzro@gmail.com|[lucassiqz](https://github.com/lucassiqz)
 |<img src="https://avatars2.githubusercontent.com/u/23237939?s=400&v=4" width="100" height="100">|Paulo Victor|pv.paulovictor.vp@gmail.com|[Poulvilho](https://github.com/Poulvilho)|
-|<img src="https://avatars2.githubusercontent.com/u/26505480?s=400&v=4" width="100" height="100">|Thiago Ferreira|
+|<img src="https://avatars2.githubusercontent.com/u/26505480?s=400&v=4" width="100" height="100">|Thiago Ferreira|thiagoiferreira@outlook.com| [thiagoiferreira](https://github.com/thiagoiferreira)
 
