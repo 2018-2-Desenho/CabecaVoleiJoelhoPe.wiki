@@ -1,6 +1,6 @@
 ﻿Imagem
 
-<p align="justify">Bem vindos a Wiki do <i>TítuloDoJogo</i>! É um jogo <i>descrição do jogo</i> desenvolvido para a matéria de Desenho de Software da Universidade de Brasília(UnB) campus Gama(FGA).</p>
+<p align="justify">Bem vindos a Wiki do <i>TítuloDoJogo</i>! É um jogo <i>descrição do jogo</i> desenvolvido para a matéria de Arquitetura e Desenho de Software da Universidade de Brasília(UnB) campus Gama(FGA).</p>
 
 ### Equipe
 ||Nome|Email|Github
