@@ -8,7 +8,7 @@ ___
 
 #### Dinâmica I
 - [[:question: 5W2H | 5W2H]]
-- [:books: Léxicos](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico)
+- [[:books: Léxicos | Léxico]]
 
 ___
 #### Dinâmica II
