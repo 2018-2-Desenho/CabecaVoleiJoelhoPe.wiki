@@ -2,7 +2,7 @@
 
 ___
 
-- [[:video_game: Game Design Document | GameDesignDocument]]
+- [[:video_game:  Game Design Document | GameDesignDocument]]
 
 ___
 
