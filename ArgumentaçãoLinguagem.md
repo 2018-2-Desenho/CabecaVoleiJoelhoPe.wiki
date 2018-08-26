@@ -7,7 +7,7 @@ ___
 # Argumentação para Linguagem
 
 ## Introdução
-<p align="justify">A argumentação foi feita durante a [[reunião do dia 23| Reunião-20-08]] para decidir a linguagem que será utilizada para a matéria. Os integrantes que participaram da matéria<p>
+<p align="justify">A argumentação foi feita durante a [[reunião do dia 23| Reunião-23-08]] para decidir a linguagem que será utilizada para a matéria. Os integrantes que participaram da matéria<p>
 
 ## Argumentação 
 
