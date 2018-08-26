@@ -2,7 +2,7 @@
 
 ___
 
-- [[Game Design Document | GameDesignDocument]]
+- [[:video_game: Game Design Document | GameDesignDocument]]
 
 ___
 
@@ -26,13 +26,15 @@ ___
 #### Iniciativas Extras
 
 ___
+##### Documentos
+- [[:speech_balloon: Argumentação | Argumentação]]
+
+___
 ##### Modelos
 - [[:book: Modelo de Ata de Reunião | Modelo de Ata de Reunião ]]
 
 ___
 ##### Reuniões
-- [[Reunião 20/08 | Reunião 20 08]]
+- [[:clipboard: Reunião 20/08 | Reunião 20 08]]
 
 ___
-##### Documentos
-- [[:speech_balloon: Argumentação | Argumentação]]
