@@ -36,5 +36,6 @@ ___
 ___
 ##### Reuniões
 - [[:clipboard: Reunião 20/08 | Reunião 20 08]]
+- [[:clipboard: Reunião 23/08 | Reunião 23 08]]
 
 ___
