@@ -29,8 +29,8 @@ Horário de término: 23:45
 ## Definição
 |Item|Descrição da definição|
 |----|---------|
-|1| O slide da apresentação foi montado e as falas foram dividas entre os membros do grupo.|
-|2| Houve bastante discussão, mas pouco foi definido a respeito do jogo. Ficou marcada, para o dia seguinte, uma reunião presencial na faculdade a fim de definir mais detalhes acerca do jogo.|
+|1|<p style="text-align: justify;"> O slide da apresentação foi montado e as falas foram dividas entre os membros do grupo.|
+|2|<p style="text-align: justify;"> Houve bastante discussão, mas pouco foi definido a respeito do jogo. Ficou marcada, para o dia seguinte, uma reunião presencial na faculdade a fim de definir mais detalhes acerca do jogo.|
 
 
 ## Próxima Reunião
