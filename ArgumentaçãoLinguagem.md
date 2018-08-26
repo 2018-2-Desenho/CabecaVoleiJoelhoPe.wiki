@@ -11,7 +11,7 @@ ___
 
 ## Argumentação 
 
-![Linguagem](img/argumentacao/argumentacaoLinguagem.jpg)
+![Linguagem](/img/argumetacao/argumentacaoLinguagem.jpg)
 
  * p1: Usar Java como linguagem 
  * p2: Java tem bibliotecas para jogos.
