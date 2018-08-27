@@ -13,28 +13,28 @@ Data|Autor(es)|Descrição|Versão
 **Classificação**| - O que é o símbolo <br />
 **Impacto**|- Mostrar o termo sendo usado no domínio <br /> - Ocorrências do símbolo na aplicação <br /> - Descreve efeito/uso/ocorrência do símbolo na aplicação ou do efeito de algo na aplicação sobre o símbolo (conotação).
 
-### Powers
+### 1. Powers
 **Sinônimo**| Poderes, especiais.
 :--:|:--
-**Noção**| - É uma habilidade especial habilitada no jogo <br />
-**Classificação**| - Estado <br />
-**Impacto**|- Ao habilitar um power o jogador leva vantagem no jogo <br /> - O power pode dificultar o ponto para o adversário <br />
+**Noção**| É uma habilidade especial habilitada no jogo <br />
+**Classificação**| Objeto <br />
+**Impacto**| Ao habilitar um power o jogador leva vantagem no jogo <br /> - O power pode dificultar o ponto para o adversário <br />
 
-### Bot
+### 2. Bot
 **Sinônimo**| Robo, Computador, IA |
 :--:|:--
 **Noção**| Inteligência programada para jogar o jogo |
 **Classificação**| Objeto |
 **Impacto**| O jogo singleplayer consiste em jogar contra o Bot |
 
-### Revanche
+### 3. Revanche
 **Sinônimo**| Rematch|
 :--:|:--
 **Noção**| Jogar novamente uma partida |
 **Classificação**| Objeto |
 **Impacto**| Depois de derrotado, o jogador quis uma revanche |
 
-### Versus
+### 4. Versus
 **Sinônimo**| Multiplayer |
 :--:|:--
 **Noção**| Modo de jogo com mais de um jogador humano |
