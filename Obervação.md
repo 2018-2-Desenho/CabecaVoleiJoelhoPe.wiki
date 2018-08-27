@@ -2,7 +2,7 @@
 | Data | Versão | Descrição | Autor |
 |-|-|-|-|
 | 26/08/2018 | 0.1 | Criação do documento | Lucas Siqueira e Lucas Pereira |
-| 26/08/2018 | 0.1 | Observação sports heads - volleyball | Lucas Siqueira e Lucas Pereira |
+| 26/08/2018 | 0.2 | Observação sports heads - volleyball | Lucas Siqueira e Lucas Pereira |
 
 ## Sumário
 
