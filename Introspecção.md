@@ -8,7 +8,7 @@
 
 ## Aspectos levantados
 
- - **(1)** Gostaria de ter menus intuitivos.
+- **(1)** Gostaria de ter menus intuitivos.
 - **(2)** Gostaria de poder jogar com amigos.
 - **(3)** Gostaria de um jogo de fácil aprendizado.
 - **(4)** Gostaria de poder jogar sozinho.
@@ -23,7 +23,7 @@
 
 ## Referências
 
-[1]PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. EUA: Project Management Institute, 2013.
+- [1]PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. EUA: Project Management Institute, 2013.
 
 
 > Written with [StackEdit](https://stackedit.io/).
