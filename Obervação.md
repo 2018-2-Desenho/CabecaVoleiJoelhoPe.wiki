@@ -2,7 +2,8 @@
 | Data | Versão | Descrição | Autor |
 |-|-|-|-|
 | 26/08/2018 | 0.1 | Criação do documento | Lucas Siqueira e Lucas Pereira |
-| 26/08/2018 | 0.2 | Observação sports heads - volleyball | Lucas Siqueira e Lucas Pereira |
+| 26/08/2018 | 0.2 | Observação Sports Heads - Volleyball | Lucas Siqueira e Lucas Pereira |
+| 26/08/2018 | 0.3 | Observação Crab Ball | Lucas Siqueira e Lucas Pereira |
 
 ## Sumário
 
@@ -14,9 +15,10 @@
 ## 1. Introdução
 
    A observação é uma técnica de elicitação que possibilita observar as tarefas sendo executadas pelos interessados sem interferir no ambiente [1], como o nosso contexto trata-se de um jogo ainda não implementado, utilizamos da observação participativa para levantar requisitos a partir de jogos já existentes que implementam uma ideia de jogo semelhante a desejada.
-* Jogos utilizados na observação:
-1. Sports Heads [2].
-2. Crab Ball [3].
+
+Jogos utilizados na observação:
+- Sports Heads [2].
+- Crab Ball [3].
 
 ## 2. Sports Heads - Volleyball:
 
@@ -57,6 +59,30 @@ O usuário jogando:
 * Ao deixar a bola cair o ponto é computado e é iniciado outro ponto.
 * Ao fazer 7 pontos a partida é encerrada.
 
-## 3. Craby ball
+## 3. Crab ball
+
+O usuário ao abrir o jogo tem a seguinte opção:
+- Play Now ou jogar agora em tradução livre.
+- O jogo é inicializado.
+
+O usuário jogando:
+- A bola é jogada inicialmente na direção do Crab controlado pela CPU.
+- São exibidos na tela os comandos de controle do seu Crab.
+- São exibidas na tela bolas que representam a quantidade de pontos que você pode levar para se manter vivo no jogo.
+- É exibido seu seu score logo acima da parede que separa o campo.
+- São exibidos indicadores que sinalizam qual é o seu Crab e qual Crab está sendo controlado pela CPU.
+- Ao acabarem as bolas que representam suas chances restantes no jogo, a partida é encerrada.
+
+Após o encerramento da partida o usuário tem a seguinte opção:
+- Play again ou jogar novamente em tradução livre.
+- O jogo é inicializado.
+
+## 4. Conclusão
+
+Ao jogar os dois jogos chegamos a conclusão que o Sports Heads - Volleyball[2] se aproxima do que queremos em relação a menus, opções, regras e questões relacionadas à interação do usuário com o jogo, no entanto deixa bastante a desejar na questão de jogabilidade, pois apresenta uma jogabilidade complicada, que acaba comprometendo a diversão que o jogo deveria proporcionar. Já o Crab Ball[3] ao nosso ver é bastante ruim em relação a menus, opções, regras e interação com o usuário, mas possui uma jogabilidade mais ajustada proporcionando mais diversão e imersão ao jogador. Tendo em vista os pontos positivos e negativos citados acima ganhamos uma boa base para realização de uma introspecção.
 
 ## 4. Referências
+
+- [1] Slid requisitos aula 07- Professores: Milene Serrano e Maurício Serrano
+- [2] http://www.clickjogos.com.br/jogos/sports-heads-volleyball/
+- [3] http://www.clickjogos.com.br/Jogos-online/Esportes/Crab-Ball/
