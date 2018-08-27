@@ -1,4 +1,3 @@
-# Introspecção
 ## Histórico de revisão
 | Data | Versão | Descrição | Autor |
 |-|-|-|-|
