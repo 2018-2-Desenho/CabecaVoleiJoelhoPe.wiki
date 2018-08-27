@@ -3,6 +3,7 @@ Data|Autor(es)|Descrição|Versão
 :--:|:--:|:--:|:--:
 20/08/2018|<img src="https://avatars3.githubusercontent.com/u/30664415?s=460&v=4" width="45" height="45"/> [Gabriela Moraes](https://github.com/gabrielademoraes)| Iniciando documento |0.1
 27/08/2018| Lucas Siqueira| Adicionando powers aos lexicos |0.2
+27/08/2018| Thiago Ferreira| Adição léxicos Versus, Bot e Revanche| 0.3
 
 
 ### Título
@@ -12,14 +13,30 @@ Data|Autor(es)|Descrição|Versão
 **Classificação**| - O que é o símbolo <br />
 **Impacto**|- Mostrar o termo sendo usado no domínio <br /> - Ocorrências do símbolo na aplicação <br /> - Descreve efeito/uso/ocorrência do símbolo na aplicação ou do efeito de algo na aplicação sobre o símbolo (conotação).
 
-## Sumário
-
-1. [Powers](#1-Powers)
-
-### 1. Powers
+### Powers
 **Sinônimo**| Poderes, especiais.
 :--:|:--
 **Noção**| - É uma habilidade especial habilitada no jogo <br />
 **Classificação**| - Estado <br />
 **Impacto**|- Ao habilitar um power o jogador leva vantagem no jogo <br /> - O power pode dificultar o ponto para o adversário <br />
 
+### Bot
+**Sinônimo**| Robo, Computador, IA |
+:--:|:--
+**Noção**| Inteligência programada para jogar o jogo |
+**Classificação**| Objeto |
+**Impacto**| O jogo singleplayer consiste em jogar contra o Bot |
+
+### Revanche
+**Sinônimo**| Rematch|
+:--:|:--
+**Noção**| Jogar novamente uma partida |
+**Classificação**| Objeto |
+**Impacto**| Depois de derrotado, o jogador quis uma revanche |
+
+### Versus
+**Sinônimo**| Multiplayer |
+:--:|:--
+**Noção**| Modo de jogo com mais de um jogador humano |
+**Classificação**| Objeto |
+**Impacto**| Para jogar com seu amigo, ele selecionou a opção de Versus |
