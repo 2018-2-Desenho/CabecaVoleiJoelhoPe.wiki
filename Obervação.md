@@ -83,6 +83,6 @@ Ao jogar os dois jogos chegamos a conclusão que o Sports Heads - Volleyball[2] 
 
 ## 4. Referências
 
-- [1] Slid requisitos aula 07- Professores: Milene Serrano e Maurício Serrano
+- [1] Slide requisitos aula 07- Professores: Milene Serrano e Maurício Serrano
 - [2] http://www.clickjogos.com.br/jogos/sports-heads-volleyball/
 - [3] http://www.clickjogos.com.br/Jogos-online/Esportes/Crab-Ball/
