@@ -3,9 +3,12 @@
 |-|-|-|-|
 | 26/08/2018 | 0.1 | Criação do documento | Lucas Pereira e Lucas Siqueira |
 | 26/08/2018 | 0.2 | Adição dos tópicos 13 a 20 | Lucas Siqueira e Lucas Pereira |
+| 26/08/2018 | 0.3 | Adição da Introdução | Lucas Siqueira e Lucas Pereira |
 
 
 ## Introdução
+
+É uma técnica de elicitação, que baseia-se em imaginar que tipo de sistema eu iria querer se eu tivesse executando esta tarefa, utilizando este equipamento, entre outros[1]. Nesse caso consiste em aspectos em que um jogo de futevôlei deve possuir para agradar e  entreter seus jogadores, e assim obter sucesso.
 
 ## Aspectos levantados
 
