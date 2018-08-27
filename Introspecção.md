@@ -4,13 +4,20 @@
 | 26/08/2018 | 0.1 | Criação do documento | Lucas Pereira e Lucas Siqueira |
 | 26/08/2018 | 0.2 | Adição dos tópicos 13 a 20 | Lucas Siqueira e Lucas Pereira |
 | 26/08/2018 | 0.3 | Adição da Introdução | Lucas Siqueira e Lucas Pereira |
+| 26/08/2018 | 0.4 | Adição do Sumário | Lucas Siqueira |
+
+## Sumário
+
+1. [Introdução](#1-introdução)
+2. [Aspectos levantados](#2-aspectos-levantados)
+3. [Referências](#3-referências)
 
 
-## Introdução
+## 1. Introdução
 
 É uma técnica de elicitação, que baseia-se em imaginar que tipo de sistema eu iria querer se eu tivesse executando esta tarefa, utilizando este equipamento, entre outros[1]. Nesse caso consiste em aspectos em que um jogo de futevôlei deve possuir para agradar e  entreter seus jogadores, e assim obter sucesso.
 
-## Aspectos levantados
+## 2. Aspectos levantados
 
 - **(1)** Gostaria de ter menus intuitivos.
 - **(2)** Gostaria de poder jogar com amigos.
@@ -34,7 +41,7 @@
 - **(20)** Gostaria que não houvesse bola ‘fora’, mas sim que ela rebata nas bordas do jogo tornando-o  mais dinâmico.
 
 
-## Referências
+## 3. Referências
 
 - [1]PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. EUA: Project Management Institute, 2013.
 
