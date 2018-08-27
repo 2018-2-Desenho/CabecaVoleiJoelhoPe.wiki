@@ -12,7 +12,11 @@ Data|Autor(es)|Descrição|Versão
 **Classificação**| - O que é o símbolo <br />
 **Impacto**|- Mostrar o termo sendo usado no domínio <br /> - Ocorrências do símbolo na aplicação <br /> - Descreve efeito/uso/ocorrência do símbolo na aplicação ou do efeito de algo na aplicação sobre o símbolo (conotação).
 
-### Powers
+## Sumário
+
+1. [Powers](#1-Powers)
+
+### 1. Powers
 **Sinônimo**| Poderes, especiais.
 :--:|:--
 **Noção**| - É uma habilidade especial habilitada no jogo <br />
