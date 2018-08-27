@@ -9,7 +9,7 @@ ___
 #### Dinâmica I
 - [[:question: 5W2H | 5W2H]]
 - [[:books: Léxicos | Léxico]]
-- [[:question: Introspecção | Introspecção]]
+- [[:collision: Introspecção | Introspecção]]
 
 ___
 #### Dinâmica II
