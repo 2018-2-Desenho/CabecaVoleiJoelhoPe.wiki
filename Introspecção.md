@@ -21,7 +21,7 @@
 - **(11)** Gostaria de ter 2 pontos de vantagem para ganhar, mesmo que o placar definido seja alcançado.
 - **(12)** Gostaria de poder chutar ou cabecear a bola.
 
-## Referências:
+## Referências
 
 [1]PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK® 5a. ed. EUA: Project Management Institute, 2013.
 
