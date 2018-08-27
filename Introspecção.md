@@ -2,6 +2,8 @@
 | Data | Versão | Descrição | Autor |
 |-|-|-|-|
 | 26/08/2018 | 0.1 | Criação do documento | Lucas Pereira e Lucas Siqueira |
+| 26/08/2018 | 0.2 | Adição dos tópicos 13 a 20 | Lucas Siqueira e Lucas Pereira |
+
 
 ## Introdução
 
@@ -19,6 +21,15 @@
 - **(10)** Gostaria de ser informado sobre as regras do jogo.
 - **(11)** Gostaria de ter 2 pontos de vantagem para ganhar, mesmo que o placar definido seja alcançado.
 - **(12)** Gostaria de poder chutar ou cabecear a bola.
+- **(13)** Gostaria que as partidas tivessem curta duração.
+- **(14)** Gostaria de salvar meu progresso.
+- **(15)** Gostaria que os controles fossem indicados na tela de jogo.
+- **(16)** Gostaria que o jogo contasse com powers, para que não seja tão previsível.
+- **(17)** Gostaria de sempre ter opção de retornar ao menu anterior ou desistir de uma partida, para que eu tenha a liberdade de parar de jogar a qualquer momento.
+- **(18)** Gostaria que ao jogar sozinho, o jogo suba o nível de dificuldade gradualmente conforme meu progresso
+- **(19)** Gostaria que ao jogar com um amigo, o jogo me possibilitar jogar uma revanche logo após uma partida.
+- **(20)** Gostaria que não houvesse bola ‘fora’, mas sim que ela rebata nas bordas do jogo tornando-o  mais dinâmico.
+
 
 ## Referências
 
