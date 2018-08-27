@@ -2,10 +2,12 @@
 | Data | Versão | Descrição | Autor |
 |-|-|-|-|
 | 26/08/2018 | 0.1 | Criação do documento | Lucas Siqueira e Lucas Pereira |
+| 26/08/2018 | 0.1 | Observação sports heads - volleyball | Lucas Siqueira e Lucas Pereira |
 
 ## Sumário
 
 1. [Introdução](#1-introdução)
+2. [Sports Heads - Volleyball](#2-sports-heads---volleyball)
 4. [Referências](#3-referências)
 
 
@@ -17,6 +19,43 @@
 2. Crab Ball [3].
 
 ## 2. Sports Heads - Volleyball:
+
+O usuário ao abrir o jogo tem seguites opções: 
+* Começar um novo jogo.
+* Continuar um jogo a partir de seu progresso anterior.
+* Jogar com um amigo.
+* Ver as regras do jogo.
+* Silenciar sons do jogo.
+
+O usuário selecionou a opção de novo jogo.
+* Uma tela com as fases e a opção de selecionar personagens foi iniciada.
+* Apenas a 1 fase está disponível e as outras bloqueadas.
+* O usuário seleciona um oponente e a tela do jogo é aberta.
+* O jogo é inicializado.
+
+O usuário selecionou a opção de continuar a partir de seu progresso anterior:
+* Uma tela com as fase e a opção de selecionar personagens foi iniciada.
+* As fases que já foram passadas continuam desbloqueadas e as que ainda não foram passadas continuam bloqueadas.
+* O usuário seleciona um oponente e a tela do jogo é aberta.
+* O jogo é inicializado.
+
+O usuário selecionou a opção de ver as regras do jogo:
+* É aberta uma tela explicando as regras e os powers do jogo.
+
+O usuário selecionou a opção de jogar com amigo:
+* Uma aba para que os jogadores escolham seus personagens e o campo de jogo é aberta.
+* O jogo é inicializado.
+
+O usuário jogando:
+* O usuário aperta a tecla space para iniciar.
+* Na tela é mostrado o número de toques disponíveis, o placar, as teclas usadas para jogar, o número de pontos para ganhar.
+* O usuário pode pausar o jogo apertando o pause com o mouse.
+* O usuário pode voltar para o menu apertando o menu com o mouse.
+* Para jogar o usuário mexe seu personagem com as setas e bate na bola com a mão usando a tecla “space”.
+* Powers aparecem na tela e são ativados assim que a bola os atinge.
+* Ao iniciar o ponto a bola vai automaticamente para o lado do jogador que ganhou o ponto anterior.
+* Ao deixar a bola cair o ponto é computado e é iniciado outro ponto.
+* Ao fazer 7 pontos a partida é encerrada.
 
 ## 3. Craby ball
 
