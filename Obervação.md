@@ -9,7 +9,9 @@
 
 1. [Introdução](#1-introdução)
 2. [Sports Heads - Volleyball](#2-sports-heads---volleyball)
-4. [Referências](#3-referências)
+3. [Crab ball](#3-crab-ball)
+4. [Conclusão](#4-conclusão)
+5. [Referências](#5-referências)
 
 
 ## 1. Introdução
@@ -81,7 +83,7 @@ Após o encerramento da partida o usuário tem a seguinte opção:
 
 Ao jogar os dois jogos chegamos a conclusão que o Sports Heads - Volleyball[2] se aproxima do que queremos em relação a menus, opções, regras e questões relacionadas à interação do usuário com o jogo, no entanto deixa bastante a desejar na questão de jogabilidade, pois apresenta uma jogabilidade complicada, que acaba comprometendo a diversão que o jogo deveria proporcionar. Já o Crab Ball[3] ao nosso ver é bastante ruim em relação a menus, opções, regras e interação com o usuário, mas possui uma jogabilidade mais ajustada proporcionando mais diversão e imersão ao jogador. Tendo em vista os pontos positivos e negativos citados acima ganhamos uma boa base para realização de uma introspecção.
 
-## 4. Referências
+## 5. Referências
 
 - [1] Slide requisitos aula 07- Professores: Milene Serrano e Maurício Serrano
 - [2] http://www.clickjogos.com.br/jogos/sports-heads-volleyball/
