@@ -10,6 +10,7 @@ ___
 - [[:question: 5W2H | 5W2H]]
 - [[:books: Léxicos | Léxico]]
 - [[:collision: Introspecção | Introspecção]]
+- [[:eyes: Observação | Obervação]]
 
 ___
 #### Dinâmica II
