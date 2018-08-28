@@ -4,7 +4,7 @@ Data|Versão|Descrição|Autor(es)
 20/08/2018|0.1|Iniciando documento|Gabriela Moraes
 27/08/2018| 0.2 |Adicionando powers| Lucas Siqueira
 27/08/2018|0.3|Adição léxicos Multiplayer, Bot e Revanche| Thiago Ferreira
-28/08/2018|0.4|Adicionando Sumário e léxicos: single player e mapa |Lucas Siqueira e Thiago Ferreira
+28/08/2018|0.4|Adicionando Sumário e léxicos: Single player e Arena |Lucas Siqueira e Thiago Ferreira
 
 ___
 
@@ -56,7 +56,7 @@ ___
 **Classificação**| Objeto |
 **Impacto**| Para jogar contra a maquina, seleciona-se o modo single player <br /> No modo single player você pode desbloquear novos personagens|
 
-### 6. Arenas
+### 6. Arena
 **Sinônimo**| Cenário, Mapa |
 :--:|:--
 **Noção**| Local onde ocorrerá determinada partida dentro do jogo |
