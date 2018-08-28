@@ -20,7 +20,7 @@ Data|Autor(es)|Descrição|Versão
 :--:|:--
 **Noção**| É uma habilidade especial habilitada no jogo <br />
 **Classificação**| Objeto <br />
-**Impacto**| Ao habilitar um power o jogador leva vantagem no jogo <br /> - O power pode dificultar o ponto para o adversário <br />
+**Impacto**| Ao habilitar um power o jogador leva vantagem no jogo <br /> O power pode dificultar o ponto para o adversário <br />
 
 ### 2. Bot
 **Sinônimo**| Robo, Computador, IA |
