@@ -4,7 +4,7 @@ Data|Versão|Descrição|Autor(es)
 20/08/2018|0.1|Iniciando documento|Gabriela Moraes
 27/08/2018| 0.2 |Adicionando powers| Lucas Siqueira
 27/08/2018|0.3|Adição léxicos Multiplayer, Bot e Revanche| Thiago Ferreira
-28/08/2018|0.4|Adicionando Sumário e léxicos: single player e mapa |Lucas Siqueira
+28/08/2018|0.4|Adicionando Sumário e léxicos: single player e mapa |Lucas Siqueira e Thiago Ferreira
 
 ___
 
@@ -15,7 +15,7 @@ ___
 3. [Revanche](#3-revanche)
 4. [Multiplayer](#4-multiplayer)
 5. [Single Player](#5-single-player)
-6. [Mapa](#6-mapa)
+6. [Arena](#6-mapa)
 
 
 
@@ -56,12 +56,13 @@ ___
 **Classificação**| Objeto |
 **Impacto**| Para jogar contra a maquina, seleciona-se o modo single player <br /> No modo single player você pode desbloquear novos personagens|
 
-### 6. Mapa
-**Sinônimo**| Ambiente |
+### 6. Arenas
+**Sinônimo**| Cenário, Mapa |
 :--:|:--
-**Noção**| Ambiente em que contém os elementos do jogo e que o jogo é habitado |
+**Noção**| Local onde ocorrerá determinada partida dentro do jogo |
 **Classificação**| Objeto |
-**Impacto**| O usuário pode selecionar o mapa em que deseja jogar <br /> Novos mapas podem ser desbloqueados |
+**Impacto**| Para jogar a partida é necessário selecionar uma das Arenas <br> Mapas são desbloqueados conforme o jogador progride no jogo|
+
 
 ### Modelo:
 
