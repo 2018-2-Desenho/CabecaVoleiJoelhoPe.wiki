@@ -4,12 +4,13 @@
 | Data | Versão | Descrição | Autor(es) |
 |:--:|:--:|:--:|:--:|
 | 26/08/2018 | 0.1 | Criação do documento | Guilherme Marques |
+| 28/08/2018 | 0.2 | Adicionando tópicos de Tema, tamanho do time e uma influencia | Guilherme Marques |
 
 ___
 
 # 1. Visão Geral
 ## 1.1 Tema / Cenario / Genero
-<p align ="justify"> </p>
+<p align ="justify">O tema do jogo é o esporte FootVoley. O jogo foi inspirado nas mecanicas dos jogos HeadVoley. </p>
 
 ## 1.2 Resumo das principais mecânicas
 
@@ -24,9 +25,23 @@ ___
 
 
 ### 1.5.2 Tamanho do Time
-<p align ="justify">  </p>
+<p align ="justify">São 8 membros:</p>
+
+ * Eduardo Brasil - Programação;
+ * Gabriela Moraes - Programação;
+ * Guilherme Marques - Programação
+ * Lucas Lermen - Programação
+ * Lucas Penido - Programação
+ * Lucas Pereira - Programação
+ * Lucas Siqueira - Programação
+ * Paulo Victor - Programação
+ * Thiago Ferreira - Programação
 
 ## 1.6 Influencias
+
+### 1.6.1 HeadVoley
+ - Jogo Eletrônico
+ - O jogo influenciou no *design* de personagens, de cenários e a mecânica do jogo. 
 
 ## 1.7 The elevator Pitch
 <p align ="justify">  </p>
