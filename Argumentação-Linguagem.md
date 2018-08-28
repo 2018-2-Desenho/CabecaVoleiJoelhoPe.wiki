@@ -1,18 +1,25 @@
-# Histórico de Revisão
+## Histórico de Revisão
 
 
-| Data | Versão | Descrição | Autor |
-|-|-|-|-|
+| Data | Versão | Descrição | Autor(es) |
+|:--:|:--:|:--:|:--:|
 | 26/08/2018 | 0.1 | Criação do documento | Guilherme Marques e Lucas Lermen |
+
+___
+
+# Sumário
+
+1. [Introdução](#1-introdução)
+2. [Argumentação](#2-argumentação)
 
 ___
 
 # Argumentação para Linguagem
 
-## Introdução
+## 1. Introdução
 <p align="justify">A argumentação foi feita durante a [[reunião do dia 23| Reunião-23-08]] para decidir a linguagem que será utilizada para a matéria. Os integrantes que participaram da matéria<p>
 
-## Argumentação 
+## 2. Argumentação 
 
 ![Linguagem](img/argumentacao/argumentacaoLinguagem.jpg)
 

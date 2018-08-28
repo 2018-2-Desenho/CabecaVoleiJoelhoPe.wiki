@@ -1,10 +1,25 @@
-### Histórico
-Data|Autor(es)|Descrição|Versão
+## Histórico de Revisão
+Data|Versão|Descrição|Autor(es)
 :--:|:--:|:--:|:--:
-20/08/2018|<img src="https://avatars3.githubusercontent.com/u/30664415?s=460&v=4" width="45" height="45"/> [Gabriela Moraes](https://github.com/gabrielademoraes)| Iniciando documento |0.1
-27/08/2018| Lucas Siqueira| Adicionando powers| 0.2
-27/08/2018| Thiago Ferreira| Adição léxicos Multiplayer, Bot e Revanche| 0.3
-28/08/2018| Lucas Siqueira| Adicionando single player e mapa |0.4
+20/08/2018|0.1|Iniciando documento|Gabriela Moraes
+27/08/2018| 0.2 |Adicionando powers| Lucas Siqueira
+27/08/2018|0.3|Adição léxicos Multiplayer, Bot e Revanche| Thiago Ferreira
+28/08/2018|0.4|Adicionando single player e mapa |Lucas Siqueira
+
+___
+
+## Sumário
+
+1. [Powers](#1-powers)
+2. [Bot](#2-bot)
+3. [Revanche](#3-revanche)
+4. [Multiplayer](#4-multiplayer)
+5. [Single Player](#5-single-player)
+6. [Mapa](#6-mapa)
+
+
+
+___
 
 ### Título
 **Sinônimo**| -

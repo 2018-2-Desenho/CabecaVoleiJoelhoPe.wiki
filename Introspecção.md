@@ -1,6 +1,6 @@
 ## Histórico de revisão
-| Data | Versão | Descrição | Autor |
-|-|-|-|-|
+| Data | Versão | Descrição | Autor(es) |
+|:--:|:--:|:--:|:--:|
 | 26/08/2018 | 0.1 | Criação do documento | Lucas Pereira e Lucas Siqueira |
 | 26/08/2018 | 0.2 | Adição dos tópicos 13 a 20 | Lucas Siqueira e Lucas Pereira |
 | 26/08/2018 | 0.3 | Adição da Introdução | Lucas Siqueira e Lucas Pereira |

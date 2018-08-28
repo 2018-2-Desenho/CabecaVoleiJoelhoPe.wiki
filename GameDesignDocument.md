@@ -1,8 +1,8 @@
 ## Histórico de Revisão
 
 
-| Data | Versão | Descrição | Autor |
-|-|-|-|-|
+| Data | Versão | Descrição | Autor(es) |
+|:--:|:--:|:--:|:--:|
 | 26/08/2018 | 0.1 | Criação do documento | Guilherme Marques |
 
 ___

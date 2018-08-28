@@ -1,8 +1,9 @@
-## Histórico de revisão
-| Data | Versão | Descrição | Autor |
-|-|-|-|-|
+## Histórico de Revisão
+| Data | Versão | Descrição | Autor(es) |
+|:--:|:--:|:--:|:--:|
 | --/--/2018 | 0.1 | Descrição do documento | Autor(es) |
 
+___
 
 ## Sumário
 
@@ -11,9 +12,10 @@
 3. [Conclusão](#3-conclusão)
 4. [Referências](#4-referências)
 
+___
 
 ## 1. Introdução
-<p align="justify">Obrigatório, descreve brevemente o documento.</p>
+<p align="justify">Opcional, descreve brevemente o documento.</p>
 
 ## 2. Tópico 1:
 <p align="justify">Tópicos do documento.</p>
