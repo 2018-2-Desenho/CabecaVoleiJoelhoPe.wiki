@@ -4,6 +4,7 @@
 | 26/08/2018 | 0.1 | Criação do documento | Lucas Siqueira e Lucas Pereira |
 | 26/08/2018 | 0.2 | Observação Sports Heads - Volleyball | Lucas Siqueira e Lucas Pereira |
 | 26/08/2018 | 0.3 | Observação Crab Ball | Lucas Siqueira e Lucas Pereira |
+| 27/08/2018 | 0.4 | Linkagem do léxico power | Lucas Siqueira |
 
 ## Sumário
 
@@ -44,7 +45,7 @@ O usuário selecionou a opção de continuar a partir de seu progresso anterior:
 * O jogo é inicializado.
 
 O usuário selecionou a opção de ver as regras do jogo:
-* É aberta uma tela explicando as regras e os powers do jogo.
+* É aberta uma tela explicando as regras e os [powers](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#1-powers) do jogo.
 
 O usuário selecionou a opção de jogar com amigo:
 * Uma aba para que os jogadores escolham seus personagens e o campo de jogo é aberta.
@@ -56,7 +57,7 @@ O usuário jogando:
 * O usuário pode pausar o jogo apertando o pause com o mouse.
 * O usuário pode voltar para o menu apertando o menu com o mouse.
 * Para jogar o usuário mexe seu personagem com as setas e bate na bola com a mão usando a tecla “space”.
-* Powers aparecem na tela e são ativados assim que a bola os atinge.
+* [powers](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#1-powers) aparecem na tela e são ativados assim que a bola os atinge.
 * Ao iniciar o ponto a bola vai automaticamente para o lado do jogador que ganhou o ponto anterior.
 * Ao deixar a bola cair o ponto é computado e é iniciado outro ponto.
 * Ao fazer 7 pontos a partida é encerrada.
