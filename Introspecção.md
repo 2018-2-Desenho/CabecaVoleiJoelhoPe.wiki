@@ -5,6 +5,8 @@
 | 26/08/2018 | 0.2 | Adição dos tópicos 13 a 20 | Lucas Siqueira e Lucas Pereira |
 | 26/08/2018 | 0.3 | Adição da Introdução | Lucas Siqueira e Lucas Pereira |
 | 26/08/2018 | 0.4 | Adição do Sumário | Lucas Siqueira |
+| 28/08/2018 | 0.5 | linkagem de léxicos | Lucas Siqueira |
+
 
 ## Sumário
 
@@ -37,7 +39,7 @@
 - **(16)** Gostaria que o jogo contasse com powers, para que não seja tão previsível.
 - **(17)** Gostaria de sempre ter opção de retornar ao menu anterior ou desistir de uma partida, para que eu tenha a liberdade de parar de jogar a qualquer momento.
 - **(18)** Gostaria que ao jogar sozinho, o jogo suba o nível de dificuldade gradualmente conforme meu progresso
-- **(19)** Gostaria que ao jogar com um amigo, o jogo me possibilitar jogar uma revanche logo após uma partida.
+- **(19)** Gostaria que ao jogar com um amigo, o jogo me possibilitar jogar uma [revanche](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#3-revanche) logo após uma partida.
 - **(20)** Gostaria que não houvesse bola ‘fora’, mas sim que ela rebata nas bordas do jogo tornando-o  mais dinâmico.
 
 
