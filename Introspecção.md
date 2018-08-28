@@ -5,7 +5,7 @@
 | 26/08/2018 | 0.2 | Adição dos tópicos 13 a 20 | Lucas Siqueira e Lucas Pereira |
 | 26/08/2018 | 0.3 | Adição da Introdução | Lucas Siqueira e Lucas Pereira |
 | 26/08/2018 | 0.4 | Adição do Sumário | Lucas Siqueira |
-| 28/08/2018 | 0.5 | linkagem de léxicos | Lucas Siqueira |
+| 28/08/2018 | 0.5 | Linkagem de léxicos | Lucas Siqueira |
 
 
 ## Sumário
