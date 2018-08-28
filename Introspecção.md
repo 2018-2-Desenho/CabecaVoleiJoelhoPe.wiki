@@ -36,7 +36,7 @@
 - **(13)** Gostaria que as partidas tivessem curta duração.
 - **(14)** Gostaria de salvar meu progresso.
 - **(15)** Gostaria que os controles fossem indicados na tela de jogo.
-- **(16)** Gostaria que o jogo contasse com powers, para que não seja tão previsível.
+- **(16)** Gostaria que o jogo contasse com [powers](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#1-powers), para que não seja tão previsível.
 - **(17)** Gostaria de sempre ter opção de retornar ao menu anterior ou desistir de uma partida, para que eu tenha a liberdade de parar de jogar a qualquer momento.
 - **(18)** Gostaria que ao jogar sozinho, o jogo suba o nível de dificuldade gradualmente conforme meu progresso
 - **(19)** Gostaria que ao jogar com um amigo, o jogo me possibilitar jogar uma [revanche](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#3-revanche) logo após uma partida.
