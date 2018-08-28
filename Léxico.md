@@ -21,15 +21,6 @@ ___
 
 ___
 
-### Sumário
-
-1. [Powers](#1-powers)
-2. [Bot](#2-bot)
-3. [Revanche](#3-revanche)
-4. [Multiplayer](#4-multiplayer)
-5. [Single Player](#5-single-player)
-6. [Mapa](#6-mapa)
-
 ### 1. Powers
 **Sinônimo**| Poderes, Especiais.
 :--:|:--
