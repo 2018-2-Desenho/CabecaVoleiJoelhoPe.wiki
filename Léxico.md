@@ -3,7 +3,7 @@ Data|Autor(es)|Descrição|Versão
 :--:|:--:|:--:|:--:
 20/08/2018|<img src="https://avatars3.githubusercontent.com/u/30664415?s=460&v=4" width="45" height="45"/> [Gabriela Moraes](https://github.com/gabrielademoraes)| Iniciando documento |0.1
 27/08/2018| Lucas Siqueira| Adicionando powers| 0.2
-27/08/2018| Thiago Ferreira| Adição léxicos Versus, Bot e Revanche| 0.3
+27/08/2018| Thiago Ferreira| Adição léxicos Multiplayer, Bot e Revanche| 0.3
 28/08/2018| Lucas Siqueira| Adicionando single player e mapa |0.4
 
 ### Título
@@ -34,12 +34,12 @@ Data|Autor(es)|Descrição|Versão
 **Classificação**| Objeto |
 **Impacto**| Depois de derrotado, o jogador quis uma revanche |
 
-### 4. Versus
-**Sinônimo**| Multiplayer |
+### 4. Multiplayer
+**Sinônimo**| Versus |
 :--:|:--
 **Noção**| Modo de jogo com mais de um jogador humano |
 **Classificação**| Objeto |
-**Impacto**| Para jogar com seu amigo, ele selecionou a opção de Versus |
+**Impacto**| Para jogar com seu amigo, ele selecionou o modo multiplayer |
 
 ### 5. Single Player
 **Sinônimo**| Solo |
