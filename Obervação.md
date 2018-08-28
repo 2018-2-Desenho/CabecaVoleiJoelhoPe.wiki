@@ -32,7 +32,7 @@ O usuário ao abrir o jogo tem seguites opções:
 * Ver as regras do jogo.
 * Silenciar sons do jogo.
 
-O usuário selecionou a opção de novo jogo.
+O usuário selecionou a opção de novo jogo:
 * Uma tela com as fases e a opção de selecionar personagens foi iniciada.
 * Apenas a 1 fase está disponível e as outras bloqueadas.
 * O usuário seleciona um oponente e a tela do jogo é aberta.
