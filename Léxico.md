@@ -2,9 +2,9 @@
 Data|Autor(es)|Descrição|Versão
 :--:|:--:|:--:|:--:
 20/08/2018|<img src="https://avatars3.githubusercontent.com/u/30664415?s=460&v=4" width="45" height="45"/> [Gabriela Moraes](https://github.com/gabrielademoraes)| Iniciando documento |0.1
-27/08/2018| Lucas Siqueira| Adicionando powers aos lexicos |0.2
+27/08/2018| Lucas Siqueira| Adicionando powers| 0.2
 27/08/2018| Thiago Ferreira| Adição léxicos Versus, Bot e Revanche| 0.3
-28/08/2018| Lucas Siqueira| Adicionando single player aos lexicos |0.4
+28/08/2018| Lucas Siqueira| Adicionando single player e mapa |0.4
 
 ### Título
 **Sinônimo**| -
@@ -14,7 +14,7 @@ Data|Autor(es)|Descrição|Versão
 **Impacto**|- Mostrar o termo sendo usado no domínio <br /> - Ocorrências do símbolo na aplicação <br /> - Descreve efeito/uso/ocorrência do símbolo na aplicação ou do efeito de algo na aplicação sobre o símbolo (conotação).
 
 ### 1. Powers
-**Sinônimo**| Poderes, especiais.
+**Sinônimo**| Poderes, Especiais.
 :--:|:--
 **Noção**| É uma habilidade especial habilitada no jogo <br />
 **Classificação**| Objeto <br />
@@ -41,9 +41,16 @@ Data|Autor(es)|Descrição|Versão
 **Classificação**| Objeto |
 **Impacto**| Para jogar com seu amigo, ele selecionou a opção de Versus |
 
-### 4. Single Player
-**Sinônimo**| solo |
+### 5. Single Player
+**Sinônimo**| Solo |
 :--:|:--
 **Noção**| Modo de jogo que possibilita a participação de apenas um jogador humano por partida |
 **Classificação**| Objeto |
-**Impacto**| Para jogar contra a maquina, seleciona-se o modo single player <br /> No modo single player você pode desbloquear novos personagens |
+**Impacto**| Para jogar contra a maquina, seleciona-se o modo single player <br /> No modo single player você pode desbloquear novos personagens|
+
+### 6. Mapa
+**Sinônimo**| Ambiente |
+:--:|:--
+**Noção**| Ambiente em que contém os elementos do jogo e que o jogo é habitado |
+**Classificação**| Objeto |
+**Impacto**| O usuário pode selecionar o mapa em que deseja jogar <br /> Novos mapas podem ser desbloqueados |
