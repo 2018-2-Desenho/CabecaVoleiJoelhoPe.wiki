@@ -62,8 +62,6 @@ ___
 **Noção**| Ambiente em que contém os elementos do jogo e que o jogo é habitado |
 **Classificação**| Objeto |
 **Impacto**| O usuário pode selecionar o mapa em que deseja jogar <br /> Novos mapas podem ser desbloqueados |
-<<<<<<< HEAD
-=======
 
 ### Modelo:
 
@@ -73,4 +71,3 @@ ___
 **Noção**| - O que significa o símbolo <br /> - Definição quase de "dicionário"
 **Classificação**| - O que é o símbolo <br />
 **Impacto**|- Mostrar o termo sendo usado no domínio <br /> - Ocorrências do símbolo na aplicação <br /> - Descreve efeito/uso/ocorrência do símbolo na aplicação ou do efeito de algo na aplicação sobre o símbolo (conotação).
->>>>>>> 91f684eee25a2a6bd8ba445958c21461d58f6c62
