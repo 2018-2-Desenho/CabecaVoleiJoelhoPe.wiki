@@ -33,13 +33,13 @@ O usuário ao abrir o jogo tem seguites opções:
 * Silenciar sons do jogo.
 
 O usuário selecionou a opção de novo jogo:
-* Uma tela com as fases e a opção de selecionar personagens foi iniciada.
+* Uma tela com as fases e a opção de selecionar [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens) foi iniciada.
 * Apenas a 1 fase está disponível e as outras bloqueadas.
 * O usuário seleciona um oponente e a tela do jogo é aberta.
 * O jogo é inicializado.
 
 O usuário selecionou a opção de continuar a partir de seu progresso anterior:
-* Uma tela com as fase e a opção de selecionar personagens foi iniciada.
+* Uma tela com as fase e a opção de selecionar [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens) foi iniciada.
 * As fases que já foram passadas continuam desbloqueadas e as que ainda não foram passadas continuam bloqueadas.
 * O usuário seleciona um oponente e a tela do jogo é aberta.
 * O jogo é inicializado.
@@ -48,7 +48,7 @@ O usuário selecionou a opção de ver as regras do jogo:
 * É aberta uma tela explicando as regras e os [powers](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#1-powers) do jogo.
 
 O usuário selecionou a opção de jogar com amigo:
-* Uma aba para que os jogadores escolham seus personagens e o campo de jogo é aberta.
+* Uma aba para que os jogadores escolham seus [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens) e o campo de jogo é aberta.
 * O jogo é inicializado.
 
 O usuário jogando:
@@ -56,7 +56,7 @@ O usuário jogando:
 * Na tela é mostrado o número de toques disponíveis, o placar, as teclas usadas para jogar, o número de pontos para ganhar.
 * O usuário pode pausar o jogo apertando o pause com o mouse.
 * O usuário pode voltar para o [menu](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#8-menu) apertando o [menu](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#8-menu) com o mouse.
-* Para jogar o usuário mexe seu personagem com as setas e bate na bola com a mão usando a tecla “space”.
+* Para jogar o usuário mexe seu [personagem](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens) com as setas e bate na bola com a mão usando a tecla “space”.
 * [Powers](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#1-powers) aparecem na tela e são ativados assim que a bola os atinge.
 * Ao iniciar o ponto a bola vai automaticamente para o lado do jogador que ganhou o ponto anterior.
 * Ao deixar a bola cair o ponto é computado e é iniciado outro ponto.
