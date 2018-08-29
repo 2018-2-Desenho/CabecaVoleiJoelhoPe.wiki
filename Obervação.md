@@ -57,7 +57,7 @@ O usuário jogando:
 * O usuário pode pausar o jogo apertando o pause com o mouse.
 * O usuário pode voltar para o [menu](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#8-menu) apertando o [menu](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#8-menu) com o mouse.
 * Para jogar o usuário mexe seu personagem com as setas e bate na bola com a mão usando a tecla “space”.
-* [powers](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#1-powers) aparecem na tela e são ativados assim que a bola os atinge.
+* [Powers](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#1-powers) aparecem na tela e são ativados assim que a bola os atinge.
 * Ao iniciar o ponto a bola vai automaticamente para o lado do jogador que ganhou o ponto anterior.
 * Ao deixar a bola cair o ponto é computado e é iniciado outro ponto.
 * Ao fazer 7 pontos a partida é encerrada.
