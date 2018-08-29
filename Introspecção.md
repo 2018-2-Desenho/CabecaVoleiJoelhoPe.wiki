@@ -17,7 +17,7 @@
 
 ## 1. Introdução
 
-É uma técnica de elicitação, que baseia-se em imaginar que tipo de sistema eu iria querer se eu tivesse executando esta tarefa, utilizando este equipamento, entre outros[1]. Nesse caso consiste em aspectos em que um jogo de futevôlei deve possuir para agradar e  entreter seus jogadores, e assim obter sucesso. Tomamos como pontapé inicial para realização da introspecção as conclusões alcançadas a partir realização de uma [observação](https://github.com/2018-2-Desenho/JogoLegal/wiki/Oberva%C3%A7%C3%A3o) participativa em jogos semelhates ao que desejamos implementar.
+É uma técnica de elicitação, que baseia-se em imaginar que tipo de sistema eu iria querer se eu tivesse executando esta tarefa, utilizando este equipamento, entre outros[1]. Nesse caso consiste em aspectos em que um jogo de [futevôlei](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#7-futevolei) deve possuir para agradar e  entreter seus jogadores, e assim obter sucesso. Tomamos como pontapé inicial para realização da introspecção as conclusões alcançadas a partir realização de uma [observação](https://github.com/2018-2-Desenho/JogoLegal/wiki/Oberva%C3%A7%C3%A3o) participativa em jogos semelhates ao que desejamos implementar.
 
 ## 2. Aspectos levantados
 
