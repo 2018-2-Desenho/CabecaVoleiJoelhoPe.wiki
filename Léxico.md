@@ -59,7 +59,7 @@ ___
 **Impacto**| Para jogar contra a maquina, seleciona-se o modo single player. <br /> No modo single player você pode desbloquear novos [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens).|
 
 ### 6. Arena
-**Sinônimo**| Cenário, Mapa |
+**Sinônimo**| Cenário, Mapa, Ambiente |
 :--:|:--
 **Noção**| Local onde ocorrerá determinada partida dentro do jogo. |
 **Classificação**| Objeto. |
