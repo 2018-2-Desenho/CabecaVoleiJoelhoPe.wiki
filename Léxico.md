@@ -31,56 +31,56 @@ ___
 **Impacto**| Ao habilitar um power o jogador leva vantagem no jogo. <br /> O power pode dificultar o ponto para o adversário. <br />
 
 ### 2. Bot
-**Sinônimo**| Robo, Computador, IA |
+**Sinônimo**| Robo, Computador, IA. |
 :--:|:--
 **Noção**| Inteligência programada para jogar o jogo.|
 **Classificação**| Objeto. |
 **Impacto**| O jogo [single player](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#5-single-player) consiste em jogar contra o Bot. |
 
 ### 3. Revanche
-**Sinônimo**| Rematch|
+**Sinônimo**| Rematch.|
 :--:|:--
 **Noção**| Jogar novamente uma partida. |
 **Classificação**| Objeto. |
 **Impacto**| Depois de derrotado, o jogador quis uma revanche. |
 
 ### 4. Multiplayer
-**Sinônimo**| Versus |
+**Sinônimo**| Versus. |
 :--:|:--
 **Noção**| Modo de jogo com mais de um jogador humano |
 **Classificação**| Objeto. |
 **Impacto**| Para jogar com seu amigo, ele selecionou o modo multiplayer. |
 
 ### 5. Single Player
-**Sinônimo**| Solo |
+**Sinônimo**| Solo. |
 :--:|:--
 **Noção**| Modo de jogo que possibilita a participação de apenas um jogador humano por partida. |
 **Classificação**| Objeto. |
 **Impacto**| Para jogar contra a maquina, seleciona-se o modo single player. <br /> No modo single player você pode desbloquear novos [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens).|
 
 ### 6. Arena
-**Sinônimo**| Cenário, Mapa, Ambiente |
+**Sinônimo**| Cenário, Mapa, Ambiente. |
 :--:|:--
 **Noção**| Local onde ocorrerá determinada partida dentro do jogo. |
 **Classificação**| Objeto. |
 **Impacto**| Para jogar a partida é necessário selecionar uma das Arenas. <br> Novas arenas são desbloqueados conforme o jogador progride no jogo.|
 
 ### 7. Futevolei
-**Sinônimo**| FutVolei, FootVoley |
+**Sinônimo**| FutVolei, FootVoley. |
 :--:|:--
 **Noção**| Futebol jogado na praia, em uma quadra de vôlei, e cujo objetivo é, sem usar as mãos, chutar a bola por cima da rede ao piso do campo contrário, e impedir que a bola toque o piso de seu próprio campo. |
 **Classificação**| Objeto. |
 **Impacto**| Uma partida de futevôlei contra um amigo é inicializada ao selecionar o modo [multiplayer](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#4-multiplayer). |
 
 ### 8. Menu
-**Sinônimo**| Home  |
+**Sinônimo**| Home. |
 :--:|:--
 **Noção**| lista de opções ou entradas postas à disposição do usuário.  |
 **Classificação**| Objeto. |
 **Impacto**| No menu é possível selecionar o modo [single player](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#5-single-player). |
 
 ### 9. Personagens
-**Sinônimo**| Bonecos |
+**Sinônimo**| Bonecos. |
 :--:|:--
 **Noção**| Pessoa estilizada em forma de arte que realiza as ações do jogo.|
 **Classificação**| Objeto. |
