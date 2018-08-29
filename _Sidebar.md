@@ -11,6 +11,7 @@ ___
 - [[:books: Léxicos | Léxico]]
 - [[:collision: Introspecção | Introspecção]]
 - [[:eyes: Observação | Obervação]]
+- [[Cenários | Cenários]]
 
 ___
 #### Dinâmica II
