@@ -5,7 +5,7 @@ Data|Versão|Descrição|Autor(es)
 27/08/2018| 0.2 |Adicionando powers| Lucas Siqueira
 27/08/2018|0.3|Adição léxicos Multiplayer, Bot e Revanche| Thiago Ferreira
 28/08/2018|0.4|Adicionando Sumário e léxicos: Single player e Arena |Lucas Siqueira e Thiago Ferreira
-29/08/2018|0.4|Adição léxicos futevôlei, menu |Lucas Siqueira
+29/08/2018|0.5|Adição léxicos futevôlei, menu |Lucas Siqueira
 ___
 
 ## Sumário
