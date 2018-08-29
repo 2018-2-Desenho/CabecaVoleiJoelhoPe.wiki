@@ -4,7 +4,7 @@
 | 26/08/2018 | 0.1 | Criação do documento | Lucas Siqueira e Lucas Pereira |
 | 26/08/2018 | 0.2 | Observação Sports Heads - Volleyball | Lucas Siqueira e Lucas Pereira |
 | 26/08/2018 | 0.3 | Observação Crab Ball | Lucas Siqueira e Lucas Pereira |
-| 27/08/2018 | 0.4 | Linkagem do léxico power | Lucas Siqueira |
+| 27/08/2018 | 0.4 | Linkagem dos léxicos | Lucas Siqueira |
 
 ## Sumário
 
@@ -55,7 +55,7 @@ O usuário jogando:
 * O usuário aperta a tecla space para iniciar.
 * Na tela é mostrado o número de toques disponíveis, o placar, as teclas usadas para jogar, o número de pontos para ganhar.
 * O usuário pode pausar o jogo apertando o pause com o mouse.
-* O usuário pode voltar para o menu apertando o menu com o mouse.
+* O usuário pode voltar para o [menu](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#8-menu) apertando o [menu](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#8-menu) com o mouse.
 * Para jogar o usuário mexe seu personagem com as setas e bate na bola com a mão usando a tecla “space”.
 * [powers](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#1-powers) aparecem na tela e são ativados assim que a bola os atinge.
 * Ao iniciar o ponto a bola vai automaticamente para o lado do jogador que ganhou o ponto anterior.
@@ -82,7 +82,7 @@ Após o encerramento da partida o usuário tem a seguinte opção:
 
 ## 4. Conclusão
 
-Ao jogar os dois jogos chegamos a conclusão que o Sports Heads - Volleyball [2] se aproxima do que queremos em relação a menus, opções, regras e questões relacionadas à interação do usuário com o jogo, no entanto deixa bastante a desejar na questão de jogabilidade, pois apresenta uma jogabilidade complicada, que acaba comprometendo a diversão que o jogo deveria proporcionar. Já o Crab Ball [3] ao nosso ver é bastante ruim em relação a menus, opções, regras e interação com o usuário, mas possui uma jogabilidade mais ajustada proporcionando mais diversão e imersão ao jogador. Tendo em vista os pontos positivos e negativos citados acima ganhamos uma boa base para realização de uma introspecção.
+Ao jogar os dois jogos chegamos a conclusão que o Sports Heads - Volleyball [2] se aproxima do que queremos em relação a [menus](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#8-menu), opções, regras e questões relacionadas à interação do usuário com o jogo, no entanto deixa bastante a desejar na questão de jogabilidade, pois apresenta uma jogabilidade complicada, que acaba comprometendo a diversão que o jogo deveria proporcionar. Já o Crab Ball [3] ao nosso ver é bastante ruim em relação a [menus](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#8-menu), opções, regras e interação com o usuário, mas possui uma jogabilidade mais ajustada proporcionando mais diversão e imersão ao jogador. Tendo em vista os pontos positivos e negativos citados acima ganhamos uma boa base para realização de uma introspecção.
 
 ## 5. Referências
 
