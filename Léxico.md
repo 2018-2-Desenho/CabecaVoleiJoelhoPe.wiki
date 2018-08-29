@@ -35,7 +35,7 @@ ___
 :--:|:--
 **Noção**| Inteligência programada para jogar o jogo.|
 **Classificação**| Objeto. |
-**Impacto**| O jogo singleplayer consiste em jogar contra o Bot. |
+**Impacto**| O jogo [single player](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#5-single-player) consiste em jogar contra o Bot. |
 
 ### 3. Revanche
 **Sinônimo**| Rematch|
