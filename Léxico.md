@@ -6,6 +6,7 @@ Data|Versão|Descrição|Autor(es)
 27/08/2018|0.3|Adição léxicos Multiplayer, Bot e Revanche| Thiago Ferreira
 28/08/2018|0.4|Adicionando Sumário e léxicos: Single player e Arena |Lucas Siqueira e Thiago Ferreira
 29/08/2018|0.5|Adição léxicos futevôlei, menu, personagens |Lucas Siqueira
+29/08/2018|0.6|Adição léxicos Nível e Desbloquear| Thiago Ferreira
 ___
 
 ## Sumário
@@ -19,6 +20,9 @@ ___
 7. [Futevôlei](#7-futevolei)
 8. [Menu](#8-menu)
 9. [Personagens](#9-personagens)
+10. [Desbloquear](#10-desbloquear)
+11. [Nível](#11-Nível)
+
 
 
 ___
@@ -73,20 +77,32 @@ ___
 **Impacto**| Uma partida de futevôlei contra um amigo é inicializada ao selecionar o modo [multiplayer](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#4-multiplayer). |
 
 ### 8. Menu
-**Sinônimo**| Home. |
+**Sinônimo**| Home |
 :--:|:--
 **Noção**| lista de opções ou entradas postas à disposição do usuário.  |
 **Classificação**| Objeto. |
 **Impacto**| No menu é possível selecionar o modo [single player](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#5-single-player). |
 
-### 9. Personagens
-**Sinônimo**| Bonecos. |
+### 9. Personagem
+**Sinônimo**| Boneco |
 :--:|:--
 **Noção**| Pessoa estilizada em forma de arte que realiza as ações do jogo.|
 **Classificação**| Objeto. |
 **Impacto**| O jogo baseia-se em dois personagens jogando [futevôlei](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#7-futevolei) em uma [arena](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena). <br /> Novos personagens são desbloqueados conforme o jogador progride no jogo. |
 
+### 10. Desbloquear
+**Sinônimo**| Destravar, Liberar |
+:--:|:--
+**Noção**| Conteúdo não disponibilizado no momento inicial do jogo.|
+**Classificação**| Verbo |
+**Impacto**| O jogo possui diversos [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens) desbloqueáveis <br> Ao progedir no jogo, o jogador destrava novas [arenas](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena) para jogar. |
 
+### 11. Nível
+**Sinônimo**| Níveis, fases |
+:--:|:--
+**Noção**| Conteúdo disponibilizado continuamente para progressão dentro do jogo. |
+**Classificação**| Objeto |
+**Impacto**| Conforme o jogador vence as fases ele vai [liberando](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#10-desbloquear) conteúdo. <br> O jogador zerou o jogo após completar todos os níveis|
 ### Modelo:
 
 ### Título
