@@ -15,7 +15,7 @@ ___
 3. [Revanche](#3-revanche)
 4. [Multiplayer](#4-multiplayer)
 5. [Single Player](#5-single-player)
-6. [Arena](#6-mapa)
+6. [Arena](#6-arena)
 
 
 
