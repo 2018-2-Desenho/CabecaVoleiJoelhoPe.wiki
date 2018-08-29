@@ -5,7 +5,7 @@ Data|Versão|Descrição|Autor(es)
 27/08/2018| 0.2 |Adicionando powers| Lucas Siqueira
 27/08/2018|0.3|Adição léxicos Multiplayer, Bot e Revanche| Thiago Ferreira
 28/08/2018|0.4|Adicionando Sumário e léxicos: Single player e Arena |Lucas Siqueira e Thiago Ferreira
-29/08/2018|0.5|Adição léxicos futevôlei, menu |Lucas Siqueira
+29/08/2018|0.5|Adição léxicos futevôlei, menu, personagens |Lucas Siqueira
 ___
 
 ## Sumário
@@ -18,7 +18,7 @@ ___
 6. [Arena](#6-arena)
 7. [Futevôlei](#7-futevolei)
 8. [Menu](#8-menu)
-
+9. [Personagens](#9-personagens)
 
 
 ___
@@ -78,6 +78,13 @@ ___
 **Noção**| lista de opções ou entradas postas à disposição do usuário.  |
 **Classificação**| Objeto. |
 **Impacto**| No menu é possível selecionar o modo [single player](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#5-single-player). |
+
+### 9. Personagens
+**Sinônimo**| Bonecos |
+:--:|:--
+**Noção**| Pessoa estilizada em forma de arte que realiza as ações do jogo.|
+**Classificação**| Objeto. |
+**Impacto**| O jogo baseia-se em dois personagens jogando [futevôlei](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#7-futevolei) em uma [arena](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena). |
 
 
 ### Modelo:
