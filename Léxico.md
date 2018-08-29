@@ -5,7 +5,7 @@ Data|Versão|Descrição|Autor(es)
 27/08/2018| 0.2 |Adicionando powers| Lucas Siqueira
 27/08/2018|0.3|Adição léxicos Multiplayer, Bot e Revanche| Thiago Ferreira
 28/08/2018|0.4|Adicionando Sumário e léxicos: Single player e Arena |Lucas Siqueira e Thiago Ferreira
-29/08/2018|0.4|Adição léxico futevôlei |Lucas Siqueira
+29/08/2018|0.4|Adição léxicos futevôlei, menu |Lucas Siqueira
 ___
 
 ## Sumário
@@ -17,7 +17,7 @@ ___
 5. [Single Player](#5-single-player)
 6. [Arena](#6-arena)
 7. [Futevôlei](#7-futevolei)
-
+8. [Menu](#8-menu)
 
 
 
@@ -26,51 +26,58 @@ ___
 ### 1. Powers
 **Sinônimo**| Poderes, Especiais.
 :--:|:--
-**Noção**| É uma habilidade especial habilitada no jogo <br />
-**Classificação**| Objeto <br />
-**Impacto**| Ao habilitar um power o jogador leva vantagem no jogo <br /> O power pode dificultar o ponto para o adversário <br />
+**Noção**| É uma habilidade especial habilitada no jogo. <br />
+**Classificação**| Objeto. <br />
+**Impacto**| Ao habilitar um power o jogador leva vantagem no jogo. <br /> O power pode dificultar o ponto para o adversário. <br />
 
 ### 2. Bot
 **Sinônimo**| Robo, Computador, IA |
 :--:|:--
-**Noção**| Inteligência programada para jogar o jogo |
-**Classificação**| Objeto |
-**Impacto**| O jogo singleplayer consiste em jogar contra o Bot |
+**Noção**| Inteligência programada para jogar o jogo.|
+**Classificação**| Objeto. |
+**Impacto**| O jogo singleplayer consiste em jogar contra o Bot. |
 
 ### 3. Revanche
 **Sinônimo**| Rematch|
 :--:|:--
-**Noção**| Jogar novamente uma partida |
-**Classificação**| Objeto |
-**Impacto**| Depois de derrotado, o jogador quis uma revanche |
+**Noção**| Jogar novamente uma partida. |
+**Classificação**| Objeto. |
+**Impacto**| Depois de derrotado, o jogador quis uma revanche. |
 
 ### 4. Multiplayer
 **Sinônimo**| Versus |
 :--:|:--
 **Noção**| Modo de jogo com mais de um jogador humano |
-**Classificação**| Objeto |
-**Impacto**| Para jogar com seu amigo, ele selecionou o modo multiplayer |
+**Classificação**| Objeto. |
+**Impacto**| Para jogar com seu amigo, ele selecionou o modo multiplayer. |
 
 ### 5. Single Player
 **Sinônimo**| Solo |
 :--:|:--
-**Noção**| Modo de jogo que possibilita a participação de apenas um jogador humano por partida |
-**Classificação**| Objeto |
-**Impacto**| Para jogar contra a maquina, seleciona-se o modo single player <br /> No modo single player você pode desbloquear novos personagens|
+**Noção**| Modo de jogo que possibilita a participação de apenas um jogador humano por partida. |
+**Classificação**| Objeto. |
+**Impacto**| Para jogar contra a maquina, seleciona-se o modo single player. <br /> No modo single player você pode desbloquear novos personagens.|
 
 ### 6. Arena
 **Sinônimo**| Cenário, Mapa |
 :--:|:--
-**Noção**| Local onde ocorrerá determinada partida dentro do jogo |
-**Classificação**| Objeto |
-**Impacto**| Para jogar a partida é necessário selecionar uma das Arenas <br> Mapas são desbloqueados conforme o jogador progride no jogo|
+**Noção**| Local onde ocorrerá determinada partida dentro do jogo. |
+**Classificação**| Objeto. |
+**Impacto**| Para jogar a partida é necessário selecionar uma das Arenas. <br> Mapas são desbloqueados conforme o jogador progride no jogo.|
 
 ### 7. Futevolei
 **Sinônimo**| FutVolei, FootVoley |
 :--:|:--
-**Noção**| Futebol jogado na praia, em uma quadra de vôlei, e cujo objetivo é, sem usar as mãos, chutar a bola por cima da rede ao piso do campo contrário, e impedir que a bola toque o piso de seu próprio campo |
-**Classificação**| Objeto |
-**Impacto**| Uma partida de futevôlei contra um amigo é inicializada ao selecionar o modo [multiplayer](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#4-multiplayer) |
+**Noção**| Futebol jogado na praia, em uma quadra de vôlei, e cujo objetivo é, sem usar as mãos, chutar a bola por cima da rede ao piso do campo contrário, e impedir que a bola toque o piso de seu próprio campo. |
+**Classificação**| Objeto. |
+**Impacto**| Uma partida de futevôlei contra um amigo é inicializada ao selecionar o modo [multiplayer](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#4-multiplayer). |
+
+### 8. Menu
+**Sinônimo**| Home  |
+:--:|:--
+**Noção**| lista de opções ou entradas postas à disposição do usuário.  |
+**Classificação**| Objeto. |
+**Impacto**| No menu é possível selecionar o modo [single player](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#5-single-player). |
 
 
 ### Modelo:
@@ -78,6 +85,6 @@ ___
 ### Título
 **Sinônimo**| -
 :--:|:--
-**Noção**| - O que significa o símbolo <br /> - Definição quase de "dicionário"
-**Classificação**| - O que é o símbolo <br />
-**Impacto**|- Mostrar o termo sendo usado no domínio <br /> - Ocorrências do símbolo na aplicação <br /> - Descreve efeito/uso/ocorrência do símbolo na aplicação ou do efeito de algo na aplicação sobre o símbolo (conotação).
+**Noção**| - O que significa o símbolo. <br /> - Definição quase de "dicionário".
+**Classificação**| - O que é o símbolo. <br />
+**Impacto**|- Mostrar o termo sendo usado no domínio. <br /> - Ocorrências do símbolo na aplicação. <br /> - Descreve efeito/uso/ocorrência do símbolo na aplicação ou do efeito de algo na aplicação sobre o símbolo (conotação).
