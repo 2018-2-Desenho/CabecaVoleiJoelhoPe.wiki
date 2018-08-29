@@ -28,7 +28,7 @@
 - **(5)** Gostaria que o jogo fosse divertido.
 - **(6)** Gostaria de jogar em diferentes [arenas](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena).
 - **(7)** Gostaria de saber quantos toques restam.
-- **(8)** Gostaria de jogar com diferentes personagens.
+- **(8)** Gostaria de jogar com diferentes [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens).
 - **(9)** Gostaria saber o placar durante o jogo.
 - **(10)** Gostaria de ser informado sobre as regras do jogo.
 - **(11)** Gostaria de ter 2 pontos de vantagem para ganhar, mesmo que o placar definido seja alcançado.
