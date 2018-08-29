@@ -56,14 +56,14 @@ ___
 :--:|:--
 **Noção**| Modo de jogo que possibilita a participação de apenas um jogador humano por partida. |
 **Classificação**| Objeto. |
-**Impacto**| Para jogar contra a maquina, seleciona-se o modo single player. <br /> No modo single player você pode desbloquear novos personagens.|
+**Impacto**| Para jogar contra a maquina, seleciona-se o modo single player. <br /> No modo single player você pode desbloquear novos [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens).|
 
 ### 6. Arena
 **Sinônimo**| Cenário, Mapa |
 :--:|:--
 **Noção**| Local onde ocorrerá determinada partida dentro do jogo. |
 **Classificação**| Objeto. |
-**Impacto**| Para jogar a partida é necessário selecionar uma das Arenas. <br> Mapas são desbloqueados conforme o jogador progride no jogo.|
+**Impacto**| Para jogar a partida é necessário selecionar uma das Arenas. <br> Novas arenas são desbloqueados conforme o jogador progride no jogo.|
 
 ### 7. Futevolei
 **Sinônimo**| FutVolei, FootVoley |
