@@ -26,7 +26,7 @@
 - **(3)** Gostaria de um jogo de fácil aprendizado.
 - **(4)** Gostaria de poder jogar sozinho.
 - **(5)** Gostaria que o jogo fosse divertido.
-- **(6)** Gostaria de jogar em diferentes [mapas](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-mapa).
+- **(6)** Gostaria de jogar em diferentes [arenas](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena).
 - **(7)** Gostaria de saber quantos toques restam.
 - **(8)** Gostaria de jogar com diferentes personagens.
 - **(9)** Gostaria saber o placar durante o jogo.
