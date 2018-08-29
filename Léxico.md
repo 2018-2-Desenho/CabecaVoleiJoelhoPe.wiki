@@ -84,7 +84,7 @@ ___
 :--:|:--
 **Noção**| Pessoa estilizada em forma de arte que realiza as ações do jogo.|
 **Classificação**| Objeto. |
-**Impacto**| O jogo baseia-se em dois personagens jogando [futevôlei](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#7-futevolei) em uma [arena](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena). |
+**Impacto**| O jogo baseia-se em dois personagens jogando [futevôlei](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#7-futevolei) em uma [arena](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena). <br /> Novos personagens são desbloqueados conforme o jogador progride no jogo. |
 
 
 ### Modelo:
