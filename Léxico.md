@@ -125,7 +125,7 @@ ___
 ### 14. Saque
 **Sinônimo**| - |
 :--:|:--
-**Noção**| É o primeiro toque na bola para= iniciar um ponto. |
+**Noção**| É o primeiro toque na bola para iniciar um ponto. |
 **Classificação**| Objeto. |
 **Impacto**|O jogador errou o saque e deu o ponto para o adversario.<br>|
 
