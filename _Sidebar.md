@@ -13,6 +13,7 @@ ___
 - [[:eyes: Observação | Obervação]]
 - [[Cenários | Cenários]]
 - [[Storytelling | Storytelling]]
+- [[Diagramas de Causa e Efeito | Diagramas-de-Causa-e-Efeito]]
 
 ___
 #### Dinâmica II
