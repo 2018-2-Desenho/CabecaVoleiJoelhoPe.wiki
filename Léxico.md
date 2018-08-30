@@ -22,9 +22,9 @@ ___
 8. [Menu](#8-menu)
 9. [Personagens](#9-personagens)
 10. [Desbloquear](#10-desbloquear)
-11. [Nível](#11-Nível)
-12. [Rede](#12-Rede)
-13. [Ace](#13-Ace)
+11. [Nível](#11-nível)
+12. [Rede](#12-rede)
+13. [Ace](#13-ace)
 
 
 
