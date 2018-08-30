@@ -6,10 +6,10 @@
 
 ### Cenários
 
-* [Cenário 01](./Cenários/Cenário-01)
-* [Cenário 02](./Cenários/Cenário-02)
-* [Cenário 03](./Cenários/Cenário-03)
-* [Cenário 04](./Cenários/Cenário-04)
-* [Cenário 05](./Cenários/Cenário-05)
-* [Cenário 06](./Cenários/Cenário-06)
-* [Cenário 07](./Cenários/Cenário-07)
+* [Cenário 01](Cenário-01)
+* [Cenário 02](Cenário-02)
+* [Cenário 03](Cenário-03)
+* [Cenário 04](Cenário-04)
+* [Cenário 05](Cenário-05)
+* [Cenário 06](Cenário-06)
+* [Cenário 07](Cenário-07)
