@@ -83,10 +83,10 @@ ___
 **Classificação**| Objeto. |
 **Impacto**| No menu é possível selecionar o modo [single player](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#5-single-player). |
 
-### 9. Personagem
+### 9. Personagens
 **Sinônimo**| Boneco |
 :--:|:--
-**Noção**| Pessoa estilizada em forma de arte que realiza as ações do jogo.|
+**Noção**| Pessoas estilizadas em forma de arte que realizam as ações do jogo.|
 **Classificação**| Objeto. |
 **Impacto**| O jogo baseia-se em dois personagens jogando [futevôlei](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#7-futevolei) em uma [arena](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena). <br /> Novos personagens são desbloqueados conforme o jogador progride no jogo. |
 
