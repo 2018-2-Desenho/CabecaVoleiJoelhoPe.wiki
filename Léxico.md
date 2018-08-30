@@ -19,7 +19,7 @@ ___
 6. [Arena](#6-arena)
 7. [Futevôlei](#7-futevolei)
 8. [Menu](#8-menu)
-9. [Personagens](#9-personagem)
+9. [Personagens](#9-personagens)
 10. [Desbloquear](#10-desbloquear)
 11. [Nível](#11-Nível)
 
@@ -83,10 +83,10 @@ ___
 **Classificação**| Objeto. |
 **Impacto**| No menu é possível selecionar o modo [single player](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#5-single-player). |
 
-### 9. Personagem
+### 9. Personagens
 **Sinônimo**| Boneco |
 :--:|:--
-**Noção**| Pessoa estilizada em forma de arte que realiza as ações do jogo.|
+**Noção**| Pessoas estilizadas em forma de arte que realizam as ações do jogo.|
 **Classificação**| Objeto. |
 **Impacto**| O jogo baseia-se em dois personagens jogando [futevôlei](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#7-futevolei) em uma [arena](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena). <br /> Novos personagens são desbloqueados conforme o jogador progride no jogo. |
 
@@ -95,7 +95,7 @@ ___
 :--:|:--
 **Noção**| Conteúdo não disponibilizado no momento inicial do jogo.|
 **Classificação**| Verbo |
-**Impacto**| O jogo possui diversos [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagem) desbloqueáveis <br> Ao progedir no jogo, o jogador destrava novas [arenas](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena) para jogar. |
+**Impacto**| O jogo possui diversos [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens) desbloqueáveis <br> Ao progedir no jogo, o jogador destrava novas [arenas](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena) para jogar. |
 
 ### 11. Nível
 **Sinônimo**| Níveis, fases |
