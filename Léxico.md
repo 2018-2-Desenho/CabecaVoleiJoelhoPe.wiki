@@ -19,7 +19,7 @@ ___
 6. [Arena](#6-arena)
 7. [Futevôlei](#7-futevolei)
 8. [Menu](#8-menu)
-9. [Personagens](#9-personagens)
+9. [Personagens](#9-personagem)
 10. [Desbloquear](#10-desbloquear)
 11. [Nível](#11-Nível)
 
