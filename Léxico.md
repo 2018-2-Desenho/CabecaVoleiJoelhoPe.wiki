@@ -118,7 +118,7 @@ ___
 ### 13. Ace
 **Sinônimo**| - |
 :--:|:--
-**Noção**|  Um saque que a bola aterrissa diretamente sobre a quadra do adversário sem ser tocada pelo adversário. |
+**Noção**|  Um [saque](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#14-saque) que a bola aterrissa diretamente sobre a quadra do adversário sem ser tocada pelo adversário. |
 **Classificação**| Objeto. |
 **Impacto**|O jogador ganhou com um ace.<br>Dos 7 pontos feitos, 3 foram ace.|
 
