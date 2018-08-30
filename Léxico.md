@@ -7,7 +7,7 @@ Data|Versão|Descrição|Autor(es)
 28/08/2018|0.4|Adicionando Sumário e léxicos: Single player e Arena |Lucas Siqueira e Thiago Ferreira
 29/08/2018|0.5|Adição léxicos futevôlei, menu, personagens |Lucas Siqueira
 29/08/2018|0.6|Adição léxicos Nível e Desbloquear| Thiago Ferreira
-30/08/2018|0.7|Adição léxicos rede, ace |Lucas Siqueira
+30/08/2018|0.7|Adição léxicos rede, ace, saque |Lucas Siqueira
 ___
 
 ## Sumário
@@ -25,7 +25,7 @@ ___
 11. [Nível](#11-nível)
 12. [Rede](#12-rede)
 13. [Ace](#13-ace)
-
+14. [Saque](#14-saque)
 
 
 
@@ -121,6 +121,14 @@ ___
 **Noção**|  Um saque que a bola aterrissa diretamente sobre a quadra do adversário sem ser tocada pelo adversário. |
 **Classificação**| Objeto. |
 **Impacto**|O jogador ganhou com um ace.<br>Dos 7 pontos feitos, 3 foram ace.|
+
+### 14. Saque
+**Sinônimo**| - |
+:--:|:--
+**Noção**| É o primeiro toque na bola para= iniciar um ponto. |
+**Classificação**| Objeto. |
+**Impacto**|O jogador errou o saque e deu o ponto para o adversario.<br>|
+
 
 
 ### Modelo:
