@@ -7,6 +7,7 @@ Data|Versão|Descrição|Autor(es)
 28/08/2018|0.4|Adicionando Sumário e léxicos: Single player e Arena |Lucas Siqueira e Thiago Ferreira
 29/08/2018|0.5|Adição léxicos futevôlei, menu, personagens |Lucas Siqueira
 29/08/2018|0.6|Adição léxicos Nível e Desbloquear| Thiago Ferreira
+30/08/2018|0.7|Adição léxicos rede, ace |Lucas Siqueira
 ___
 
 ## Sumário
@@ -22,6 +23,9 @@ ___
 9. [Personagens](#9-personagens)
 10. [Desbloquear](#10-desbloquear)
 11. [Nível](#11-Nível)
+12. [Rede](#12-Rede)
+12. [Ace](#13-Ace)
+
 
 
 
@@ -103,6 +107,22 @@ ___
 **Noção**| Conteúdo disponibilizado continuamente para progressão dentro do jogo. |
 **Classificação**| Objeto |
 **Impacto**| Conforme o jogador vence as fases ele vai [liberando](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#10-desbloquear) conteúdo. <br> O jogador zerou o jogo após completar todos os níveis|
+
+### 12. Rede
+**Sinônimo**| Tela |
+:--:|:--
+**Noção**| Entrelaçado de fios, de espessura e materiais diversos, usada para dividir a [arena](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena) em dois campos. |
+**Classificação**| Objeto. |
+**Impacto**|A bola bateu na rede e não passou para o campo do adversário.|
+
+### 13. Ace
+**Sinônimo**|  |
+:--:|:--
+**Noção**|  Um saque que a bola aterrissa diretamente sobre a quadra do adversário sem ser tocada pelo adversário. |
+**Classificação**| Objeto. |
+**Impacto**|O jogador ganhou com um ace.<br>Dos 7 pontos feitos, 3 foram ace.|
+
+
 ### Modelo:
 
 ### Título
