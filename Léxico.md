@@ -116,7 +116,7 @@ ___
 **Impacto**|A bola bateu na rede e não passou para o campo do adversário.|
 
 ### 13. Ace
-**Sinônimo**|  |
+**Sinônimo**| - |
 :--:|:--
 **Noção**|  Um saque que a bola aterrissa diretamente sobre a quadra do adversário sem ser tocada pelo adversário. |
 **Classificação**| Objeto. |
