@@ -102,7 +102,7 @@ ___
 **Impacto**| O jogo possui diversos [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens) desbloqueáveis <br> Ao progedir no jogo, o jogador destrava novas [arenas](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena) para jogar. |
 
 ### 11. Nível
-**Sinônimo**| Níveis, fases |
+**Sinônimo**| Níveis, Fases |
 :--:|:--
 **Noção**| Conteúdo disponibilizado continuamente para progressão dentro do jogo. |
 **Classificação**| Objeto |
