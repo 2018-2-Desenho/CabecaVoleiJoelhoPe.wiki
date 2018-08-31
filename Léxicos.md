@@ -8,6 +8,7 @@ Data|Versão|Descrição|Autor(es)
 29/08/2018|0.5|Adição léxicos futevôlei, menu, personagens |Lucas Siqueira
 29/08/2018|0.6|Adição léxicos Nível e Desbloquear| Thiago Ferreira
 30/08/2018|0.7|Adição léxicos rede, ace, saque |Lucas Siqueira
+31/08/2018|0.8|Adição léxicos jogar |Gabriela Moraes
 ___
 
 ## Sumário
@@ -26,6 +27,7 @@ ___
 12. [Rede](#12-rede)
 13. [Ace](#13-ace)
 14. [Saque](#14-saque)
+15. [Jogar](#15-jogar)
 
 
 
@@ -128,6 +130,13 @@ ___
 **Noção**| É o primeiro toque na bola para iniciar um ponto. |
 **Classificação**| Objeto. |
 **Impacto**|O jogador errou o saque e deu o ponto para o adversario.<br>|
+
+### 15. Jogar
+**Sinônimo**| - |
+:--:|:--
+**Noção**|  |
+**Classificação**| Verbo. |
+**Impacto**|<br>|
 
 
 
