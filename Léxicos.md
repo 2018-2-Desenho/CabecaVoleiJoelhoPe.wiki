@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor(es)
 29/08/2018|0.5|Adição léxicos futevôlei, menu, personagens |Lucas Siqueira
 29/08/2018|0.6|Adição léxicos Nível e Desbloquear| Thiago Ferreira
 30/08/2018|0.7|Adição léxicos rede, ace, saque |Lucas Siqueira
-31/08/2018|0.8|Adição léxicos jogar, jogo, jogador |Gabriela Moraes
+31/08/2018|0.8|Adição léxicos jogar, jogo, jogador, rally, sacador |Gabriela Moraes
 ___
 
 ## Sumário
@@ -30,6 +30,8 @@ ___
 15. [Jogar](#15-jogar)
 16. [Jogo](#16-jogo)
 17. [Jogador](#17-jogador)
+18. [Rally](#18-rally)
+19. [Sacador](#19-sacador)
 
 
 ___
@@ -147,6 +149,20 @@ ___
 **Impacto**|<br>|
 
 ### 17. Jogador
+**Sinônimo**| - |
+:--:|:--
+**Noção**|  |
+**Classificação**| Objeto. |
+**Impacto**|<br>|
+
+### 18. Rally
+**Sinônimo**| Disputa |
+:--:|:--
+**Noção**|  |
+**Classificação**| Estado. |
+**Impacto**|<br>|
+
+### 19. Sacador
 **Sinônimo**| - |
 :--:|:--
 **Noção**|  |
