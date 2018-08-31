@@ -8,7 +8,7 @@ ___
 
 #### Dinâmica I
 - [[:question: 5W2H | 5W2H]]
-- [[:books: Léxicos | Léxico]]
+- [[:books: Léxicos | Léxicos]]
 - [[:collision: Introspecção | Introspecção]]
 - [[:eyes: Observação | Obervação]]
 - [[Cenários | Cenários]]
