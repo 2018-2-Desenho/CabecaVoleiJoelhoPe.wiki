@@ -8,7 +8,7 @@ Data|Versão|Descrição|Autor(es)
 29/08/2018|0.5|Adição léxicos futevôlei, menu, personagens |Lucas Siqueira
 29/08/2018|0.6|Adição léxicos Nível e Desbloquear| Thiago Ferreira
 30/08/2018|0.7|Adição léxicos rede, ace, saque |Lucas Siqueira
-31/08/2018|0.8|Adição léxicos jogar |Gabriela Moraes
+31/08/2018|0.8|Adição léxicos jogar, jogo |Gabriela Moraes
 ___
 
 ## Sumário
@@ -28,7 +28,7 @@ ___
 13. [Ace](#13-ace)
 14. [Saque](#14-saque)
 15. [Jogar](#15-jogar)
-
+16. [Jogo](#15-jogo)
 
 
 ___
@@ -138,13 +138,9 @@ ___
 **Classificação**| Verbo. |
 **Impacto**|<br>|
 
-
-
-### Modelo:
-
-### Título
-**Sinônimo**| -
+### 16. Jogo
+**Sinônimo**| - |
 :--:|:--
-**Noção**| - O que significa o símbolo. <br /> - Definição quase de "dicionário".
-**Classificação**| - O que é o símbolo. <br />
-**Impacto**|- Mostrar o termo sendo usado no domínio. <br /> - Ocorrências do símbolo na aplicação. <br /> - Descreve efeito/uso/ocorrência do símbolo na aplicação ou do efeito de algo na aplicação sobre o símbolo (conotação).
+**Noção**|  |
+**Classificação**| Objeto. |
+**Impacto**|<br>|
