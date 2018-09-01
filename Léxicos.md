@@ -39,44 +39,44 @@ ___
 ### 1. Powers
 **Sinônimo**| Poderes, Especiais.
 :--:|:--
-**Noção**| É uma habilidade especial habilitada no jogo. <br />
+**Noção**| É uma habilidade especial habilitada no [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo). <br />
 **Classificação**| Objeto. <br />
-**Impacto**| Ao habilitar um power o jogador leva vantagem no jogo. <br /> O power pode dificultar o ponto para o adversário. <br />
+**Impacto**| Ao habilitar um power o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) leva vantagem no [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo). <br /> O power pode dificultar o ponto para o adversário. <br />
 
 ### 2. Bot
 **Sinônimo**| Robo, Computador, IA. |
 :--:|:--
-**Noção**| Inteligência programada para jogar o jogo.|
+**Noção**| Inteligência programada para [jogar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#15-jogar) o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo).|
 **Classificação**| Objeto. |
-**Impacto**| O jogo [single player](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#5-single-player) consiste em jogar contra o Bot. |
+**Impacto**| O [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo) [single player](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#5-single-player) consiste em [jogar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#15-jogar) contra o Bot. |
 
 ### 3. Revanche
 **Sinônimo**| Rematch.|
 :--:|:--
-**Noção**| Jogar novamente uma partida. |
+**Noção**| [jogar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#15-jogar) novamente uma partida. |
 **Classificação**| Objeto. |
-**Impacto**| Depois de derrotado, o jogador quis uma revanche. |
+**Impacto**| Depois de derrotado, o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) quis uma revanche. |
 
 ### 4. Multiplayer
 **Sinônimo**| Versus. |
 :--:|:--
-**Noção**| Modo de jogo com mais de um jogador humano |
+**Noção**| Modo de [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo) com mais de um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) humano |
 **Classificação**| Objeto. |
-**Impacto**| Para jogar com seu amigo, ele selecionou o modo multiplayer. |
+**Impacto**| Para [jogar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#15-jogar) com seu amigo, ele selecionou o modo multiplayer. |
 
 ### 5. Single Player
 **Sinônimo**| Solo. |
 :--:|:--
-**Noção**| Modo de jogo que possibilita a participação de apenas um jogador humano por partida. |
+**Noção**| Modo de [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo) que possibilita a participação de apenas um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) humano por partida. |
 **Classificação**| Objeto. |
-**Impacto**| Para jogar contra a maquina, seleciona-se o modo single player. <br /> No modo single player você pode desbloquear novos [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens).|
+**Impacto**| Para [jogar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#15-jogar) contra a maquina, seleciona-se o modo single player. <br /> No modo single player você pode desbloquear novos [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens).|
 
 ### 6. Arena
 **Sinônimo**| Cenário, Mapa, Ambiente. |
 :--:|:--
-**Noção**| Local onde ocorrerá determinada partida dentro do jogo. |
+**Noção**| Local onde ocorrerá determinada partida dentro do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo). |
 **Classificação**| Objeto. |
-**Impacto**| Para jogar a partida é necessário selecionar uma das Arenas. <br> Novas arenas são desbloqueados conforme o jogador progride no jogo.|
+**Impacto**| Para [jogar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#15-jogar) a partida é necessário selecionar uma das Arenas. <br> Novas arenas são desbloqueados conforme o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) progride no [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo).|
 
 ### 7. Futevolei
 **Sinônimo**| FutVolei, FootVoley. |
@@ -88,30 +88,30 @@ ___
 ### 8. Menu
 **Sinônimo**| Home |
 :--:|:--
-**Noção**| lista de opções ou entradas postas à disposição do usuário.  |
+**Noção**| lista de opções ou entradas postas à disposição do [usuário](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador).  |
 **Classificação**| Objeto. |
 **Impacto**| No menu é possível selecionar o modo [single player](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#5-single-player). |
 
 ### 9. Personagens
 **Sinônimo**| Boneco |
 :--:|:--
-**Noção**| Pessoas estilizadas em forma de arte que realizam as ações do jogo.|
+**Noção**| Pessoas estilizadas em forma de arte que realizam as ações do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo).|
 **Classificação**| Objeto. |
-**Impacto**| O jogo baseia-se em dois personagens jogando [futevôlei](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#7-futevolei) em uma [arena](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena). <br /> Novos personagens são desbloqueados conforme o jogador progride no jogo. |
+**Impacto**| O [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo) baseia-se em dois personagens jogando [futevôlei](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#7-futevolei) em uma [arena](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena). <br /> Novos personagens são desbloqueados conforme o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) progride no jogo. |
 
 ### 10. Desbloquear
 **Sinônimo**| Destravar, Liberar |
 :--:|:--
-**Noção**| Conteúdo não disponibilizado no momento inicial do jogo.|
+**Noção**| Conteúdo não disponibilizado no momento inicial do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo).|
 **Classificação**| Verbo |
-**Impacto**| O jogo possui diversos [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens) desbloqueáveis <br> Ao progedir no jogo, o jogador destrava novas [arenas](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena) para jogar. |
+**Impacto**| O [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo) possui diversos [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens) desbloqueáveis <br> Ao progedir no [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo), o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) destrava novas [arenas](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena) para jogar. |
 
 ### 11. Nível
 **Sinônimo**| Níveis, Fases |
 :--:|:--
-**Noção**| Conteúdo disponibilizado continuamente para progressão dentro do jogo. |
+**Noção**| Conteúdo disponibilizado continuamente para progressão dentro do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo). |
 **Classificação**| Objeto |
-**Impacto**| Conforme o jogador vence as fases ele vai [liberando](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#10-desbloquear) conteúdo. <br> O jogador zerou o jogo após completar todos os níveis|
+**Impacto**| Conforme o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) vence as fases ele vai [liberando](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#10-desbloquear) conteúdo. <br> O [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) zerou o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo) após completar todos os níveis|
 
 ### 12. Rede
 **Sinônimo**| Tela |
@@ -125,14 +125,14 @@ ___
 :--:|:--
 **Noção**|  Um [saque](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#14-saque) que a bola aterrissa diretamente sobre a quadra do adversário sem ser tocada pelo adversário. |
 **Classificação**| Objeto. |
-**Impacto**|O jogador ganhou com um ace.<br>Dos 7 pontos feitos, 3 foram ace.|
+**Impacto**|O [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) ganhou com um ace.<br>Dos 7 pontos feitos, 3 foram ace.|
 
 ### 14. Saque
 **Sinônimo**| - |
 :--:|:--
 **Noção**| É o primeiro toque na bola para iniciar um ponto. |
 **Classificação**| Objeto. |
-**Impacto**|O jogador errou o saque e deu o ponto para o adversario.<br>|
+**Impacto**|O [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) errou o saque e deu o ponto para o adversário.<br>|
 
 ### 15. Jogar
 **Sinônimo**| -
@@ -146,14 +146,14 @@ ___
 :--:|:--
 **Noção**| Programa de computador com intuito de divertir/ entreter os seus [usuários](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador)
 **Classificação**| Objeto.
-**Impacto**|- O jogador faz o download do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Para começar a [jogar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#15-jogar), o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) precisa executar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br/> - Para encerrar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo), o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) precisa selecionar no [menu](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#8-menu) a opção "Sair"<br/> - Ao selecionar a opção "Configurações" no [menu](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#8-menu), o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) pode fazer alguns ajustes no [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)
+**Impacto**|- O [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) faz o download do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Para começar a [jogar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#15-jogar), o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) precisa executar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br/> - Para encerrar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo), o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) precisa selecionar no [menu](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#8-menu) a opção "Sair"<br/> - Ao selecionar a opção "Configurações" no [menu](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#8-menu), o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) pode fazer alguns ajustes no [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)
 
 ### 17. Jogador
 **Sinônimo**| Jogadores, usuário, usuários |
 :--:|:--
 **Noção**| Pessoa que pratica a ação de [jogar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#15-jogar) e interage com o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)
 **Classificação**| Objeto.
-**Impacto**|- Pode iniciar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Pode encerrar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br>- Pode fazer ajustes no [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Pode consultar as instruções do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Pode desafiar uma amigo para um [partida](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br>
+**Impacto**|- Pode iniciar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Pode encerrar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br>- Pode fazer ajustes no [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Pode consultar as instruções do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Pode desafiar um amigo para um [partida](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br>
 
 ### 18. Rally
 **Sinônimo**| Disputa, ponto
