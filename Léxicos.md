@@ -41,7 +41,7 @@ ___
 :--:|:--
 **Noção**| É uma habilidade especial habilitada no [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo). <br />
 **Classificação**| Objeto. <br />
-**Impacto**| Ao habilitar um power o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) leva vantagem no [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo). <br /> O power pode dificultar o ponto para o adversário. <br />
+**Impacto**| Ao habilitar um power o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) leva vantagem no [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo). <br /> O power pode dificultar o ponto para o [adversário](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#20-advers%C3%A1rio). <br />
 
 ### 2. Bot
 **Sinônimo**| Robo, Computador, IA. |
@@ -118,12 +118,12 @@ ___
 :--:|:--
 **Noção**| Entrelaçado de fios, de espessura e materiais diversos, usada para dividir a [arena](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena) em dois campos. |
 **Classificação**| Objeto. |
-**Impacto**|A bola bateu na rede e não passou para o campo do adversário.|
+**Impacto**|A bola bateu na rede e não passou para o campo do [adversário](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#20-advers%C3%A1rio).|
 
 ### 13. Ace
 **Sinônimo**| - |
 :--:|:--
-**Noção**|  Um [saque](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#14-saque) que a bola aterrissa diretamente sobre a quadra do adversário sem ser tocada pelo adversário. |
+**Noção**|  Um [saque](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#14-saque) que a bola aterrissa diretamente sobre a quadra do [adversário](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#20-advers%C3%A1rio) sem ser tocada pelo [adversário](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#20-advers%C3%A1rio). |
 **Classificação**| Objeto. |
 **Impacto**|O [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) ganhou com um ace.<br>Dos 7 pontos feitos, 3 foram ace.|
 
@@ -132,7 +132,7 @@ ___
 :--:|:--
 **Noção**| É o primeiro toque na bola para iniciar um ponto. |
 **Classificação**| Objeto. |
-**Impacto**|O [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) errou o saque e deu o ponto para o adversário.<br>|
+**Impacto**|O [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) errou o saque e deu o ponto para o [adversário](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#20-advers%C3%A1rio).<br>|
 
 ### 15. Jogar
 **Sinônimo**| -
