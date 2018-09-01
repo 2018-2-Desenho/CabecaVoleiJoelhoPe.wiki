@@ -135,43 +135,43 @@ ___
 **Impacto**|O jogador errou o saque e deu o ponto para o adversario.<br>|
 
 ### 15. Jogar
-**Sinônimo**| - |
+**Sinônimo**| -
 :--:|:--
-**Noção**|  |
-**Classificação**| Verbo. |
-**Impacto**|<br>|
+**Noção**| - Tarefa realizada pelo [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador)<br/> - Acontece quando o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) inicia uma partida do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)
+**Classificação**| Verbo.
+**Impacto**|Ao jogar,<br/> - O [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) começa uma partida virtual de [futevôlei](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#7-futevolei) contra outro [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) ou um [bot](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#2-bot) ;<br> - Dependendo do resultado da partida, o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) pode desbloquear novas [arenas](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#6-arena) e [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#9-personagens)
 
 ### 16. Jogo
-**Sinônimo**| - |
+**Sinônimo**| Partida, disputa |
 :--:|:--
-**Noção**|  |
-**Classificação**| Objeto. |
-**Impacto**|<br>|
+**Noção**| Programa de computador com intuito de divertir/ entreter os seus [usuários](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador)
+**Classificação**| Objeto.
+**Impacto**|- O jogador faz o download do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Para começar a [jogar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#15-jogar), o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) precisa executar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br/> - Para encerrar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo), o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) precisa selecionar no [menu](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#8-menu) a opção "Sair"<br/> - Ao selecionar a opção "Configurações" no [menu](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#8-menu), o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) pode fazer alguns ajustes no [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)
 
 ### 17. Jogador
-**Sinônimo**| - |
+**Sinônimo**| Jogadores, usuário, usuários |
 :--:|:--
-**Noção**|  |
-**Classificação**| Objeto. |
-**Impacto**|<br>|
+**Noção**| Pessoa que pratica a ação de [jogar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#15-jogar) e interage com o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)
+**Classificação**| Objeto.
+**Impacto**|- Pode iniciar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Pode encerrar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br>- Pode fazer ajustes no [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Pode consultar as instruções do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Pode desafiar uma amigo para um [partida](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br>
 
 ### 18. Rally
-**Sinônimo**| Disputa |
+**Sinônimo**| Disputa, ponto
 :--:|:--
-**Noção**|  |
-**Classificação**| Estado. |
-**Impacto**|<br>|
+**Noção**|  Conjunto de ações que ocorrem desde o [saque](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#14-saque) até o momento que a bola é considerada fora de jogo
+**Classificação**| Estado.
+**Impacto**|- Para iniciar um [rally](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#18-rally), é preciso efetuar um [saque](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#14-saque)<br>- Para encerrar um [rally](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#18-rally), a bola precisa estar fora de jogo, ou seja, ter sido jogada fora da área demarcada, o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) ter dado mais de 3 toques na bola, entre outros
 
 ### 19. Sacador
 **Sinônimo**| - |
 :--:|:--
-**Noção**|  |
-**Classificação**| Objeto. |
-**Impacto**|<br>|
+**Noção**|  Aquele que efetua o [saque](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#14-saque)
+**Classificação**| Objeto.
+**Impacto**|- Efetua o [saque](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#14-saque) dentro da quadra adversária <br> - Efetua o [saque](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#14-saque) fora da quadra adversária
 
 ### 20. Adversário
-**Sinônimo**| - |
+**Sinônimo**| Oponente |
 :--:|:--
-**Noção**|  |
-**Classificação**| Objeto. |
-**Impacto**|<br>|
+**Noção**| [Jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) oposto, contrário
+**Classificação**| Objeto.
+**Impacto**|- Pode ganhar do outro [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador)<br> - Pode ser derrotado pelo outro [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador)
