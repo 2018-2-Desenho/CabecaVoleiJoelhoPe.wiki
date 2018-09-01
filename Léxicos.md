@@ -142,7 +142,7 @@ ___
 **Impacto**|Ao jogar,<br/> - O [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) começa uma partida virtual de [futevôlei](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#7-futevolei) contra outro [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) ou um [bot](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#2-bot) ;<br> - Dependendo do resultado da partida, o [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) pode desbloquear novas [arenas](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#6-arena) e [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#9-personagens)
 
 ### 16. Jogo
-**Sinônimo**| Partida, disputa |
+**Sinônimo**| - |
 :--:|:--
 **Noção**| Programa de computador com intuito de divertir/ entreter os seus [usuários](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador)
 **Classificação**| Objeto.
@@ -153,7 +153,7 @@ ___
 :--:|:--
 **Noção**| Pessoa que pratica a ação de [jogar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#15-jogar) e interage com o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)
 **Classificação**| Objeto.
-**Impacto**|- Pode iniciar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Pode encerrar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br>- Pode fazer ajustes no [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Pode consultar as instruções do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Pode desafiar um amigo para um [partida](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br>
+**Impacto**|- Pode iniciar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Pode encerrar o [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br>- Pode fazer ajustes no [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Pode consultar as instruções do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo)<br> - Pode desafiar um amigo para uma partida<br>
 
 ### 18. Rally
 **Sinônimo**| Disputa, ponto
