@@ -185,7 +185,7 @@ ___
 **Noção**| [Juiz](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#21-juiz) Aquele que é responsável pelo cumprimento das regras
 **Classificação**| Objeto.
 **Impacto**|- Confirma o pontos na partida do [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador)
-- registra e exibe os pontos da partida no [placar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#22-placar)
+
 
 ### 22. Placar
 **Sinônimo**|  |
