@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor(es)
 29/08/2018|0.6|Adição léxicos Nível e Desbloquear| Thiago Ferreira
 30/08/2018|0.7|Adição léxicos rede, ace, saque |Lucas Siqueira
 31/08/2018|0.8|Adição léxicos jogar, jogo, jogador, rally, sacador, adversário |Gabriela Moraes
-02/09/2018|0.8|Adição léxicos juiz, placar, bloqueio, set point, match point |Eduardo Lopes Brasil
+02/09/2018|0.8|Adição léxicos juiz, placar, bloqueio, set point, match point, cortada |Eduardo Lopes Brasil
 ___
 
 ## Sumário
@@ -38,7 +38,8 @@ ___
 22. [Placar](#22-placar)
 23. [Bloqueio](#23-bloqueio)
 24. [Set Point](#24-setPoint)
-25. [Match Point](#23-matchPoint)
+25. [Match Point](#25-matchPoint)
+26. [Cortada](#26-cortada)
 
 ___
 
@@ -217,3 +218,10 @@ ___
 **Noção**| [Match Point](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#23-bloqueio) Quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) tem apenas um ponto restante para finalizar a partida
 **Classificação**| verbo.
 **Impacto**|- caso confirme o ultimo a partida será considerada ganha pelo[jogador] responsável pelo Match point(https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#24-matchPoint)<br> 
+
+### 25. Cortada
+**Sinônimo**|  |
+:--:|:--
+**Noção**| A [cortada](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#25-cortada) é quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) corre em direção a bola e a golpeia em suspensão sobre a rede
+**Classificação**| verbo.
+**Impacto**|-  caso a cortada seja bem sucedida o responsável pela mesma recebera um ponto a mais no placar do jogo
