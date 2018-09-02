@@ -5,20 +5,22 @@
 |:--:|:--:|:--:|:--:|
 | 26/08/2018 | 0.1 | Criação do documento | Guilherme Marques |
 | 28/08/2018 | 0.2 | Adicionando tópicos de Tema, tamanho do time e uma influencia | Guilherme Marques |
-
+| 02/09/2018 | 0.3 | Adicionando tópicos de gênero, Modelo de monetização, recursos necessários | Eduardo Lopes Brasil |
 ___
 
 # 1. Visão Geral
 ## 1.1 Tema / Cenario / Genero
 <p align ="justify">O tema do jogo é o esporte FootVoley. O jogo foi inspirado nas mecanicas dos jogos HeadVoley. </p>
+<p align ="justify">O jogo pode ser classificado dentro do gênero de esportes.
 
 ## 1.2 Resumo das principais mecânicas
 
 ## 1.3 Plataformas Almejadas
 
 
-## 1.4 Modelo De Monetização
-<p align ="justify">  </p>
+## 1.4 Modelo de monetização
+<p align ="justify"> A monetização será realizada através de perfis distintos dentro do jogo, free player e pro player o  
+free player terá acesso somente ao recursos mais simples do jogo, já o perfil pro player poderá selecionar arenas, powers, roupas e personagens exclusivos para a função pró do jogo </p>
 
 ## 1.5 Escopo do Projeto
 ### 1.5.1 Escala de Tempo do Jogo
@@ -87,6 +89,12 @@ ___
 <p align ="justify">  </p>
 
 # 4. Recursos Necessários
+Os Recursos que serão utilizados no jogo serão: 
+
+O jogo será construído utilizando a linguagem de programação Java
+
+A principio o jogo não contará com editor de niveis
+
 ## 4.1 2D
 ### 4.1.1 Texturas
 <p align ="justify">  </p>
