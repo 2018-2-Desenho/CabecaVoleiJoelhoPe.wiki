@@ -7,7 +7,7 @@
 ### Sumário
 
 1. [Introdução](#1-introdução)
-2. [Mapa Mental - "O que o jogo precisa?"](#2-Mapa-Mental---O-que-o-jogo-precisa)
+2. [Mapa Mental - "O que o jogo precisa?"](#2-mapa-mental---"o-que-o-jogo-precisa?")
 3. [Referências](#5-referências)
 
 ### 1. Introdução
