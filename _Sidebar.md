@@ -7,6 +7,7 @@ ___
 ___
 
 #### Dinâmica I
+- [[:calendar: Cronograma | Cronograma]]
 - [[:question: 5W2H | 5W2H]]
 - [[:collision: Introspecção | Introspecção]]
 - [[:pencil: Storytelling | Storytelling]]
