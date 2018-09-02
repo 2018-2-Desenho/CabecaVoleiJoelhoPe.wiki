@@ -11,7 +11,7 @@
 3. [Referências](#5-referências)
 
 ### 1. Introdução
-Mapa mental é uma ferramenta pedagógica de organização de ideias por meio de palavras-chave, cores e imagens em uma estrutura que se irradia a partir de um centro. Os desenhos de mapas mentais beneficiam o aprendizado e, consequentemente, aprimoram a produtividade pessoal [1].
+Mapa mental é uma ferramenta pedagógica de organização de ideias por meio de palavras-chave, cores e imagens em uma estrutura que se irradia a partir de um centro. Os desenhos de mapas mentais beneficiam o aprendizado e, consequentemente, aprimoram a produtividade [1].
 
 ### 2. Mapa Mental - "O que o jogo precisa?"
 
