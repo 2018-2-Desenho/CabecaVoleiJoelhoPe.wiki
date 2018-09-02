@@ -6,6 +6,7 @@
 | 26/08/2018 | 0.3 | Adição da Introdução | Lucas Siqueira e Lucas Pereira |
 | 26/08/2018 | 0.4 | Adição do Sumário | Lucas Siqueira |
 | 28/08/2018 | 0.5 | Linkagem de léxicos | Lucas Siqueira |
+| 02/09/2018 | 0.6 | Linkagem do léxico de jogar | Lucas Lermen |
 
 
 ## Sumário
@@ -22,13 +23,13 @@
 ## 2. Aspectos levantados
 
 - **(1)** Gostaria de ter menus intuitivos.
-- **(2)** Gostaria de poder jogar com amigos.
+- **(2)** Gostaria de poder [jogar](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#15-jogar) com amigos.
 - **(3)** Gostaria de um jogo de fácil aprendizado.
-- **(4)** Gostaria de poder jogar sozinho.
+- **(4)** Gostaria de poder [jogar](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#15-jogar) sozinho.
 - **(5)** Gostaria que o jogo fosse divertido.
-- **(6)** Gostaria de jogar em diferentes [arenas](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena).
+- **(6)** Gostaria de [jogar](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#15-jogar) em diferentes [arenas](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena).
 - **(7)** Gostaria de saber quantos toques restam.
-- **(8)** Gostaria de jogar com diferentes [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens).
+- **(8)** Gostaria de [jogar](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#15-jogar) com diferentes [personagens](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#9-personagens).
 - **(9)** Gostaria saber o placar durante o jogo.
 - **(10)** Gostaria de ser informado sobre as regras do jogo.
 - **(11)** Gostaria de ter 2 pontos de vantagem para ganhar, mesmo que o placar definido seja alcançado.
@@ -37,9 +38,9 @@
 - **(14)** Gostaria de salvar meu progresso.
 - **(15)** Gostaria que os controles fossem indicados na tela de jogo.
 - **(16)** Gostaria que o jogo contasse com [powers](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#1-powers), para que não seja tão previsível.
-- **(17)** Gostaria de sempre ter opção de retornar ao menu anterior ou desistir de uma partida, para que eu tenha a liberdade de parar de jogar a qualquer momento.
-- **(18)** Gostaria que ao jogar sozinho, o jogo suba o nível de dificuldade gradualmente conforme meu progresso
-- **(19)** Gostaria que ao jogar com um amigo, o jogo me possibilitar jogar uma [revanche](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#3-revanche) logo após uma partida.
+- **(17)** Gostaria de sempre ter opção de retornar ao menu anterior ou desistir de uma partida, para que eu tenha a liberdade de parar de [jogar](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#15-jogar) a qualquer momento.
+- **(18)** Gostaria que ao [jogar](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#15-jogar) sozinho, o jogo suba o nível de dificuldade gradualmente conforme meu progresso
+- **(19)** Gostaria que ao [jogar](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#15-jogar) com um amigo, o jogo me possibilitar jogar uma [revanche](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#3-revanche) logo após uma partida.
 - **(20)** Gostaria que não houvesse bola ‘fora’, mas sim que ela rebata nas bordas do jogo tornando-o  mais dinâmico.
 
 
