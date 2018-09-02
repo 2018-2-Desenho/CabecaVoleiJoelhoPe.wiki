@@ -8,12 +8,12 @@ ___
 
 #### Dinâmica I
 - [[:question: 5W2H | 5W2H]]
-- [[:books: Léxicos | Léxicos]]
 - [[:collision: Introspecção | Introspecção]]
+- [[:pencil: Storytelling | Storytelling]]
 - [[:eyes: Observação | Obervação]]
-- [[Cenários | Cenários]]
-- [[Storytelling | Storytelling]]
-- [[Diagramas de Causa e Efeito | Diagramas-de-Causa-e-Efeito]]
+- [[:books: Léxicos | Léxicos]]
+- [[:sunrise_over_mountains:  Cenários | Cenários]]
+- [[:fish: Diagramas de Causa e Efeito | Diagramas-de-Causa-e-Efeito]]
 
 ___
 #### Dinâmica II
