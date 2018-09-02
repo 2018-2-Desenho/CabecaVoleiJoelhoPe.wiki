@@ -9,7 +9,7 @@ Data|Versão|Descrição|Autor(es)
 29/08/2018|0.6|Adição léxicos Nível e Desbloquear| Thiago Ferreira
 30/08/2018|0.7|Adição léxicos rede, ace, saque |Lucas Siqueira
 31/08/2018|0.8|Adição léxicos jogar, jogo, jogador, rally, sacador, adversário |Gabriela Moraes
-02/09/2018|0.8|Adição léxicos juiz, placar, bloqueio |Eduardo Lopes Brasil
+02/09/2018|0.8|Adição léxicos juiz, placar, bloqueio, set point, match point |Eduardo Lopes Brasil
 ___
 
 ## Sumário
@@ -36,6 +36,9 @@ ___
 20. [Adversário](#20-adversário)
 21. [Juíz](#21-juíz)
 22. [Placar](#22-placar)
+23. [Bloqueio](#23-bloqueio)
+24. [Set Point](#24-setPoint)
+25. [Match Point](#23-matchPoint)
 
 ___
 
@@ -191,12 +194,26 @@ ___
 :--:|:--
 **Noção**| [Placar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) Aquele que é responsável pelo registro de pontos do jogo 
 **Classificação**| Objeto.
-**Impacto**|- ha um acréscimo na pontuação do placar toda vez que a bola tocar o solo de uma equipe de um [jogador]()<br> - registra e exibe os pontos da partida no [placar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#22-jogador)
+**Impacto**|- ha um acréscimo na pontuação do placar toda vez que a bola tocar o solo de uma equipe de um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador)<br> - registra e exibe os pontos da partida no [placar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#22-jogador)
 
 ### 23. Bloqueio
 **Sinônimo**|  |
 :--:|:--
 **Noção**| [Bloqueio](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#23-bloqueio) Quando um [jogador] impede que a bola passe para o seu lado saltando 
 **Classificação**| verbo.
-**Impacto**|- retorno da bola ao lado jogador atacante [jogador]()<br> 
+**Impacto**|- retorno da bola ao lado jogador atacante [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador)<br> 
 - retorno da bola para fora gerando um novo ponto no [placar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#22-jogador)
+
+### 23. SetPoint
+**Sinônimo**|  |
+:--:|:--
+**Noção**| [SetPoint](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#24-setPoint) Quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) tem a chance de finalizar o set 
+**Classificação**| verbo.
+**Impacto**|- caso confirme o ultimo ponto o set será considerado ganho pelo [jogador]()<br> 
+
+### 23. Match Point
+**Sinônimo**|  |
+:--:|:--
+**Noção**| [Match Point](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#23-bloqueio) Quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) tem apenas um ponto restante para finalizar a partida
+**Classificação**| verbo.
+**Impacto**|- caso confirme o ultimo a partida será considerada ganha pelo[jogador] responsável pelo Match point(https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#24-matchPoint)<br> 
