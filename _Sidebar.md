@@ -19,6 +19,7 @@ ___
 
 ___
 #### Dinâmica II
+- [[:memo: Descrição da metodologia | Descrição-da-metodologia]]
 - [[:arrows_counterclockwise: Diagrama da Metodologia | Diagrama-da-Metodologia]]
 
 ___
