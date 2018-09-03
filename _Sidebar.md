@@ -35,6 +35,18 @@ ___
 #### Iniciativas Extras
 
 ___
+##### Sprints
+- [[:watch: Sprint 0/Pré-Fase | Sprint 0]]
+- [[:x: Sprint 1 | Sprint 1]]
+- [[:x: Sprint 2 | Sprint 2]]
+- [[:x: Sprint 3 | Sprint 3]]
+- [[:x: Sprint 4 | Sprint 4]]
+- [[:x: Sprint 5 | Sprint 5]]
+- [[:x: Sprint 6 | Sprint 6]]
+- [[:x: Sprint 7 | Sprint 7]]
+- [[:x: Sprint 8 | Sprint 8]]
+- [[:x: Sprint 9 | Sprint 9]]
+
 ##### Documentos
 - [[:speech_balloon: Argumentação | Argumentação]]
 
