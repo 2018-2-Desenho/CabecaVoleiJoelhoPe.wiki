@@ -186,42 +186,41 @@ ___
 ### 21. Juiz
 **Sinônimo**| Arbitro |
 :--:|:--
-**Noção**| [Juiz](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#21-juiz) Aquele que é responsável pelo cumprimento das regras
+**Noção**| Aquele que é responsável pelo cumprimento das regras
 **Classificação**| Objeto.
 **Impacto**|- Confirma o pontos na partida do [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador)
 
 ### 22. Placar
 **Sinônimo**|  |
 :--:|:--
-**Noção**| [Placar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) Aquele que é responsável pelo registro de pontos do jogo 
+**Noção**| Aquele que é responsável pelo registro de pontos do jogo 
 **Classificação**| Objeto.
-**Impacto**|- ha um acréscimo na pontuação do placar toda vez que a bola tocar o solo de uma equipe de um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador)<br> - registra e exibe os pontos da partida no [placar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#22-jogador)
+**Impacto**|- Há um acréscimo na pontuação do placar toda vez que a bola tocar o solo de uma equipe de um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador)<br> - registra e exibe os pontos da partida no [placar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#22-jogador)
 
 ### 23. Bloqueio
 **Sinônimo**|  |
 :--:|:--
-**Noção**| [Bloqueio](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#23-bloqueio) Quando um [jogador] impede que a bola passe para o seu lado saltando 
-**Classificação**| verbo.
-**Impacto**|- retorno da bola ao lado jogador atacante [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador)<br> 
-- retorno da bola para fora gerando um novo ponto no [placar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#22-jogador)
+**Noção**| Quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) impede que a bola passe para o seu lado saltando 
+**Classificação**| Objeto.
+**Impacto**|- Retorno da bola ao lado jogador atacante [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador)<br>- Retorno da bola para fora gerando um novo ponto no [placar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#22-jogador)|
 
 ### 23. SetPoint
 **Sinônimo**|  |
 :--:|:--
-**Noção**| [SetPoint](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#24-setPoint) Quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) tem a chance de finalizar o set 
-**Classificação**| verbo.
-**Impacto**|- caso confirme o ultimo ponto o set será considerado ganho pelo [jogador]()<br> 
+**Noção**| Quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) tem a chance de finalizar o set 
+**Classificação**| Objeto.
+**Impacto**|- Caso confirme o ultimo ponto o set será considerado ganho pelo [jogador]()<br> 
 
 ### 23. Match Point
 **Sinônimo**|  |
 :--:|:--
-**Noção**| [Match Point](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#23-bloqueio) Quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) tem apenas um ponto restante para finalizar a partida
-**Classificação**| verbo.
-**Impacto**|- caso confirme o ultimo a partida será considerada ganha pelo[jogador] responsável pelo Match point(https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#24-matchPoint)<br> 
+**Noção**| Quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) tem apenas um ponto restante para finalizar a partida
+**Classificação**| Objeto.
+**Impacto**|- Caso confirme o ultimo a partida será considerada ganha pelo[jogador] responsável pelo [Match point](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#24-matchPoint)<br> 
 
 ### 25. Cortada
 **Sinônimo**|  |
 :--:|:--
-**Noção**| A [cortada](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#25-cortada) é quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) corre em direção a bola e a golpeia em suspensão sobre a rede
-**Classificação**| verbo.
-**Impacto**|-  caso a cortada seja bem sucedida o responsável pela mesma recebera um ponto a mais no placar do jogo
+**Noção**| Quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) corre em direção a bola e a golpeia em suspensão sobre a rede
+**Classificação**| Objeto.
+**Impacto**|- Caso a cortada seja bem sucedida o responsável pela mesma recebera um ponto a mais no placar do jogo
