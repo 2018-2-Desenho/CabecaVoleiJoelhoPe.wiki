@@ -2,6 +2,7 @@
 | Data | Versão | Descrição | Autor |
 |-|-|-|-|
 | 03/09/2018 | 0.1 | Criação do documento | Lucas Lermen |
+| 03/09/2018 | 0.1 | Adição do SCRUM, KANBAN e XP | Lucas Lermen |
 
 ## Sumário
 
@@ -41,7 +42,7 @@
 
 ## 4. eXtreme Programming
 
-<p align="justify">O XP, ou Extreme Programming, é uma metodologia de desenvolvimento de software que tem como objetivo principal levar ao extremo boas práticas de programação e boas práticas para o desenvolvimento de software no geral. O XP é uma metodologia baseada em valores, que definem uma maneira harmoniosa de trabalho na equipe de desenvolvimento.
+<p align="justify">O XP, ou Extreme Programming, é uma metodologia de desenvolvimento de software que tem como objetivo principal levar ao extremo boas práticas de programação e boas práticas para o desenvolvimento de software no geral. O XP é uma metodologia baseada em valores, que definem uma maneira harmoniosa de trabalho na equipe de desenvolvimento.[4]
 
 <p align="justify">O foco desta metodologia é no desenvolvimento incremental e iterativo de sistemas orientados à objetos nos quais os requisitos são instáveis e/ou incertos e que possua uma equipe pequena.
 
@@ -54,3 +55,4 @@
 - [1] https://www.significados.com.br/metodologia/
 - [2] https://www.desenvolvimentoagil.com.br/scrum/
 - [3] https://www.culturaagil.com.br/kanban-do-inicio-ao-fim/
+- [4] https://github.com/fga-eps-mds/A-Disciplina/wiki/Programa%C3%A7%C3%A3o-Extrema-(XP)
