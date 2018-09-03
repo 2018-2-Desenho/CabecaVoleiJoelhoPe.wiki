@@ -3,6 +3,7 @@
 |-|-|-|-|
 | 03/09/2018 | 0.1 | Criação do documento | Lucas Lermen |
 | 03/09/2018 | 0.2 | Adição do SCRUM, KANBAN e XP | Lucas Lermen |
+| 03/09/2018 | 0.3 | Adição do RUP | Gabriela Moraes |
 
 ## Sumário
 
@@ -10,7 +11,8 @@
 2. [SCRUM](#2-scrum)
 3. [KANBAN](#3-kanban)
 4. [XP](#4-extreme-programming)
-5. [Referências](#5-referências)
+5. [RUP](#5-rup)
+6. [Referências](#6-referências)
 
 
 ## 1. Introdução
@@ -46,13 +48,38 @@
 
 <p align="justify">O foco desta metodologia é no desenvolvimento incremental e iterativo de sistemas orientados à objetos nos quais os requisitos são instáveis e/ou incertos e que possua uma equipe pequena.
 
-4.1. Recursos utilizados
+### 4.1. Recursos utilizados
 - <p align="justify">Programação em pares: Programação realizada em duplas onde, normalmente, o integrante com mais domínio sobre determinada área é colocado em um pareamento com outro que possua um menor conhecimento.
 - <p align="justify">Refatoração e Padronização: Utilização de folha de estilo para padronização do código, bem como refatorações constantes para melhoria do mesmo.
 
-## 5. Referências
+## 5. RUP
+
+<p align="justify">O RUP é um processo de desenvolvimento de software. Ele engloba as ações necessárias para transformar um conjunto de requisitos do cliente em um sistema de software. O RUP combina os ciclos de vida iterativo e incremental de forma que cada entrega do software em um ciclo agrega mais valor ao produto em relação ao ciclo anterior. A grande vantagem em desenvolver um grande sistema usando um processo incremental é a diminuição do risco, pois cada entrega pode ser avaliada e o passe seguinte alinhado com os objetivos do cliente, que nem sempre permanecem constantes durante o desenvolvimento de um projeto. [5]</p>
+
+As fases do RUP são:
+
+    Concepção
+    Elaboração
+    Construção
+    Transição
+
+<p align="justify">Fase de <b>Concepção</b>: o foco desta fase é o escopo do sistema. É o momento de conseguir a concordância das partes interessadas com as condições do projeto, como os objetivos e arquitetura do mesmo. Também nesta fase os requisitos essenciais são transformados em casos de uso e estes são usados na formação de opinião. O objetivo é definir se há viabilidade de continuar o projeto e definir os custos e riscos do mesmo.[5]</p>
+
+<p align="justify">Fase de <b>Elaboração</b>: o foco agora é na arquitetura. O sistema é projetado a partir do levantamento e documentação dos casos de uso e também se inicia a documentação do sistema. Deve-se confirmar se a atual visão do produto é estável, se o plano de projeto é confiável e se os custos são admissíveis para o cliente. Esta fase também visa capturar requisitos não capturados na fase de concepção. [5]</p>
+
+<p align="justify">Fase de <b>Construção</b>: neste fase o foco é o desenvolvimento. É o momento em que o projeto é construído, codificado e os testes alfa são realizados. Os testes devem ser aceitos e deve-se gerar uma base de código para a próxima fase. [5]</p>
+
+<p align="justify">Fase de <b>Transição</b>: finalmente, chega o momento da implantação. No início desta fase também são realizados os testes beta. É criado  o plano de implantação e entrega, há o acompanhamento da qualidade do software e as releases do produto devem ser entregues. O processo deve buscar a satisfação do cliente em cada entrega. Nesta fase também é feito o treinamento dos usuários do sistema. [5]</p>
+
+### 5.1. Recursos utilizados
+
+<p align="justify">A pré-fase do projeto será baseada nas fases de <b>Concepção</b> e <b>Elaboração</b>. Na pré-fase serão utilizados os seguintes elementos da fase de <b>Concepção</b>: será definido e documentado o escopo, os requisitos serão elicitados, modelados, documentados e transformados em histórias de usuário ao invés de casos de uso, também serão definidos os custos, riscos e viabilidade do projeto através dos planos de gestão. Da fase de <b>Elaboração</b> será construída a documentação a respeito da arquitetura como diagrama de classes, de estados, entre outros.</p>
+
+
+## 6. Referências
 
 - [1] https://www.significados.com.br/metodologia/
 - [2] https://www.desenvolvimentoagil.com.br/scrum/
 - [3] https://www.culturaagil.com.br/kanban-do-inicio-ao-fim/
 - [4] https://github.com/fga-eps-mds/A-Disciplina/wiki/Programa%C3%A7%C3%A3o-Extrema-(XP)
+- [5] https://www.palpitedigital.com/rup-rational-unified-process-fases/
