@@ -2,7 +2,7 @@
 | Data | Versão | Descrição | Autor |
 |-|-|-|-|
 | 03/09/2018 | 0.1 | Criação do documento | Lucas Lermen |
-| 03/09/2018 | 0.1 | Adição do SCRUM, KANBAN e XP | Lucas Lermen |
+| 03/09/2018 | 0.2 | Adição do SCRUM, KANBAN e XP | Lucas Lermen |
 
 ## Sumário
 
