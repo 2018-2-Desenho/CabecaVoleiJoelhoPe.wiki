@@ -8,3 +8,5 @@ ___
 
 ## Versão 0.1
 ![](./img/diagrama_metodologia/diagrama_metodologia01.png)
+
+[Imagem Ampliada](https://drive.google.com/file/d/1ere-C87bUC2N9BG5RECWDmZbYWMye0eQ/view?usp=sharing)
