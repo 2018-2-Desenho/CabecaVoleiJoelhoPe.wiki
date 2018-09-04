@@ -16,13 +16,13 @@
 ## 2. RichPictures
 
 ### Geral
-![](./img/richpicture/geral.jpeg)
+![](./img/rich_picture/geral.jpeg)
 
 ### Single-player
-![](./img/richpicture/singleplayer.jpeg)
+![](./img/rich_picture/single_player.jpeg)
 
 ### Multiplayer
-![](./img/richpicture/multuplayer.jpeg)
+![](./img/rich_picture/multuplayer.jpeg)
 
 ## 3. Referências
 - [1] Slide 10 da aula 04 da disciplina de Requisitos de Software da UnB-Gama - Professores: Milene Serrano e Maurício Serrano
