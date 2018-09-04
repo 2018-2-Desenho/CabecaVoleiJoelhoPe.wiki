@@ -10,6 +10,7 @@ ___
 - [[:calendar: Cronograma | Cronograma]]
 - [[:question: 5W2H | 5W2H]]
 - [[:collision: Introspecção | Introspecção]]
+- [[:art: RichPicture | RichPicture]]
 - [[:pencil: Storytelling | Storytelling]]
 - [[:eyes: Observação | Obervação]]
 - [[:books: Léxicos | Léxicos]]
