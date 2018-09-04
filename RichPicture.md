@@ -2,6 +2,7 @@
 | Data | Versão | Descrição | Autor(es) |
 |:--:|:--:|:--:|:--:|
 | 04/09/2018 | 0.1 | Criação do documento| Gabriela Moraes |
+| 04/09/2018 | 0.1 | Adição dos richPictures geral, single-player e multiplayer| Gabriela Moraes |
 
 ## Sumário
 
@@ -13,6 +14,15 @@
 <p align="justify">Trata-se de uma modelagem cuja notação permite analisar problemas e expressar ideias. Pode auxiliar na identificação: de processos de negócio e seus requisitos; de atores envolvidos nos processos de negócio e suas responsabilidades; dos relacionamentos entre processos e atores, e de potenciais problemas e conflitos. [1]</p>
 
 ## 2. RichPictures
+
+### Geral
+![](./img/richPicture/geral.jpeg)
+
+### Single-player
+![](./img/richPicture/singlePlayer.jpeg)
+
+### Multiplayer
+![](./img/richPicture/multuplayer.jpeg)
 
 ## 3. Referências
 - [1] Slide 10 da aula 04 da disciplina de Requisitos de Software da UnB-Gama - Professores: Milene Serrano e Maurício Serrano
