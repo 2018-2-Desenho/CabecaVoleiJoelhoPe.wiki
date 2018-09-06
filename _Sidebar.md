@@ -17,11 +17,6 @@ ___
 - [[:sunrise_over_mountains:  Cenários | Cenários]]
 - [[:fish: Diagramas de Causa e Efeito | Diagramas-de-Causa-e-Efeito]]
 - [[🗺️Mapa Mental | Mapa-Mental]]
-
-___
-#### Dinâmica II
-- [[:memo: Descrição da metodologia | Descrição-da-metodologia]]
-- [[:arrows_counterclockwise: Diagrama da Metodologia | Diagrama-da-Metodologia]]
 - [[Baseline de Requisitos | Baseline-de-Requisitos]]
 - [[Histórias de Usuário | Histórias-de-Usuário]]
 - [[MoSCoW | MoSCoW]]
@@ -29,11 +24,16 @@ ___
 - [[Plano de Gerenciamento de Custos | Plano-de-Gerenciamento-de-Custos]]
 - [[Plano de Gerenciamento de Prazos | Plano-de-Gerenciamento-de-Prazos]]
 - [[Plano de Gestão de Configuração de Software | Plano-de-Gestão-Configuração-de-Software]]
-- [[Diagramas de Classe | Diagramas-de-Classe]]
+
+___
+#### Dinâmica II
+- [[:memo: Descrição da metodologia | Descrição-da-metodologia]]
+- [[:arrows_counterclockwise: Diagrama da Metodologia | Diagrama-da-Metodologia]]
+
 
 ___
 #### Dinâmica III
-
+- [[Diagramas de Classe | Diagramas-de-Classe]]
 ___
 #### Dinâmica IV
 
