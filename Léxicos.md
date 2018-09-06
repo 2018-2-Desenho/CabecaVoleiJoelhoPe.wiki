@@ -9,7 +9,8 @@ Data|Versão|Descrição|Autor(es)
 29/08/2018|0.6|Adição léxicos Nível e Desbloquear| Thiago Ferreira
 30/08/2018|0.7|Adição léxicos rede, ace, saque |Lucas Siqueira
 31/08/2018|0.8|Adição léxicos jogar, jogo, jogador, rally, sacador, adversário |Gabriela Moraes
-02/09/2018|0.8|Adição léxicos juiz, placar, bloqueio, set point, match point, cortada |Eduardo Lopes Brasil
+02/09/2018|0.9|Adição léxicos juiz, placar, bloqueio, set point, match point, cortada |Eduardo Lopes Brasil
+06/09/2018|1.0|Adição léxico desempate |Lucas Penido
 ___
 
 ## Sumário
@@ -40,6 +41,7 @@ ___
 24. [Set Point](#24-setPoint)
 25. [Match Point](#25-matchPoint)
 26. [Cortada](#26-cortada)
+27. [Desempate](#27-desempate)
 
 ___
 
@@ -204,23 +206,30 @@ ___
 **Classificação**| Objeto.
 **Impacto**|- Retorno da bola ao lado jogador atacante [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador)<br>- Retorno da bola para fora gerando um novo ponto no [placar](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#22-jogador)|
 
-### 23. SetPoint
+### 24. SetPoint
 **Sinônimo**|  |
 :--:|:--
 **Noção**| Quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) tem a chance de finalizar o set 
 **Classificação**| Objeto.
 **Impacto**|- Caso confirme o ultimo ponto o set será considerado ganho pelo [jogador]()<br> 
 
-### 23. Match Point
+### 25. Match Point
 **Sinônimo**|  |
 :--:|:--
 **Noção**| Quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) tem apenas um ponto restante para finalizar a partida
 **Classificação**| Objeto.
 **Impacto**|- Caso confirme o ultimo a partida será considerada ganha pelo[jogador] responsável pelo [Match point](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#24-matchPoint)<br> 
 
-### 25. Cortada
+### 26. Cortada
 **Sinônimo**|  |
 :--:|:--
 **Noção**| Quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) corre em direção a bola e a golpeia em suspensão sobre a rede
 **Classificação**| Objeto.
 **Impacto**|- Caso a cortada seja bem sucedida o responsável pela mesma recebera um ponto a mais no placar do jogo
+
+### 27. Desempate
+**Sinônimo**|  |
+:--:|:--
+**Noção**| Quando a pontuação dos dois jogadores chegam ao limite máximo de pontos
+**Classificação**| Objeto.
+**Impacto**|- Caso a pontuação chegue ao limite máximo de pontos para os dois jogares até que a diferença seja de 2 pontos e o ganhador seja definido!
