@@ -17,13 +17,13 @@ ___
 - [[:sunrise_over_mountains:  Cenários | Cenários]]
 - [[:fish: Diagramas de Causa e Efeito | Diagramas-de-Causa-e-Efeito]]
 - [[🗺️Mapa Mental | Mapa-Mental]]
-- [[Baseline de Requisitos | Baseline-de-Requisitos]]
-- [[Histórias de Usuário | Histórias-de-Usuário]]
-- [[MoSCoW | MoSCoW]]
-- [[Plano de Gerenciamento de Riscos | Plano-de-Gerenciamento-de-Riscos]]
-- [[Plano de Gerenciamento de Custos | Plano-de-Gerenciamento-de-Custos]]
-- [[Plano de Gerenciamento de Prazos | Plano-de-Gerenciamento-de-Prazos]]
-- [[Plano de Gestão de Configuração de Software | Plano-de-Gestão-Configuração-de-Software]]
+- [[:page_with_curl: Baseline de Requisitos | Baseline-de-Requisitos]]
+- [[:mens: Histórias de Usuário | Histórias-de-Usuário]]
+- [[:pushpin: MoSCoW | MoSCoW]]
+- [[:chart_with_upwards_trend: Plano de Gerenciamento de Riscos | Plano-de-Gerenciamento-de-Riscos]]
+- [[:chart_with_downwards_trend: Plano de Gerenciamento de Prazos | Plano-de-Gerenciamento-de-Prazos]]
+- [[:money_with_wings: Plano de Gerenciamento de Custos | Plano-de-Gerenciamento-de-Custos]]
+- [[:computer: Plano de Gestão de Configuração de Software | Plano-de-Gestão-Configuração-de-Software]]
 
 ___
 #### Dinâmica II
@@ -33,7 +33,7 @@ ___
 
 ___
 #### Dinâmica III
-- [[Diagramas de Classe | Diagramas-de-Classe]]
+- [[:triangular_ruler: Diagramas de Classe | Diagramas-de-Classe]]
 ___
 #### Dinâmica IV
 
