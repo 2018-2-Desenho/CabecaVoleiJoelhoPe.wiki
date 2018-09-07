@@ -40,7 +40,14 @@
 
 ### 4.1 Política de Commits
 
-<p align = "justify"></p>
+<p align = "justify">
+Os commits devem ser criados logo em seguida à implementação de uma funcionalidade, descrevendo-a de forma sucinta e atômica. O texto deve descrever o que foi produzido, de forma resumida e em inglês com o tempo verbal no passado. Além disso, o commit deve conter o número da issue correspondente, no seguinte formato:
+
+```# <id da issue> - <Texto começando com letra maiúscula, verbo no passado, e com final>. ```
+
+```Exemplo: #1 - Created user structure.```
+
+</p>
 
 ### 4.2 Política de Branches
 
