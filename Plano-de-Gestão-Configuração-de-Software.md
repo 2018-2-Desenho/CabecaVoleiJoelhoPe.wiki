@@ -51,8 +51,15 @@ Os commits devem ser criados logo em seguida à implementação de uma funcional
 
 ### 4.2 Política de Branches
 
-<p align = "justify"></p>
+<p align = "justify">O repositório do projeto terá duas branches principais, sendo uma a branch estável a <i>master</i> e outra a branch de desenvolvimento a <i>devel</i>.</p>
 
+<p align = "justify">A branch master será a branch estável do projeto, sendo ela proveniente da branch de desenvolvimento quando o pull request for aprovado. Por decisão da equipe na politica de branches, nenhum membro será autorizado a fazer commits diretamente na branch master.</p>
+
+<p align = "justify">A branch devel será a branch de desenvolvimento, onde todas as funcionalidades serão integradas para depois serem passadas para a branch master.</p>
+
+<p align = "justify">As branches auxiliares são as branches para a criação das funcionalidades. Cada User History terá sua propria branch, criada a partir da branch de desenvolvimento e terá como nomenclatura o seguinte padrão: </p>
+
+``` US[ID da User Story no backlog]-[Nome da User Story] ```
 
 ### 4.3 Política de Aprovação do Código
 
