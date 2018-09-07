@@ -42,6 +42,7 @@ ___
 25. [Match Point](#25-matchPoint)
 26. [Cortada](#26-cortada)
 27. [Desempate](#27-desempate)
+28. [Ponto](#28-ponto)
 
 ___
 
@@ -90,7 +91,7 @@ ___
 ### 7. Futevolei
 **Sinônimo**| FutVolei, FootVoley. |
 :--:|:--
-**Noção**| Futebol jogado na praia, em uma quadra de vôlei, e cujo objetivo é, sem usar as mãos, chutar a bola por cima da rede ao piso do campo contrário, e impedir que a bola toque o piso de seu próprio campo. |
+**Noção**| Futebol jogado na praia, em uma quadra de vôlei, e cujo objetivo é, sem usar as mãos, chutar a bola por cima da [rede](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#12-rede) ao piso do campo contrário, e impedir que a bola toque o piso de seu próprio campo. |
 **Classificação**| Objeto. |
 **Impacto**| Uma partida de futevôlei contra um amigo é inicializada ao selecionar o modo [multiplayer](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#4-multiplayer). |
 
@@ -127,7 +128,7 @@ ___
 :--:|:--
 **Noção**| Entrelaçado de fios, de espessura e materiais diversos, usada para dividir a [arena](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#6-arena) em dois campos. |
 **Classificação**| Objeto. |
-**Impacto**|A bola bateu na rede e não passou para o campo do [adversário](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#20-advers%C3%A1rio).|
+**Impacto**|A bola bateu na [rede](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#12-rede) e não passou para o campo do [adversário](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#20-advers%C3%A1rio).|
 
 ### 13. Ace
 **Sinônimo**| - |
@@ -223,13 +224,20 @@ ___
 ### 26. Cortada
 **Sinônimo**|  |
 :--:|:--
-**Noção**| Quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) corre em direção a bola e a golpeia em suspensão sobre a rede
+**Noção**| Quando um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) corre em direção a bola e a golpeia em suspensão sobre a [rede](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#12-rede)
 **Classificação**| Objeto.
 **Impacto**|- Caso a cortada seja bem sucedida o responsável pela mesma recebera um ponto a mais no placar do jogo
 
 ### 27. Desempate
 **Sinônimo**|  |
 :--:|:--
-**Noção**| Quando a pontuação dos dois jogadores chegam ao limite máximo de pontos
+**Noção**| Quando a pontuação dos dois [jogadores](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) chegam ao limite máximo de pontos
 **Classificação**| Objeto.
 **Impacto**|- Caso a pontuação chegue ao limite máximo de pontos para os dois jogares até que a diferença seja de 2 pontos e o ganhador seja definido!
+
+### 28. Toque
+**Sinônimo**| Toques |
+:--:|:--
+**Noção**| Quando um jogador encosta na bola
+**Classificação**| Objeto.
+**Impacto**|- Um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) pode realizar apenas 3 [toques](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#28-toque) antes de passar a bola para o outro lado da [rede](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#12-rede)
