@@ -4,6 +4,8 @@
 | Data | Versão | Descrição | Autor(es) |
 |:--:|:--:|:--:|:--:|
 | 06/08/2018 | 0.1 | Criação do Documento de GCS | Guilherme Marques |
+| 06/08/2018 | 0.1 | Adicionando Politica de Commits, de Branches, Aprovação de Código e Uso de Issues | Guilherme Marques e Lucas Penido |
+
 
 
 
@@ -31,14 +33,9 @@
 |:----:|:------:|:---------:|
 
 
+## 3. Políticas
 
-
-## 3. Diagrama de integração entre as ferramentas
-
-
-## 4. Políticas
-
-### 4.1 Política de Commits
+### 3.1 Política de Commits
 
 <p align = "justify">
 Os commits devem ser criados logo em seguida à implementação de uma funcionalidade, descrevendo-a de forma sucinta e atômica. O texto deve descrever o que foi produzido, de forma resumida e em inglês com o tempo verbal no passado. Além disso, o commit deve conter o número da issue correspondente, no seguinte formato:
@@ -49,7 +46,7 @@ Os commits devem ser criados logo em seguida à implementação de uma funcional
 
 </p>
 
-### 4.2 Política de Branches
+### 3.2 Política de Branches
 
 ![Politica de Branches](img/gcs/PoliticaBranchs.png)
 
@@ -63,10 +60,10 @@ Os commits devem ser criados logo em seguida à implementação de uma funcional
 
 ``` US[ID da User Story no backlog]-[Nome da User Story] ```
 
-### 4.3 Política de Aprovação do Código
+### 3.3 Política de Aprovação do Código
 
 <p align = "justify"></p>
 
-## 5. Uso de Issues
+## 4. Uso de Issues
 
 <p align = "justify"> </p>
