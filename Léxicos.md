@@ -11,6 +11,7 @@ Data|Versão|Descrição|Autor(es)
 31/08/2018|0.8|Adição léxicos jogar, jogo, jogador, rally, sacador, adversário |Gabriela Moraes
 02/09/2018|0.9|Adição léxicos juiz, placar, bloqueio, set point, match point, cortada |Eduardo Lopes Brasil
 06/09/2018|1.0|Adição léxico desempate |Lucas Penido
+07/09/2018|1.1|Adição léxicos toque e regras |Lucas Lermen
 ___
 
 ## Sumário
@@ -42,7 +43,8 @@ ___
 25. [Match Point](#25-matchPoint)
 26. [Cortada](#26-cortada)
 27. [Desempate](#27-desempate)
-28. [Ponto](#28-ponto)
+28. [Toque](#28-toque)
+29. [Regras](#29-regras)
 
 ___
 
@@ -241,3 +243,10 @@ ___
 **Noção**| Quando um jogador encosta na bola
 **Classificação**| Objeto.
 **Impacto**|- Um [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) pode realizar apenas 3 [toques](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#28-toque) antes de passar a bola para o outro lado da [rede](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#12-rede)
+
+### 29. Regras
+**Sinônimo**| |
+:--:|:--
+**Noção**| Responsáveis por controlar o andamento do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo).
+**Classificação**| Objeto.
+**Impacto**|- As [regras](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#12-regras) são seguidas para que se tenha uma boa experiência
