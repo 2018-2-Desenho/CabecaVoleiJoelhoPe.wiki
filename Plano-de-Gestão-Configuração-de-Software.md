@@ -51,6 +51,8 @@ Os commits devem ser criados logo em seguida à implementação de uma funcional
 
 ### 4.2 Política de Branches
 
+![Politica de Branches](img/gcs/PoliticaBranchs.png)
+
 <p align = "justify">O repositório do projeto terá duas branches principais, sendo uma a branch estável a <i>master</i> e outra a branch de desenvolvimento a <i>devel</i>.</p>
 
 <p align = "justify">A branch master será a branch estável do projeto, sendo ela proveniente da branch de desenvolvimento quando o pull request for aprovado. Por decisão da equipe na politica de branches, nenhum membro será autorizado a fazer commits diretamente na branch master.</p>
