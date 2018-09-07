@@ -249,4 +249,4 @@ ___
 :--:|:--
 **Noção**| Responsáveis por controlar o andamento do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo).
 **Classificação**| Objeto.
-**Impacto**|- As [regras](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#12-regras) são seguidas para que se tenha uma boa experiência
+**Impacto**|- As [regras](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#29-regras) são seguidas para que se tenha uma boa experiência
