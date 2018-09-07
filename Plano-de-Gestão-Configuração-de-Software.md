@@ -62,8 +62,20 @@ Os commits devem ser criados logo em seguida à implementação de uma funcional
 
 ### 3.3 Política de Aprovação do Código
 
-<p align = "justify"></p>
+<p align = "justify"> Para a aprovação do código, ele deve estar todo funcional e estar de acordo com a folha de estilo. Após a conclusão das funcionalidade criadas nas branches auxiliares devem ser integradas à branch devel. Quando a funcionalidade integrada à devel estiver estável e testada, deverá ser realizado um pull request para branch master. O label do pull request deve ser igual ao nome da história de usuário desenvolvida.</p>
+
+<p align = "justify">Qualquer pessoa tem a permissão para verificar e aprovar os pull requests. Caso as especificações definidas não tenham sido atendidas o pull request deverá ser recusado.</p>
 
 ## 4. Uso de Issues
 
-<p align = "justify"> </p>
+<p align = "justify">As issues serão criadas com o objetivo de mapear os casos de uso e histórias de usuário desenvolvidas, tendo assim um maior controle sobre elas. Com isso conseguiremos manter o rastro dos commits com suas respectivas issues.</p>
+
+<p align = "justify">As issues serão divididas em labels, para que se possa indicar a natureza da história de usuário. As labels definidas para o projeto serão:</p>
+
+* Documentação: Utilizado para as issues que representam documentos.  
+* História de usuário: Utilizado para as issues que representam histórias de usuário.  
+* Refatoração: Utilizado para issues que representam refatoração do código.  
+
+<p align = "justify"> O padrão do nome que as issues para história de usuário tera o seguinte formato: US< número da história>-< Nome definido para a história pela equipe >. </p>
+
+* Exemplo : "US01-UserStories".
