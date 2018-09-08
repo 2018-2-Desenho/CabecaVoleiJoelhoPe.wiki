@@ -1,4 +1,4 @@
-# Cabeça Vôlei Joelho e Pé
+# CabecaVoleiJoelhoPe!
 
 ___
 
@@ -21,7 +21,7 @@ ___
 - [[:mens: Histórias de Usuário | Histórias-de-Usuário]]
 - [[:pushpin: MoSCoW | MoSCoW]]
 - [[:chart_with_upwards_trend: Plano de Gerenciamento de Riscos | Plano-de-Gerenciamento-de-Riscos]]
-- [[:chart_with_downwards_trend: Plano de Gerenciamento de Prazos | Plano-de-Gerenciamento-de-Prazos]]
+- [[:chart_with_downwards_trend: Plano de Gerenciamento de Tempo | Plano-de-Gerenciamento-de-Tempo]]
 - [[:money_with_wings: Plano de Gerenciamento de Custos | Plano-de-Gerenciamento-de-Custos]]
 - [[:computer: Plano de Gestão de Configuração de Software | Plano-de-Gestão-Configuração-de-Software]]
 
