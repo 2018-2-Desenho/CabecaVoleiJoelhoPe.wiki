@@ -2,7 +2,7 @@
 
 **Objetivo**: Descrever a ação de ganhar uma partida.
 
-**Atore(s)**: Jogador.
+**Ator(es)**: Jogador.
 
 **Contexto**: O jogador iniciou uma partida e deseja ganhá-la.
 
