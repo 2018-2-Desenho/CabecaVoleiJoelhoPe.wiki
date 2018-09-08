@@ -2,7 +2,7 @@
 
 **Objetivo**: Descrever a ação de escolher o modo de jogo.
 
-**Atore(s)**: Jogador.
+**Ator(es)**: Jogador.
 
 **Contexto**: O jogador deseja iniciar uma partida do jogo e precisa selecionar entre jogar sozinho ou jogar com um amigo.
 
