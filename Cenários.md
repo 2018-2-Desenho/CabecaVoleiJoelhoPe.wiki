@@ -6,10 +6,10 @@
 
 ### Cenários
 
-* [Cenário 01](Cenário-01)
-* [Cenário 02](Cenário-02)
-* [Cenário 03](Cenário-03)
-* [Cenário 04](Cenário-04)
-* [Cenário 05](Cenário-05)
-* [Cenário 06](Cenário-06)
-* [Cenário 07](Cenário-07)
+* [Cenário 01 - Jogador Inicia o Jogo em Plataforma Linux](Cenário-01)
+* [Cenário 02 - Jogador inicia o jogo no sistema operacional Windows](Cenário-02)
+* [Cenário 03 - Alterar o volume dos sons do jogo](Cenário-03)
+* [Cenário 04 - Jogador que iniciar uma nova campanha](Cenário-04)
+* [Cenário 05 - Jogador quer encerrar o jogo](Cenário-05)
+* [Cenário 06 - Jogador quer alterar a Arena de jogo](Cenário-06)
+* [Cenário 07 - Jogador seleciona um personagem jogável](Cenário-07)
