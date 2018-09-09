@@ -3,14 +3,16 @@
 |----|------|---------|-----|
 |02/09/2018|0.1|Criação do Documento|Lucas Siqueira|
 |02/09/2018|0.2|Adição mapa mental "O que o jogo precisa?"|Lucas Siqueira, Lucas Pereira|
-|09/09/2018|0.3|O que o jogo precisa para ser divertido?"|Eduardo Brasil|
-|09/09/2018|0.3|Possíveis cenários de jogo"|Eduardo Brasil|
+|09/09/2018|0.3|O que o jogo precisa para ser divertido?|Eduardo Brasil|
+|09/09/2018|0.3|Possíveis cenários de jogo|Eduardo Brasil|
 
 ### Sumário
 
 1. [Introdução](#1-introdução)
 2. [Mapa Mental - "O que o jogo precisa?"](#2-mapa-mental---o-que-o-jogo-precisa)
-3. [Referências](#5-referências)
+3. [O que o jogo precisa para ser divertido?"](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Mapa-Mental/_edit#3-mapa-mental---o-que-o-jogo-precisa-para-ser-divertido)
+4. [Possíveis cenários de jogo](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Mapa-Mental/_edit#4-mapa-mental---poss%C3%ADveis-cen%C3%A1rios-de-jogo)
+5. [Referências](#5-referências)
 
 ### 1. Introdução
 Mapa mental é uma ferramenta pedagógica de organização de ideias por meio de palavras-chave, cores e imagens em uma estrutura que se irradia a partir de um centro. Os desenhos de mapas mentais beneficiam o aprendizado e, consequentemente, aprimoram a produtividade [1].
