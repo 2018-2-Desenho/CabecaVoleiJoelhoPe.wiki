@@ -115,7 +115,7 @@ A tabela abaixo deve ser usada como referência:
 | R10 | Fácil adaptação a tecnologia | Técnico - Tecnologia | Baixo  | Baixo | Possibilidade de adição de novas features | 4
 
 ## 5. Referências
-[1] ELI RODRIGUES (2013) "EAR para projetos de software"
+[1] ELI RODRIGUES (2013) "EAR para projetos de software" <br/>
 [2] NAKASHIMA, D. T. V. (2004) "Identificação de riscos em projetos de TI".
 
 
