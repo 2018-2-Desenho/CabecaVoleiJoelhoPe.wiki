@@ -4,13 +4,32 @@
 |30/08/2018|0.1|Criação do Documento|Thiago Ferreira|
 |29/08/2018|0.2|Adição Diagramas reuniões pouco produtivas|Thiago Ferreira e Paulo Victor Lopes|
 |02/09/2018|0.3|Adição Diagrama dificuldade no desenvolvimento|Thiago Ferreira e Paulo Victor Lopes|
+|09/09/2018|0.4|Estruturação do Documento|Paulo Victor Lopes|
 
-## Diagramas de Causa e Efeito
+## Sumário
 
-### Reuniões Pouco Produtivas
+1. [Introdução](#1-Introdução)
+2. [Diagramas de Causa e Efeito](#2-Diagramas-de-Causa-e-Efeito)
+2.1. [Dificuldade no Desenvolvimento](#21-Dificuldade-no-Desenvolvimento)
+2.2. [Reuniões Pouco Produtivas](#22-Reuniões-Pouco-Produtivas)
+3. [Ferramenta Utilizada](#3-Ferramenta-Utilizada)
+
+## 1. Introdução
+
+O diagrama de causa e efeito, mais conhecido como diagrama de ishikawa ou espinha de peixe, é uma ferramenta utilizada para a análise de dispersões no processo.
+Ele visa fazer as pessoas pensarem sobre causas e razões possíveis que fazem com que um problema ocorra.
+É uma das 7 ferramenta da qualidade utilizada para o gerenciamento do controle de qualidade e sua composição leva em consideração de que as causas do problemas podem ser classificadas em 6 tipos diferentes de causas principais que afetam os processos (Método, Máquina, Medida, Meio Ambiente, Mão-de-Obra, Material)
+
+## 2. Diagramas de Causa e Efeito
+
+### 2.1. Dificuldade no Desenvolvimento
+
+![Causa Efeito - Dificuldade no Desenvolvimento](./img/causaeefeito/CausaEfeito-DificuldadeNoDesenvolvimento.png)
+
+### 2.2. Reuniões Pouco Produtivas
 
 ![Causa Efeito - Reuniões Pouco Produtivas](./img/causaeefeito/CausaEfeito-ReunioesPoucoProdutivas.png)
 
-### Dificuldade no Desenvolvimento
+## 3. Ferramenta Utilizada
 
-![Causa Efeito - Dificuldade no Desenvolvimento](./img/causaeefeito/CausaEfeito-DificuldadeNoDesenvolvimento.png)
+Ferramenta utilizada foi o Draw disponível no link [draw.io](https://www.draw.io/)
