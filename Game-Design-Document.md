@@ -6,7 +6,7 @@
 | 26/08/2018 | 0.1 | Criação do documento | Guilherme Marques |
 | 28/08/2018 | 0.2 | Adicionando tópicos de Tema, tamanho do time e uma influencia | Guilherme Marques |
 | 02/09/2018 | 0.3 | Adicionando tópicos de gênero, Modelo de monetização, recursos necessários | Eduardo Lopes Brasil |
-| 09/09/2018 | 0.3 | Adicionando Cenário | Eduardo Lopes Brasil |___
+| 09/09/2018 | 0.4 | Adicionando Cenário | Eduardo Lopes Brasil |___
 
 # 1. Visão Geral
 ## 1.1 Tema / Cenario / Genero
