@@ -4,6 +4,7 @@
 | 08/09/2018 | 0.1 | Criação do documento | Lucas Siqueira e Lucas Lermen |
 | 08/09/2018 | 0.2 | Adição: Introdução, Sumário, EAR | Lucas Siqueira e Lucas Lermen |
 | 08/09/2018 | 0.3 | Adição: Análise quantitativa dos riscos| Lucas Siqueira e Lucas Lermen |
+| 08/09/2018 | 0.3 | Adição: Riscos 01 ao 05| Lucas Siqueira e Lucas Lermen |
 
 ___
 
@@ -16,7 +17,7 @@ ___
 3.1 [Impacto](#31-impacto)<br/>
 3.2 [Probabilidade](#32-probabilidade)<br/>
 3.3 [Prioridade](#33-prioridade)</br>
-4. [Conclusão](#4-conclusão)
+4. [Riscos Levantados](#4-riscos-levantados)
 5. [Referências](#5-referências)
 
 ___
@@ -96,4 +97,15 @@ A tabela abaixo deve ser usada como referência:
 | **Média** | 10 ~ 14 |
 | **Alta** | 15 ~ 19 |
 | **Muito Alta** | 20 ~ 25 |
+
+## 4. Riscos levantados
+
+| **Risco** | **Descrição** | **Categoria EAR** | **Prob.** | **Impacto** | **Ação** | **Prioridade**
+| --- | --- | --- | --- | --- | --- | --- | 
+| R01 | Dificuldade com as tecnologias | Técnico - Tecnologia | Alta | Muito Alto | Estudo e pareamentos efetivos | 20
+| R02 | Redução dos membros da equipe | Externo - Fatores pessoais  | Baixa | Muito Alto | Comunicação efetiva, motivação, e redistribuição das tarefas | 10
+| R03 | Mudança de escopo | Gerenciamento do projeto - Planejamento  | Alto | Alto | Redifinir o escopo e redistribuir as novas tarefas | 16
+| R04 | Falta de comunicação | Organizacionais - Estratégias  | Média | Médio | Redifinir o escopo e redistribuir as novas tarefas | 9
+| R05 | Perda de equipamentos da equipe | Externo - Fatores pessoais | Muito Baixo | Alto | Definir pareamentos que permitam ocorrer presencialmente | 4
+
 
