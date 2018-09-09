@@ -12,7 +12,7 @@ ___
 ## Sumário
 
 1. [Introdução](#1-introdução)
-2. [Estrutura Analítica de Riscos – EAR](#2-estrutura analítica de riscos-–-ear)<br/>
+2. [Estrutura Analítica de Riscos – EAR](#2-estrutura analítica de riscos-–-ear) <br/>
 2.2 [Categoria dos Riscos](#22-categoria-dos-riscos)</br>
 3. [Análise quantitativa dos ricos](#3-análise-quantitativa-dos-riscos)<br/>
 3.1 [Impacto](#31-impacto)<br/>
