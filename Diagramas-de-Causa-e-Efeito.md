@@ -8,16 +8,16 @@
 
 ## Sumário
 
-1. [Introdução](#1-Introdução)
-2. [Diagramas de Causa e Efeito](#2-Diagramas-de-Causa-e-Efeito)
-2.1. [Dificuldade no Desenvolvimento](#21-Dificuldade-no-Desenvolvimento)
-2.2. [Reuniões Pouco Produtivas](#22-Reuniões-Pouco-Produtivas)
-3. [Ferramenta Utilizada](#3-Ferramenta-Utilizada)
+1. [Introdução](#1-Introdução)<br/>
+2. [Diagramas de Causa e Efeito](#2-Diagramas-de-Causa-e-Efeito)<br/>
+2.1. [Dificuldade no Desenvolvimento](#21-Dificuldade-no-Desenvolvimento)<br/>
+2.2. [Reuniões Pouco Produtivas](#22-Reuniões-Pouco-Produtivas)<br/>
+3. [Ferramenta Utilizada](#3-Ferramenta-Utilizada)<br/>
 
 ## 1. Introdução
 
 O diagrama de causa e efeito, mais conhecido como diagrama de ishikawa ou espinha de peixe, é uma ferramenta utilizada para a análise de dispersões no processo.
-Ele visa fazer as pessoas pensarem sobre causas e razões possíveis que fazem com que um problema ocorra.
+Ele visa fazer as pessoas pensarem sobre causas e razões possíveis que fazem com que um problema ocorra.<br/>
 É uma das 7 ferramenta da qualidade utilizada para o gerenciamento do controle de qualidade e sua composição leva em consideração de que as causas do problemas podem ser classificadas em 6 tipos diferentes de causas principais que afetam os processos (Método, Máquina, Medida, Meio Ambiente, Mão-de-Obra, Material)
 
 ## 2. Diagramas de Causa e Efeito
@@ -32,4 +32,4 @@ Ele visa fazer as pessoas pensarem sobre causas e razões possíveis que fazem c
 
 ## 3. Ferramenta Utilizada
 
-Ferramenta utilizada foi o Draw disponível no link [draw.io](https://www.draw.io/)
+Ferramenta utilizada foi o Draw disponível no link [draw.io](https://www.draw.io/).
