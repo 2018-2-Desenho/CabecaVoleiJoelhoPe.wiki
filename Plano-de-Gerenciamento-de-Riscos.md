@@ -2,7 +2,7 @@
 | Data | Versão | Descrição | Autor(es) |
 |:--:|:--:|:--:|:--:|
 | 08/09/2018 | 0.1 | Criação do documento | Lucas Siqueira e Lucas Lermen |
-| 08/09/2018 | 0.2 | Adição: Introdução, Sumário, EAR | Lucas Siqueira e Lucas Lermen |
+| 08/09/2018 | 0.2 | Adição: Introdução, Sumário, EAR, Referencias| Lucas Siqueira e Lucas Lermen |
 | 08/09/2018 | 0.3 | Adição: Análise quantitativa dos riscos| Lucas Siqueira e Lucas Lermen |
 | 08/09/2018 | 0.4 | Adição: Riscos 01 ao 05| Lucas Siqueira e Lucas Lermen |
 | 08/09/2018 | 0.5 | Adição: Riscos 06 ao 10| Lucas Siqueira e Lucas Lermen |
@@ -113,5 +113,9 @@ A tabela abaixo deve ser usada como referência:
 | R08 | Dependência das atividades | Gerenciamento do projeto - Planejamento | Muito baixo | Alto | Redefinição das tarefas a fim de acabar com a dependência | 4
 | R09 | Qualidade do projeto não atender as expectativas do cliente(Professora) | Fatores externos - Cliente | Media | Alto | Acompanhamento do desenvolvimento junto ao cliente (Professora) | 12
 | R10 | Fácil adaptação a tecnologia | Técnico - Tecnologia | Baixo  | Baixo | Possibilidade de adição de novas features | 4
+
+## 5. Referências
+[1] ELI RODRIGUES (2013) "EAR para projetos de software"
+[2] NAKASHIMA, D. T. V. (2004) "Identificação de riscos em projetos de TI".
 
 
