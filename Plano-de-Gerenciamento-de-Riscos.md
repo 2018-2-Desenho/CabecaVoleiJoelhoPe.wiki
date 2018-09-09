@@ -106,7 +106,7 @@ A tabela abaixo deve ser usada como referência:
 | R01 | Dificuldade com as tecnologias | Técnico - Tecnologia | Alta | Muito Alto | Estudo e pareamentos efetivos | 20
 | R02 | Redução dos membros da equipe | Externo - Fatores pessoais  | Baixa | Muito Alto | Comunicação efetiva, motivação, e redistribuição das tarefas | 10
 | R03 | Mudança de escopo | Gerenciamento do projeto - Planejamento  | Alto | Alto | Redifinir o escopo e redistribuir as novas tarefas | 16
-| R04 | Falta de comunicação | Organizacionais - Estratégias  | Média | Médio | Redifinir o escopo e redistribuir as novas tarefas | 9
+| R04 | Falta de comunicação | Organizacionais - Estratégias  | Média | Médio | Usar meios de comunicações comuns entre os membros | 9
 | R05 | Perda de equipamentos da equipe | Externo - Fatores pessoais | Muito Baixo | Alto | Definir pareamentos que permitam ocorrer presencialmente | 4
 | R06 | Alteração nas datas da disciplina | Externo - Ambiente acadêmico | Baixo | Alto | Redefinir datas das entregas | 8
 | R07 | Entregas atrasadas | Gerenciamento do projeto - Planejamento | Alto | Alto | Definição de uma nova data para a entrega e se necessario um novo pareamento | 16
