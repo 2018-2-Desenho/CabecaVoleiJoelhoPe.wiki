@@ -37,7 +37,7 @@ Os riscos podem ser apresentados em categorias. São elas:
 
 * **Externo**
 
-Os riscos externos abordam fornecedores, mercado, cliente e condições climáticas.
+Os riscos externos abordam o ambiente acadêmico e os fatores pessoais.
 
 * **Organizacional**
 
