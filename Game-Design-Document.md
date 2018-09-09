@@ -10,13 +10,13 @@
 ___
 
 # 1. Visão Geral
-## 1.1 Tema / Cenario / Genero
+## 1.1 Tema / Cenário / Gênero
 
 #### Tema
 O tema do jogo é o esporte FootVoley. O jogo foi inspirado nas mecânicas dos jogos HeadVoley.
 
 #### Cenário 
-o Cenário do jogo se passa em uma arena que conta com quadra similar a de footvoley o jogo contará com opção multi player e modo single player, e contará com as modalidades batalha no modo multi player e carreira no single player e desbloqueios de personagens. 
+O Cenário do jogo se passa em uma arena que conta com quadra similar a de footvoley. O jogo contará com opção multiplayer e modo singleplayer, e contará com as modalidades batalha no modo multi player e carreira no single player e desbloqueios de personagens. 
 
 #### Gênero
 O jogo pode ser classificado dentro do gênero de esportes pois o mesmo tem elementos de Vôlei e footVolei.
