@@ -12,7 +12,7 @@ ___
 ## Sumário
 
 1. [Introdução](#1-introdução)
-2. [Estrutura Analítica de Riscos – EAR](#2-estrutura analítica de riscos-–-ear) <br/>
+2. [Estrutura Analítica de Riscos – EAR](#2-estrutura-analítica-de-riscos---ear) <br/>
 2.2 [Categoria dos Riscos](#22-categoria-dos-riscos)</br>
 3. [Análise quantitativa dos ricos](#3-análise-quantitativa-dos-riscos)<br/>
 3.1 [Impacto](#31-impacto)<br/>
@@ -26,7 +26,7 @@ ___
 ## 1. Introdução
 <p align="justify">O Plano de gerênciamento de riscos consiste da identificação, análise, planejamento de respostas e controle dos riscos. Depos do planejamento, torna-se possível fazer a gerência dos riscos de forma a aumentar a probabilidade e o impacto dos eventos positivos e reduzir dos negativos. O presente documento descreve esse planejamento.</p>
 
-## 2. Estrutura Analítica de Riscos – EAR
+## 2. Estrutura Analítica de Riscos - EAR
 <p align="justify">A EAR facilita a identificação de riscos em projetos, servindo como guia para análise do contexto, da documentação e também para questionamento das partes interessadas. Tem como objetivo mostrar as principais categorias de risco para um tipo de projeto buscando especificidade, pois dessa forma o ganho de tempo na identificação é mais significativo[1]. </p>
 
 ### 2.2. Categoria dos Riscos
