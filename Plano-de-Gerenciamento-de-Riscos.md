@@ -4,7 +4,7 @@
 | 08/09/2018 | 0.1 | Criação do documento | Lucas Siqueira e Lucas Lermen |
 | 08/09/2018 | 0.2 | Adição: Introdução, Sumário, EAR | Lucas Siqueira e Lucas Lermen |
 | 08/09/2018 | 0.3 | Adição: Análise quantitativa dos riscos| Lucas Siqueira e Lucas Lermen |
-| 08/09/2018 | 0.3 | Adição: Riscos 01 ao 05| Lucas Siqueira e Lucas Lermen |
+| 08/09/2018 | 0.4 | Adição: Riscos 01 ao 05| Lucas Siqueira e Lucas Lermen |
 
 ___
 
