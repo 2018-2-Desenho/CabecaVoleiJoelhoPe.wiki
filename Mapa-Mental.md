@@ -25,7 +25,7 @@ Mapa mental é uma ferramenta pedagógica de organização de ideias por meio de
 
 ### 4. Mapa Mental - Possíveis cenários de jogo
 ![](https://i.imgur.com/Qe7R8fm.png)
-
+[Imagem Ampliada](https://camo.githubusercontent.com/3392619fa7c25dad9ae20f3df82134ebdc1a4b99/68747470733a2f2f692e696d6775722e636f6d2f5165375238666d2e706e67)
 ![](https://drive.google.com/drive/folders/12v18H7lqQalMJu88QFR0ixSZaaifEHTC)
 
 ## 5. Referências
