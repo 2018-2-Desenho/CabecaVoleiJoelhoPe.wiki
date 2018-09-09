@@ -100,7 +100,7 @@ A tabela abaixo deve ser usada como referência:
 
 ## 4. Riscos levantados
 
-| **Risco** | **Descrição** | **Cat. EAR** | **Prob.** | **Impacto** | **Ação** | **Prioridade**
+| **Risco** | **Desc.** | **Cat. EAR** | **Prob.** | **Impacto** | **Ação** | **Prioridade**
 | --- | --- | --- | --- | --- | --- | --- | 
 | R01 | Dificuldade com as tecnologias | Técnico - Tecnologia | Alta | Muito Alto | Estudo e pareamentos efetivos | 20
 | R02 | Redução dos membros da equipe | Externo - Fatores pessoais  | Baixa | Muito Alto | Comunicação efetiva, motivação, e redistribuição das tarefas | 10
