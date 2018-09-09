@@ -6,16 +6,17 @@
 | 26/08/2018 | 0.1 | Criação do documento | Guilherme Marques |
 | 28/08/2018 | 0.2 | Adicionando tópicos de Tema, tamanho do time e uma influencia | Guilherme Marques |
 | 02/09/2018 | 0.3 | Adicionando tópicos de gênero, Modelo de monetização, recursos necessários | Eduardo Lopes Brasil |
-| 09/09/2018 | 0.4 | Adicionando Cenário | Eduardo Lopes Brasil |___
+| 09/09/2018 | 0.4 | Adicionando Cenário | Eduardo Lopes Brasil |
+___
 
 # 1. Visão Geral
 ## 1.1 Tema / Cenario / Genero
 
 #### Tema
-do jogo é o esporte FootVoley. O jogo foi inspirado nas mecânicas dos jogos HeadVoley.
+O tema do jogo é o esporte FootVoley. O jogo foi inspirado nas mecânicas dos jogos HeadVoley.
 
 #### Cenário 
-do jogo se passa em uma arena que conta com quadra similar a de footvoley o jogo contará com opção multi player e modo single player, e contará com as modalidades batalha no modo multi player e carreira no single player e desbloqueios de personagens. 
+o Cenário do jogo se passa em uma arena que conta com quadra similar a de footvoley o jogo contará com opção multi player e modo single player, e contará com as modalidades batalha no modo multi player e carreira no single player e desbloqueios de personagens. 
 
 #### Gênero
 O jogo pode ser classificado dentro do gênero de esportes pois o mesmo tem elementos de Vôlei e footVolei.
