@@ -3,7 +3,8 @@
 |----|------|---------|-----|
 |02/09/2018|0.1|Criação do Documento|Lucas Siqueira|
 |02/09/2018|0.2|Adição mapa mental "O que o jogo precisa?"|Lucas Siqueira, Lucas Pereira|
-02/09/2018|0.2|O que o jogo precisa para ser divertido?"|Lucas Siqueira, Lucas Pereira|
+|09/09/2018|0.3|O que o jogo precisa para ser divertido?"|Eduardo Brasil|
+|09/09/2018|0.3|Possíveis cenários de jogo"|Eduardo Brasil|
 
 ### Sumário
 
@@ -20,9 +21,10 @@ Mapa mental é uma ferramenta pedagógica de organização de ideias por meio de
 [Imagem Ampliada](https://drive.google.com/file/d/1j-p3kBycyYFf903OcrrO5nsNbHCsHU6d/view?usp=sharing)
 
 ### 3. Mapa Mental - "O que o jogo precisa para ser divertido?"
-[](https://i.imgur.com/jTeB4fo.png?1)
+![](https://i.imgur.com/jTeB4fo.png?1)
 
-4.
+### 4. Mapa Mental - Possíveis cenários de jogo
+![](https://i.imgur.com/Qe7R8fm.png)
 
 ![](https://drive.google.com/drive/folders/12v18H7lqQalMJu88QFR0ixSZaaifEHTC)
 
