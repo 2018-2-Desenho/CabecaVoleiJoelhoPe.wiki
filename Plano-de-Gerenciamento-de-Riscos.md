@@ -5,6 +5,7 @@
 | 08/09/2018 | 0.2 | Adição: Introdução, Sumário, EAR | Lucas Siqueira e Lucas Lermen |
 | 08/09/2018 | 0.3 | Adição: Análise quantitativa dos riscos| Lucas Siqueira e Lucas Lermen |
 | 08/09/2018 | 0.4 | Adição: Riscos 01 ao 05| Lucas Siqueira e Lucas Lermen |
+| 08/09/2018 | 0.5 | Adição: Riscos 06 ao 10| Lucas Siqueira e Lucas Lermen |
 
 ___
 
@@ -107,5 +108,10 @@ A tabela abaixo deve ser usada como referência:
 | R03 | Mudança de escopo | Gerenciamento do projeto - Planejamento  | Alto | Alto | Redifinir o escopo e redistribuir as novas tarefas | 16
 | R04 | Falta de comunicação | Organizacionais - Estratégias  | Média | Médio | Redifinir o escopo e redistribuir as novas tarefas | 9
 | R05 | Perda de equipamentos da equipe | Externo - Fatores pessoais | Muito Baixo | Alto | Definir pareamentos que permitam ocorrer presencialmente | 4
+| R06 | Alteração nas datas da disciplina | Externo - Ambiente acadêmico | Baixo | Alto | Redefinir datas das entregas | 8
+| R07 | Entregas atrasadas | Gerenciamento do projeto - Planejamento | Alto | Alto | Definição de uma nova data para a entrega e se necessario um novo pareamento | 16
+| R08 | Dependência das atividades | Gerenciamento do projeto - Planejamento | Muito baixo | Alto | Redefinição das tarefas a fim de acabar com a dependência | 4
+| R09 | Qualidade do projeto não atender as expectativas do cliente(Professora) | Fatores externos - Cliente | Media | Alto | Acompanhamento do desenvolvimento junto ao cliente (Professora) | 12
+| R10 | Fácil adaptação a tecnologia | Técnico - Tecnologia | Baixo  | Baixo | Possibilidade de adição de novas features | 4
 
 
