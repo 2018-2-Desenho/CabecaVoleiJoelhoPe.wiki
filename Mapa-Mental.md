@@ -18,6 +18,9 @@ Mapa mental é uma ferramenta pedagógica de organização de ideias por meio de
 ![](./img/mapa_mental/mapa_mental.png)
 [Imagem Ampliada](https://drive.google.com/file/d/1j-p3kBycyYFf903OcrrO5nsNbHCsHU6d/view?usp=sharing)
 
+### 3. Mapa Mental - "O que o jogo precisa para ser divertido?"
+![](https://i.imgur.com/jTeB4fo.png)
+
 ## 5. Referências
 
 - [1] O USO DE MAPAS CONCEITUAIS E DE MAPAS MENTAIS COMO
