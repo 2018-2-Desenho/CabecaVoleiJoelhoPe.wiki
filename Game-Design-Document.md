@@ -7,19 +7,20 @@
 | 28/08/2018 | 0.2 | Adicionando tópicos de Tema, tamanho do time e uma influencia | Guilherme Marques |
 | 02/09/2018 | 0.3 | Adicionando tópicos de gênero, Modelo de monetização, recursos necessários | Eduardo Lopes Brasil |
 | 09/09/2018 | 0.4 | Adicionando Cenário | Eduardo Lopes Brasil |
+| 09/09/2018 | 0.5 | Adicionando diferenciação do jogo e linkagem de léxicos | Lucas Lermen |
 ___
 
 # 1. Visão Geral
 ## 1.1 Tema / Cenário / Gênero
 
 #### Tema
-O tema do jogo é o esporte FootVoley. O jogo foi inspirado nas mecânicas dos jogos HeadVoley.
+O tema do jogo é o esporte [futevôlei](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#7-futevolei). O jogo foi inspirado nas mecânicas do jogo HeadVolley.
 
 #### Cenário 
-O Cenário do jogo se passa em uma arena que conta com quadra similar a de footvoley. O jogo contará com opção multiplayer e modo singleplayer, e contará com as modalidades batalha no modo multi player e carreira no single player e desbloqueios de personagens. 
+O Cenário do jogo se passa em uma arena que conta com quadra similar a de futevôlei. O jogo contará com opção [multiplayer](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#4-multiplayer), composta de uma disputa entre dois jogadores humanos e modo [singleplayer](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#5-single-player), formado pela [carreira](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#30-carreira), onde estará presente o desbloqueio de [personagens](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#9-personagens). 
 
 #### Gênero
-O jogo pode ser classificado dentro do gênero de esportes pois o mesmo tem elementos de Vôlei e footVolei.
+O jogo pode ser classificado dentro do gênero de esportes pois o mesmo tem elementos do [futevôlei](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#7-futevolei).
 
 ## 1.2 Resumo das principais mecânicas
 
@@ -51,7 +52,7 @@ free player terá acesso somente ao recursos mais simples do jogo, já o perfil 
 
 ### 1.6.1 HeadVoley
  - Jogo Eletrônico
- - O jogo influenciou no *design* de personagens, de cenários e a mecânica do jogo. 
+ - O jogo influenciou no *design* de [personagens](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#9-personagens), de [cenários](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#6-arena) e a mecânica do jogo. 
 
 ## 1.7 The elevator Pitch
 <p align ="justify">  </p>
@@ -65,6 +66,7 @@ free player terá acesso somente ao recursos mais simples do jogo, já o perfil 
 
 # 2. O que diferencia esse projeto dos outros?
 
+<p align ="justify">Esse projeto é diferente de outros jogos do mesmo gênero já que é desenvolvido no ambiente acadêmico para a disciplina de Arquitetura e Desenho de Software sem intenção de uma divulgação para o público externo. Além disso, apesar de apresentar mecânicas semelhantes aos jogos que foram citados como inspiração, o presente jogo traz um esporte novo para seu contexto, o futevôlei
 
 ## 2.1 Principais Mecânicas de Gameplay
 
@@ -108,7 +110,7 @@ A principio o jogo não contará com editor de niveis
 <p align ="justify">  </p>
 
 ## 4.2 Som
-### 4.2.1 Lista de Sons(Ambiente)
+### 4.2.1 Lista de Sons (Ambiente)
 
 
 ### 4.2.2 Lista de Sons (Jogador)
