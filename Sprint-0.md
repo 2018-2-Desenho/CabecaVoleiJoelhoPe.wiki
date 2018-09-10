@@ -2,8 +2,11 @@
 
 1. [Resumo](#1-resumo)
 2. [Sprint Backlog](#2-sprint-backlog)
-3. [Critérios de aceitação](#3-critérios-de-aceitação)
-4. [Resultados da sprint](#4-resultados-da-sprint)
+3. [Resultados da sprint](#3-resultados-da-sprint)  
+3.1.[Fechamento da sprint](#31-fechamento-da-sprint)  
+3.2.[Burndown](#32-burndown)  
+3.3.[Velocity](#33-velocity)  
+3.4.[Retrospectiva](#34-retrospectiva)  
 
 ## 1. Resumo
 
