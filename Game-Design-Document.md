@@ -123,7 +123,7 @@ A principio o jogo não contará com editor de niveis
 ### 4.3.2 Animação do Jogador
 <p align="justify">Os personagens possuirão a animação de chutar a bola.</p>
 
-### 4.3.2 Animação dos personagens não jogáveis
+### 4.3.3 Animação dos personagens não jogáveis
 <p align="justify">Os personagens não jogáveis estarão somente no modo single-player e também possuirão a animação de chutar a bola.</p>
 
 
