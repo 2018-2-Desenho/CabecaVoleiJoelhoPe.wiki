@@ -4,7 +4,7 @@
 | 03/09/2018 | 0.1 | Criação do documento | Lucas Lermen |
 | 03/09/2018 | 0.2 | Adição do SCRUM, KANBAN e XP | Lucas Lermen |
 | 03/09/2018 | 0.3 | Adição do RUP | Gabriela Moraes |
-| 10/09/2018 | 0.3 | Adição da definição de Scrum Master e Product Owner | Lucas Lermen |
+| 10/09/2018 | 0.4 | Adição da definição de Scrum Master e Product Owner | Lucas Lermen |
 
 ## Sumário
 
