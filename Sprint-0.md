@@ -34,11 +34,10 @@
 - [[Histórias de Usuário | Histórias-de-Usuário]]
 - [[MoSCoW | MoSCoW]]
 
-## 3. Critérios de aceitação
 
-## 4. Resultados da sprint
+## 3. Resultados da sprint
 
-### 4.1 Fechamento da _Sprint_
+### 3.1 Fechamento da _Sprint_
 
 **Pontos Concluídos:** 
 
@@ -64,15 +63,15 @@ Baseline de Requisitos |
 Histórias de Usuário | Não concluído
 MoSCoW | Não concluído
 
-### 1.2 _Burndown_
+### 3.2 _Burndown_
 
 
 
-### 1.3 _Velocity_
+### 3.3 _Velocity_
 
 
 
-### 1.4 Retrospectiva
+### 3.4 Retrospectiva
 
 |Membro|Pontos Positivos|Pontos Negativos|Sugestões de melhoria|
 |---|------|-----|---|
@@ -85,9 +84,4 @@ MoSCoW | Não concluído
 |Lucas Siqueira||  | |
 |Paulo Victor||||
 |Thiago Ferreira| | | | |
-
-
-## 2. Análise do _Scrum Master_
-
-<p align = "justify"></p>
 
