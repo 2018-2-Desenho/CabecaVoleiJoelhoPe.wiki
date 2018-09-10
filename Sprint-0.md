@@ -7,7 +7,32 @@
 
 ## 1. Resumo
 
+- Período: 22/08 - 11/09
+- Scrum master: ----
+- Product Owner: ----
+
 ## 2. Sprint Backlog
+
+- [[Game Design Document | Game-Design-Document]]
+- [[Cronograma | Cronograma]]
+- [[5W2H | 5W2H]]
+- [[Introspecção | Introspecção]]
+- [[RichPicture | RichPicture]]
+- [[Storytelling | Storytelling]]
+- [[Observação | Obervação]]
+- [[Léxicos | Léxicos]]
+- [[Cenários | Cenários]]
+- [[Diagramas de Causa e Efeito | Diagramas-de-Causa-e-Efeito]]
+- [[Mapa Mental | Mapa-Mental]]
+- [[Plano de Gerenciamento de Riscos | Plano-de-Gerenciamento-de-Riscos]]
+- [[Plano de Gerenciamento de Tempo | Plano-de-Gerenciamento-de-Tempo]]
+- [[Plano de Gerenciamento de Custos | Plano-de-Gerenciamento-de-Custos]]
+- [[Plano de Gestão de Configuração de Software | Plano-de-Gestão-Configuração-de-Software]]
+- [[Descrição da metodologia | Descrição-da-metodologia]]
+- [[Diagrama da Metodologia | Diagrama-da-Metodologia]]
+- [[Baseline de Requisitos | Baseline-de-Requisitos]]
+- [[Histórias de Usuário | Histórias-de-Usuário]]
+- [[MoSCoW | MoSCoW]]
 
 ## 3. Critérios de aceitação
 
