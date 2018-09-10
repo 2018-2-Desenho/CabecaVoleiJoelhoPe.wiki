@@ -2,6 +2,7 @@
 | Data | Versão | Descrição | Autor(es) |
 |:--:|:--:|:--:|:--:|
 | 08/09/2018 | 0.1 | Criação do documento| Gabriela Moraes |
+| 09/09/2018 | 0.1 | Adição dos tópicos 2, 4 e 5| Gabriela Moraes |
 
 ## Sumário
 
@@ -23,25 +24,42 @@
 ## 2. Modelo para desenvolvimento do cronograma do projeto
 
 ### 2.1. Definir atividades
+<p align="justify">Essa etapa consiste em identificar e documentar as ações especificas a serem realizadas para produzir as entregas do projeto. [5]</p>
+<p align="justify"> A equipe definirá as atividades a serem desenvolvidas com base na baseline de requisitos, nas histórias de usuário e no backlog do produto. </p>
 
 ### 2.2. Sequenciar atividades
+<p align="justify">Processo responsável por identificar e documentar os relacionamentos entre as atividades do projeto. [5]</p>
+<p align="justify"> A equipe sequenciará as atividades a serem desenvolvidas com base na priorização feita no artefato MoSCoW. </p>
 
 ### 2.3. Estimar recursos das atividades
+<p align="justify">Responsável por estimar os tipos e quantidades de material, recursos humanos, equipamentos ou suprimentos que serão necessários para realizar as atividades do projeto. [5]</p>
+<p align="justify">A estimativa dos recursos das atividades será feita dependendo da dificuldade, por exemplo, uma atividade de maior complexidade pode necessitar mais membros para realizá-la.</p>
 
 ### 2.4. Estimar as durações das atividades
+<p align="justify">Processo que realiza a estimativa do número de períodos de trabalho que serão necessários para terminar atividades específicas e com os recursos estimados. [5]</p>
+<p align="justify">A estimativa das durações das atividades será feita por meio de pontuações nas reuniões de planejamento das sprints.</p>
 
 ### 2.5. Desenvolver o cronograma
+<p align="justify">Processo que realiza a análise das sequências das atividades, suas durações, recursos necessários e restrições do cronograma visando assim criar o modelo do cronograma do projeto. [5]</p>
+<p align="justify"> O cronograma foi desenvolvido conforme as atividades definidas, as estimativas de recursos e durações, e os prazos da disciplina</p>
 
 ### 2.6. Controlar o cronograma
+<p align="justify">Processo responsável por monitorar o andamento das atividades do projeto para atualização no seu progresso e gerenciamento das mudanças feitas na linha de base do cronograma para realizar o planejamento. [5]</p>
+<p align="justify">O controle do cronograma será feito pela equipe e será checado no planejamento e na revisão. Caso seja necessário, será feito o replanejamento e adequação do cronograma, processo realizado por meio de versionamento. </p>
 
 ## 3. Ferramenta
 
 ## 4. Nível de precisão necessário e unidades de medida que serão utilizadas
+<p align="justify">Para o cronograma não será necessário um alto nível de precisão. As atividades serão estimadas em horas por meio da utilização de pontuação para as histórias de usuário e em dias por meio da divisão em sprints. </p>
+
 
 ## 5. Cronograma do projeto
+O cronograma do projeto está Disponível no link: [Cronograma](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Cronograma)
+
 
 ## 6. Referências Bibliográficas
 >[1] - PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.<br/>
 <br/>[2] - https://www.projectconnections.com/templates/pmbok/knowledge-area/project-time-management.html <br/>
 <br/>[3] - CASTANHAGI, Rafael. Disponível em: https://projectdesignmanagement.com.br/blog/plano-de-gerenciamento-do-tempo-e-cronogrma-do-projeto-exemplo/. Acessado em 08/09/2018.<br/>
-<br/>[4] - https://github.com/fga-eps-mds/2017.2-MerendaMais/wiki/Plano-de-Gerenciamento-de-Cronograma
+<br/>[4] - https://github.com/fga-eps-mds/2017.2-MerendaMais/wiki/Plano-de-Gerenciamento-de-Cronograma<br/>
+<br>[5] - José Diego Mariano de Oliveira Passos, 19 de Março de 2015. Acessado em 09/09/2018. Disponível em (https://www.tiespecialistas.com.br/2015/03/tudo-no-seu-tempo-determinado-gerenciamento-tempo-projeto-segundo-o-pmbok/)
