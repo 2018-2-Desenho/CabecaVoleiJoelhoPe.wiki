@@ -8,7 +8,7 @@
 ## 1. Resumo
 
 - Período: 22/08 - 11/09
-- Scrum master: ----
+- Scrum master: -----
 - Product Owner: ----
 
 ## 2. Sprint Backlog
@@ -37,3 +37,57 @@
 ## 3. Critérios de aceitação
 
 ## 4. Resultados da sprint
+
+### 4.1 Fechamento da _Sprint_
+
+**Pontos Concluídos:** 
+
+Tarefas|Status
+--|--
+Game Design Document | 
+Cronograma | Concluído
+5W2H | Concluído
+Introspecção | Concluído
+RichPicture | Concluído
+Storytelling | Concluído
+Observação | Concluído
+Cenários | 
+Diagramas de Causa e Efeito | Concluído 
+Mapa Mental | Concluído
+Plano de Gerenciamento de Riscos | Concluído 
+Plano de Gerenciamento de Tempo | Concluído
+Plano de Gerenciamento de Custos | 
+Plano de Gestão de Configuração de Software | 
+Descrição da metodologia | Concluído
+Diagrama da Metodologia | Concluído
+Baseline de Requisitos | 
+Histórias de Usuário | Não concluído
+MoSCoW | Não concluído
+
+### 1.2 _Burndown_
+
+
+
+### 1.3 _Velocity_
+
+
+
+### 1.4 Retrospectiva
+
+|Membro|Pontos Positivos|Pontos Negativos|Sugestões de melhoria|
+|---|------|-----|---|
+|Eduardo Brasil||||
+|Gabriela Moraes||||
+|Guilherme Marques||||
+|Lucas Lermen|Foram feitos bastante documentos e os pareamentos foram bons||Nenhuma|
+|Lucas Penido|| ||
+|Lucas Pereira| | ||
+|Lucas Siqueira||  | |
+|Paulo Victor||||
+|Thiago Ferreira| | | | |
+
+
+## 2. Análise do _Scrum Master_
+
+<p align = "justify"></p>
+
