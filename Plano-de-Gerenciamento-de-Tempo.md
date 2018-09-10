@@ -2,7 +2,7 @@
 | Data | Versão | Descrição | Autor(es) |
 |:--:|:--:|:--:|:--:|
 | 08/09/2018 | 0.1 | Criação do documento| Gabriela Moraes |
-| 09/09/2018 | 0.1 | Adição dos tópicos 2, 4 e 5| Gabriela Moraes |
+| 09/09/2018 | 0.2 | Adição dos tópicos 2, 4 e 5| Gabriela Moraes |
 
 ## Sumário
 
