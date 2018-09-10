@@ -12,6 +12,7 @@ Data|Versão|Descrição|Autor(es)
 02/09/2018|0.9|Adição léxicos juiz, placar, bloqueio, set point, match point, cortada |Eduardo Lopes Brasil
 06/09/2018|1.0|Adição léxico desempate |Lucas Penido
 07/09/2018|1.1|Adição léxicos toque e regras |Lucas Lermen
+09/09/2018|1.1|Adição léxico carreira |Lucas Lermen
 ___
 
 ## Sumário
@@ -45,6 +46,7 @@ ___
 27. [Desempate](#27-desempate)
 28. [Toque](#28-toque)
 29. [Regras](#29-regras)
+29. [Carreira](#30-carreira)
 
 ___
 
@@ -250,3 +252,10 @@ ___
 **Noção**| Responsáveis por controlar o andamento do [jogo](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#16-jogo).
 **Classificação**| Objeto.
 **Impacto**|- As [regras](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#29-regras) são seguidas para que se tenha uma boa experiência
+
+### 30. Carreira
+**Sinônimo**| |
+:--:|:--
+**Noção**| Aquilo que oferece oportunidade de progresso.
+**Classificação**| Objeto.
+**Impacto**|- O [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) vence sua partida e aumenta seu progresso na [carreira](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#30-carreira)
