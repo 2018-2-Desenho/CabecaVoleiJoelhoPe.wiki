@@ -2,6 +2,7 @@
 Data|Descrição|Versão|Autor(es)
 :--:|:--:|:--:|:--:
 02/09/2018| 0.1| Iniciando documento e Inserindo primeira versão do cronograma| Lucas Lermen e Paulo Victor Lopes
+10/09/2018| 0.2| Adicionando segunda versão do cronograma | Lucas Lermen
 
 ___
 
