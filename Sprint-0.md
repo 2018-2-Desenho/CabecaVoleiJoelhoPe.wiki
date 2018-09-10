@@ -78,8 +78,8 @@ MoSCoW | Não concluído
 |Eduardo Brasil||||
 |Gabriela Moraes||||
 |Guilherme Marques||||
-|Lucas Lermen|Foram feitos bastante documentos e os pareamentos foram bons||Nenhuma|
-|Lucas Penido|| ||
+|Lucas Lermen|Foram feitos bastante documentos e os pareamentos foram bons| Ocorreram alguns problemas de comunicação |Nenhuma|
+|Lucas Penido||||
 |Lucas Pereira| | ||
 |Lucas Siqueira||  | |
 |Paulo Victor||||
