@@ -4,6 +4,7 @@
 | 03/09/2018 | 0.1 | Criação do documento | Lucas Lermen |
 | 03/09/2018 | 0.2 | Adição do SCRUM, KANBAN e XP | Lucas Lermen |
 | 03/09/2018 | 0.3 | Adição do RUP | Gabriela Moraes |
+| 10/09/2018 | 0.3 | Adição da definição de Scrum Master e Product Owner | Lucas Lermen |
 
 ## Sumário
 
@@ -25,12 +26,14 @@
 
 ### 2.1. Recursos utilizados
 
-- <p align="justify">Product Backlog: Basicamente, é uma lista com tudo que se deseja no produto, ou seja, todas as funcionalidades que o produto deve possuir. Durante o projeto, pode ser alterado de acordo com o aumento do entendimento sobre o projeto.
-- <p align="justify">Sprints: Time Box dentro do qual um conjunto de atividades deve ser executado.
-- <p align="justify">Sprint Backlog: Lista de funcionalidades a serem implementadas até o término da sprint.
-- <p align="justify">Reunião de planejamento da sprint: Ocorre no início da sprint e tem como objetivo organizar o funcionamento da sprint
-- <p align="justify">Reunião de revisão da sprint: Ocorre ao final da sprint e tem como objetivo analisar o que foi alcançado durante a sprint
-- <p align="justify">Histórias de usuário: Descrevem as funcionalidades do produto de maneira clara e objetiva. Podem ser usadas para fracionar essas funcionalidades, com o objetivo de se analisar melhor o esforço necessário para cada uma dessas funcionalidades.
+- <p align="justify">Product Backlog: Basicamente, é uma lista com tudo que se deseja no produto, ou seja, todas as funcionalidades que o produto deve possuir. Durante o projeto, pode ser alterado de acordo com o aumento do entendimento sobre o projeto;
+- <p align="justify">Sprints: Time Box dentro do qual um conjunto de atividades deve ser executado;
+- <p align="justify">Sprint Backlog: Lista de funcionalidades a serem implementadas até o término da sprint;
+- <p align="justify">Reunião de planejamento da sprint: Ocorre no início da sprint e tem como objetivo organizar o funcionamento da sprint;
+- <p align="justify">Reunião de revisão da sprint: Ocorre ao final da sprint e tem como objetivo analisar o que foi alcançado durante a sprint;
+- <p align="justify">Histórias de usuário: Descrevem as funcionalidades do produto de maneira clara e objetiva. Podem ser usadas para fracionar essas funcionalidades, com o objetivo de se analisar melhor o esforço necessário para cada uma dessas funcionalidades;
+- <p align="justify">Scrum master: Espécie de facilitador do projeto. Possui foco em potencializar o trabalho da equipe, utilizando seu conhecimento, suas habilidades em lidar com pessoas, em comunicação, em resolução de conflitos, entre outros fatores;
+- <p align="justify">Product Owner:  É o membro da equipe que define histórias e prioriza o backlog de um produto ou projeto. É o responsável por manter a integridade conceitual das novas funcionalidades, bugs ou melhorias, para que essas sigam uma visão definida para esse produto ou projeto;
 
 ## 3. KANBAN
 
@@ -49,7 +52,7 @@
 <p align="justify">O foco desta metodologia é no desenvolvimento incremental e iterativo de sistemas orientados à objetos nos quais os requisitos são instáveis e/ou incertos e que possua uma equipe pequena.
 
 ### 4.1. Recursos utilizados
-- <p align="justify">Programação em pares: Programação realizada em duplas onde, normalmente, o integrante com mais domínio sobre determinada área é colocado em um pareamento com outro que possua um menor conhecimento.
+- <p align="justify">Programação em pares: Programação realizada em duplas onde, normalmente, o integrante com mais domínio sobre determinada área é colocado em um pareamento com outro que possua um menor conhecimento;
 - <p align="justify">Refatoração e Padronização: Utilização de folha de estilo para padronização do código, bem como refatorações constantes para melhoria do mesmo.
 
 ## 5. RUP
