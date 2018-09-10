@@ -8,6 +8,7 @@
 | 02/09/2018 | 0.3 | Adicionando tópicos de gênero, Modelo de monetização, recursos necessários | Eduardo Lopes Brasil |
 | 09/09/2018 | 0.4 | Adicionando Cenário | Eduardo Lopes Brasil |
 | 09/09/2018 | 0.5 | Adicionando diferenciação do jogo e linkagem de léxicos | Lucas Lermen |
+| 09/09/2018 | 0.6 | Adicionando tópicos 4.1 e 4.3 | Gabriela Moraes |
 ___
 
 # 1. Visão Geral
@@ -107,13 +108,23 @@ A principio o jogo não contará com editor de niveis
 
 ## 4.1 2D
 ### 4.1.1 Texturas
-<p align ="justify">  </p>
+<p align ="justify"> As texturas do jogo representarão ambientes escolhidos pela equipe. Um personagem e um ambiente por integrante da equipe.</p>
 
 ## 4.2 Som
 ### 4.2.1 Lista de Sons (Ambiente)
-
+<p align="justify"></p>
 
 ### 4.2.2 Lista de Sons (Jogador)
+
+## 4.3 Animação
+### 4.3.1 Animação de ambiente
+<p align="justify">O ambiente será estático.</p>
+
+### 4.3.2 Animação do Jogador
+<p align="justify">Os personagens possuirão a animação de chutar a bola.</p>
+
+### 4.3.2 Animação dos personagens não jogáveis
+<p align="justify">Os personagens não jogáveis estarão somente no modo single-player e também possuirão a animação de chutar a bola.</p>
 
 
 # 5. Créditos
