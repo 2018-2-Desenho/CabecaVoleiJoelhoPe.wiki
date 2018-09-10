@@ -67,7 +67,7 @@ free player terá acesso somente ao recursos mais simples do jogo, já o perfil 
 
 # 2. O que diferencia esse projeto dos outros?
 
-<p align ="justify">Esse projeto é diferente de outros jogos do mesmo gênero já que é desenvolvido no ambiente acadêmico para a disciplina de Arquitetura e Desenho de Software sem intenção de uma divulgação para o público externo. Além disso, apesar de apresentar mecânicas semelhantes aos jogos que foram citados como inspiração, o presente jogo traz um esporte novo para seu contexto, o [futevôlei](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#7-futevolei)
+<p align ="justify">Esse projeto é diferente de outros jogos do mesmo gênero já que é desenvolvido no ambiente acadêmico para a disciplina de Arquitetura e Desenho de Software sem intenção de uma divulgação para o público externo. Além disso, apesar de apresentar mecânicas semelhantes aos jogos que foram citados como inspiração, o presente jogo traz um esporte novo para seu contexto, o <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#7-futevolei">futevôlei</a>.</p>
 
 ## 2.1 Principais Mecânicas de Gameplay
 
@@ -104,7 +104,7 @@ Os Recursos que serão utilizados no jogo serão:
 
 O jogo será construído utilizando a linguagem de programação Java
 
-A principio o jogo não contará com editor de niveis
+A princípio o jogo não contará com editor de níveis
 
 ## 4.1 2D
 ### 4.1.1 Texturas
