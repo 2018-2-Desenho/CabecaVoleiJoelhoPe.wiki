@@ -9,7 +9,8 @@ ___
 
 1. [Introdução](#1-introdução)
 2. [Cronogramas](#2-cronogramas)  
-2.1. [Versão 0.1](#21-versão-01) 
+2.1. [Versão 0.1](#21-versão-01)  
+2.2. [Versão 0.2](#22-versão-02) 
 3. [Referências](#3-referências)
 
 ___
@@ -22,6 +23,11 @@ ___
 <p align="justify"> Versão inicial do cronograma, com um detalhamento mais geral das sprints.
 
 ![](./img/cronograma/CronogramaProjetoDesenho.png)
+
+### 2.2. Versão 0.2
+<p align="justify"> Segunda versão do cronograma. Devido a necessidades de projeto, o prazo final da pré-fase/Sprint 0 foi postergado, resultando na diminuição do número de sprints.
+
+![](./img/cronograma/CronogramaProjetoDesenho02.png)
 
 ## 3. Referências
 - [1] https://www.significados.com.br/cronograma/
