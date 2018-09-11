@@ -21,3 +21,5 @@
 * [Cenário 10 - Ganhar uma partida](Cenário-10)
 * [Cenário 11 - Perder uma partida](Cenário-11)
 * [Cenário 12 - Buscar ajuda](Cenário-12)
+* [Cenário 13 - Ganhar um ponto](Cenário-13)
+
