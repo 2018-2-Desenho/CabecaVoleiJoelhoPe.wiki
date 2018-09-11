@@ -9,6 +9,8 @@
 | 09/09/2018 | 0.4 | Adicionando Cenário | Eduardo Lopes Brasil |
 | 09/09/2018 | 0.5 | Adicionando diferenciação do jogo e linkagem de léxicos | Lucas Lermen |
 | 09/09/2018 | 0.6 | Adicionando tópicos 4.1 e 4.3 | Gabriela Moraes |
+| 11/09/2018 | 0.7 | Atualização do tópico modelo de monetização | Lucas Siqueira |
+
 ___
 
 # 1. Visão Geral
@@ -29,8 +31,7 @@ O jogo pode ser classificado dentro do gênero de esportes pois o mesmo tem elem
 
 
 ## 1.4 Modelo de monetização
-<p align ="justify"> A monetização será realizada através de perfis distintos dentro do jogo, free player e pro player o  
-free player terá acesso somente ao recursos mais simples do jogo, já o perfil pro player poderá selecionar arenas, powers, roupas e personagens exclusivos para a função pró do jogo </p>
+<p align ="justify"> A monetização do projeto não será realizada, pois o projeto será feito para a disciplina de Desenho e Arquitetura de Software, sendo assim será distribuído gratuitamente. </p>
 
 ## 1.5 Escopo do Projeto
 ### 1.5.1 Escala de Tempo do Jogo
