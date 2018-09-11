@@ -63,7 +63,7 @@
 
 ## 3. Diagrama de integração entre as ferramentas
 
-![](img/gcs/IntegracaoFerramentas.pngs=200)
+![](img/gcs/IntegracaoFerramentas.pngs=600)
 
 ## 4. Políticas
 
