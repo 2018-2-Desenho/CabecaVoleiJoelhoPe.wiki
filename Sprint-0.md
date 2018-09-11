@@ -69,7 +69,7 @@ Baseline de Requisitos | Concluído
 |Lucas Lermen|Foram feitos bastante documentos e os pareamentos foram bons| Ocorreram alguns problemas de comunicação |Nenhuma|
 |Lucas Penido||||
 |Lucas Pereira| | ||
-|Lucas Siqueira||  | |
+|Lucas Siqueira| Pareamentos efetivos| Falta de comunicação |Nenhuma |
 |Paulo Victor||||
 |Thiago Ferreira| | | | |
 
