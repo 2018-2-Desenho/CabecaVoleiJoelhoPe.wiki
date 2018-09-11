@@ -31,7 +31,7 @@ O jogo pode ser classificado dentro do gênero de esportes pois o mesmo tem elem
 
 
 ## 1.4 Modelo de monetização
-<p align ="justify"> A monetização do projeto não será realizada, pois o projeto será feito para a disciplina de Desenho e Arquitetura de Software, sendo assim será distribuído gratuitamente. </p>
+<p align ="justify"> A monetização do projeto não será realizada, pois o mesmo será feito para a disciplina de Desenho e Arquitetura de Software, sendo assim será distribuído gratuitamente. </p>
 
 ## 1.5 Escopo do Projeto
 ### 1.5.1 Escala de Tempo do Jogo
