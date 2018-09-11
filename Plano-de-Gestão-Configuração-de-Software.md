@@ -5,7 +5,8 @@
 |:--:|:--:|:--:|:--:|
 | 06/08/2018 | 0.1 | Criação do Documento de GCS | Guilherme Marques |
 | 06/08/2018 | 0.2 | Adicionando Politica de Commits, de Branches, Aprovação de Código e Uso de Issues | Guilherme Marques e Lucas Penido |
-| 06/08/2018 | 0.3 | Adiconando tópicos de Introdução e Ferramentas| Lucas Pereira |
+| 06/08/2018 | 0.3 | Adicionando tópicos de Introdução e Ferramentas| Lucas Pereira |
+| 10/09/2018 | 0.4 | Adicionando diagrama de integração entre as ferramentas | Lucas Penido |
 
 # Sumário
 
@@ -62,7 +63,7 @@
 
 ## 3. Diagrama de integração entre as ferramentas
 
- 
+<img src="https://uploaddeimagens.com.br/images/001/606/186/original/Untitled_Diagram_%281%29.png?1536629693" height="650">
 
 ## 4. Políticas
 
