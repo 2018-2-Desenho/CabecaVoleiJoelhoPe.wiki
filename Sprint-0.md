@@ -4,9 +4,7 @@
 2. [Sprint Backlog](#2-sprint-backlog)
 3. [Resultados da sprint](#3-resultados-da-sprint)  
 3.1.[Fechamento da sprint](#31-fechamento-da-sprint)  
-3.2.[Burndown](#32-burndown)  
-3.3.[Velocity](#33-velocity)  
-3.4.[Retrospectiva](#34-retrospectiva)  
+3.2.[Retrospectiva](#32-retrospectiva)  
 
 ## 1. Resumo
 
@@ -23,7 +21,6 @@
 - [[RichPicture | RichPicture]]
 - [[Storytelling | Storytelling]]
 - [[Observação | Obervação]]
-- [[Léxicos | Léxicos]]
 - [[Cenários | Cenários]]
 - [[Diagramas de Causa e Efeito | Diagramas-de-Causa-e-Efeito]]
 - [[Mapa Mental | Mapa-Mental]]
@@ -33,9 +30,7 @@
 - [[Plano de Gestão de Configuração de Software | Plano-de-Gestão-Configuração-de-Software]]
 - [[Descrição da metodologia | Descrição-da-metodologia]]
 - [[Diagrama da Metodologia | Diagrama-da-Metodologia]]
-- [[Baseline de Requisitos | Baseline-de-Requisitos]]
-- [[Histórias de Usuário | Histórias-de-Usuário]]
-- [[MoSCoW | MoSCoW]]
+- [[Baseline de Requisitos | Baseline-de-Requisitos]] - Requisitos funcionais
 
 
 ## 3. Resultados da sprint
@@ -59,22 +54,12 @@ Mapa Mental | Concluído
 Plano de Gerenciamento de Riscos | Concluído 
 Plano de Gerenciamento de Tempo | Concluído
 Plano de Gerenciamento de Custos | 
-Plano de Gestão de Configuração de Software | 
+Plano de Gestão de Configuração de Software | Concluído
 Descrição da metodologia | Concluído
 Diagrama da Metodologia | Concluído
-Baseline de Requisitos | 
-Histórias de Usuário | Não concluído
-MoSCoW | Não concluído
+Baseline de Requisitos | Concluído
 
-### 3.2 _Burndown_
-
-
-
-### 3.3 _Velocity_
-
-
-
-### 3.4 Retrospectiva
+### 3.2 Retrospectiva
 
 |Membro|Pontos Positivos|Pontos Negativos|Sugestões de melhoria|
 |---|------|-----|---|
