@@ -10,11 +10,22 @@
 
 ## 1. Resumo
 
-- Período: -----
+- Período: 12/09 - 19/09
 - Scrum master: -----
 - Product Owner: ----
 
 ## 2. Sprint Backlog
+- [[:video_game:  Game Design Document | Game-Design-Document]]
+- [[:sunrise_over_mountains:  Cenários | Cenários]]
+- [[:mens: Histórias de Usuário | Histórias-de-Usuário]]
+- [[:pushpin: MoSCoW | MoSCoW]]
+- [[:money_with_wings: Plano de Gerenciamento de Custos | Plano-de-Gerenciamento-de-Custos]]
+- [[:triangular_ruler: Diagramas de Classe | Diagramas-de-Classe]]
+- [[SADT | SADT]]
+- [[NFR | NFR]]
+- [[I* | iStar]]
+- [[Baseline de requisitos | Baseline-de-Requisitos]]
+
 
 ## 3. Resultados da sprint
 
