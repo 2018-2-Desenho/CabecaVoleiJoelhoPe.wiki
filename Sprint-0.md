@@ -41,19 +41,19 @@
 
 Tarefas|Status
 --|--
-Game Design Document | 
+Game Design Document | Não Concluído
 Cronograma | Concluído
 5W2H | Concluído
 Introspecção | Concluído
 RichPicture | Concluído
 Storytelling | Concluído
 Observação | Concluído
-Cenários | 
+Cenários | Não Concluído 
 Diagramas de Causa e Efeito | Concluído 
 Mapa Mental | Concluído
 Plano de Gerenciamento de Riscos | Concluído 
 Plano de Gerenciamento de Tempo | Concluído
-Plano de Gerenciamento de Custos | 
+Plano de Gerenciamento de Custos | Não Concluído
 Plano de Gestão de Configuração de Software | Concluído
 Descrição da metodologia | Concluído
 Diagrama da Metodologia | Concluído
