@@ -10,8 +10,8 @@
 
 1. [Introdução](#1-introdução)
 2. [Mapa Mental - "O que o jogo precisa?"](#2-mapa-mental---o-que-o-jogo-precisa)
-3. [O que o jogo precisa para ser divertido?"](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Mapa-Mental/_edit#3-mapa-mental---o-que-o-jogo-precisa-para-ser-divertido)
-4. [Possíveis cenários de jogo](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Mapa-Mental/_edit#4-mapa-mental---poss%C3%ADveis-cen%C3%A1rios-de-jogo)
+3. [O que o jogo precisa para ser divertido?"](#3-mapa-mental---o-que-o-jogo-precisa-para-ser-divertido)
+4. [Possíveis cenários de jogo](#4-mapa-mental---possíveis-cenários-de-jogo)
 5. [Referências](#5-referências)
 
 ### 1. Introdução
