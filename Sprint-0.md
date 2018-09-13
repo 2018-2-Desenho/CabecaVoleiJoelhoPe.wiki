@@ -67,7 +67,7 @@ Baseline de Requisitos | Concluído
 |Gabriela Moraes|Grande parte do escopo da sprint foi cumprido, pareamentos efetivos e ganho de conhecimento em relação a alguns artefatos| Alguns problemas em relação a organização|Nenhuma|
 |Guilherme Marques||||
 |Lucas Lermen|Foram feitos bastante documentos e os pareamentos foram bons| Ocorreram alguns problemas de comunicação |Nenhuma|
-|Lucas Penido||||
+|Lucas Penido|Bons pareamentos e divisões de tarefas|Falha em comunicação, poucos horários disponíveis para a realização das reuniões|Nenhuma|
 |Lucas Pereira| | ||
 |Lucas Siqueira| Pareamentos efetivos| Falta de comunicação |Nenhuma |
 |Paulo Victor||||
