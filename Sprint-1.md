@@ -15,12 +15,12 @@
 - Product Owner: ----
 
 ## 2. Sprint Backlog
-- [[:video_game:  Game Design Document | Game-Design-Document]]
-- [[:sunrise_over_mountains:  Cenários | Cenários]]
-- [[:mens: Histórias de Usuário | Histórias-de-Usuário]]
-- [[:pushpin: MoSCoW | MoSCoW]]
-- [[:money_with_wings: Plano de Gerenciamento de Custos | Plano-de-Gerenciamento-de-Custos]]
-- [[:triangular_ruler: Diagramas de Classe | Diagramas-de-Classe]]
+- [[Game Design Document | Game-Design-Document]]
+- [[Cenários | Cenários]]
+- [[Histórias de Usuário | Histórias-de-Usuário]]
+- [[MoSCoW | MoSCoW]]
+- [[Plano de Gerenciamento de Custos | Plano-de-Gerenciamento-de-Custos]]
+- [[Diagramas de Classe | Diagramas-de-Classe]]
 - [[SADT | SADT]]
 - [[NFR | NFR]]
 - [[I* | iStar]]
