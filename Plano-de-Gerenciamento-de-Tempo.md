@@ -3,7 +3,7 @@
 |:--:|:--:|:--:|:--:|
 | 08/09/2018 | 0.1 | Criação do documento| Gabriela Moraes |
 | 09/09/2018 | 0.2 | Adição dos tópicos 2, 4 e 5| Gabriela Moraes |
-| 16/09/2018 | 0.2 | Adição dos tópicos 3| Gabriela Moraes |
+| 16/09/2018 | 0.2 | Adição dos tópicos 1 e 3| Gabriela Moraes |
 
 ## Sumário
 
@@ -21,6 +21,7 @@
 6. [Referências Bibliográficas](#6-referências-bibliográficas)
 
 ## 1. Introdução
+<p align="justify">Segundo o Guia PMBOK®, o plano de gerenciamento do cronograma estabelece os critérios e as atividades para o desenvolvimento e o controle do cronograma do projeto.[6]</p>
 
 ## 2. Modelo para desenvolvimento do cronograma do projeto
 
@@ -64,4 +65,5 @@ O cronograma do projeto está Disponível no link: [Cronograma](https://github.c
 <br/>[2] - https://www.projectconnections.com/templates/pmbok/knowledge-area/project-time-management.html <br/>
 <br/>[3] - CASTANHAGI, Rafael. Disponível em: https://projectdesignmanagement.com.br/blog/plano-de-gerenciamento-do-tempo-e-cronogrma-do-projeto-exemplo/. Acessado em 08/09/2018.<br/>
 <br/>[4] - https://github.com/fga-eps-mds/2017.2-MerendaMais/wiki/Plano-de-Gerenciamento-de-Cronograma<br/>
-<br>[5] - José Diego Mariano de Oliveira Passos, 19 de Março de 2015. Acessado em 09/09/2018. Disponível em (https://www.tiespecialistas.com.br/2015/03/tudo-no-seu-tempo-determinado-gerenciamento-tempo-projeto-segundo-o-pmbok/)
+<br>[5] - José Diego Mariano de Oliveira Passos, 19 de Março de 2015. Acessado em 09/09/2018. Disponível em (https://www.tiespecialistas.com.br/2015/03/tudo-no-seu-tempo-determinado-gerenciamento-tempo-projeto-segundo-o-pmbok/)<br/>
+<br/>[6] - MONTES, Eduardo. Disponível em: (https://escritoriodeprojetos.com.br/plano-de-gerenciamento-do-cronograma). Acessado em 16/09/2018.
