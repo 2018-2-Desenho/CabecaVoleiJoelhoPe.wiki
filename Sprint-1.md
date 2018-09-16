@@ -23,7 +23,6 @@
 - [[Diagramas de Classe | Diagramas-de-Classe]]
 - [[SADT | SADT]]
 - [[NFR | NFR]]
-- [[I* | iStar]]
 - [[Baseline de requisitos | Baseline-de-Requisitos]]
 
 
