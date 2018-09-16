@@ -16,6 +16,7 @@ ___
 - [[:sunrise_over_mountains:  Cenários | Cenários]]
 - [[:fish: Diagramas de Causa e Efeito | Diagramas-de-Causa-e-Efeito]]
 - [[🗺️Mapa Mental | Mapa-Mental]]
+- [[:art: Protótipo | Protótipo]]
 - [[:page_with_curl: Baseline de Requisitos | Baseline-de-Requisitos]]
 - [[:mens: Histórias de Usuário | Histórias-de-Usuário]]
 - [[:pushpin: MoSCoW | MoSCoW]]
