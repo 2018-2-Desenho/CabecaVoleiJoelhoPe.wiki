@@ -3,6 +3,7 @@
 |:--:|:--:|:--:|:--:|
 | 08/09/2018 | 0.1 | Criação do documento| Gabriela Moraes |
 | 09/09/2018 | 0.2 | Adição dos tópicos 2, 4 e 5| Gabriela Moraes |
+| 16/09/2018 | 0.2 | Adição dos tópicos 3| Gabriela Moraes |
 
 ## Sumário
 
@@ -48,6 +49,7 @@
 <p align="justify">O controle do cronograma será feito pela equipe e será checado no planejamento e na revisão. Caso seja necessário, será feito o replanejamento e adequação do cronograma, processo realizado por meio de versionamento. </p>
 
 ## 3. Ferramenta
+<p align="justify">A ferramenta escolhida para construção do cronograma foi o <i>OpenProj</i>, por atender as necessidades do grupo e alguns integrantes já possuirem experiência prévia com a mesma.</p>
 
 ## 4. Nível de precisão necessário e unidades de medida que serão utilizadas
 <p align="justify">Para o cronograma não será necessário um alto nível de precisão. As atividades serão estimadas em horas por meio da utilização de pontuação para as histórias de usuário e em dias por meio da divisão em sprints. </p>
