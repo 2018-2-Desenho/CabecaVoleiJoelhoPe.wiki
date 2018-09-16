@@ -19,10 +19,10 @@
 
 No menu principal, o usuário possui 5 opções:
 
--[Jogar](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Protótipo-Jogar)
--[Configurações](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Protótipo-Jogar)
--[Ajuda](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Protótipo-Jogar)
--[Créditos](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Protótipo-Jogar)
+-[Jogar](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Protótipo-Jogar)  
+-[Configurações](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Protótipo-Jogar)  
+-[Ajuda](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Protótipo-Jogar)  
+-[Créditos](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Protótipo-Jogar)  
 -Sair
 
 
