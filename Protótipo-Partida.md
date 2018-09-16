@@ -1,0 +1,1 @@
+![](img/prototipo/Partida.jpg)
