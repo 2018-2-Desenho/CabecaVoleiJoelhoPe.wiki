@@ -11,7 +11,7 @@
 
 ## 1. Introdução
 
-<p align = "justify">Um protótipo de baixa fidelidade possui baixo grau de detalhamento, não possui recursos de interação e não exibe necessariamente o mesmo design da versão final, porém apresenta visualmente as funcionalidades do produto [1]. O objetivo do presente protótipo
+<p align = "justify">Um protótipo de baixa fidelidade possui baixo grau de detalhamento, não possui recursos de interação e não exibe necessariamente o mesmo design da versão final, porém apresenta visualmente as funcionalidades do produto [1]. E esse é o objetivo deste protótipo: apresentar de maneira, bem simplificada, uma visão geral do jogo.
 
 ## 2. O protótipo
 
