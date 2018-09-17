@@ -1,4 +1,4 @@
-## Sumário
+﻿## Sumário
 
 1. [Resumo](#1-resumo)
 2. [Sprint Backlog](#2-sprint-backlog)
@@ -70,6 +70,6 @@ Baseline de Requisitos | Concluído
 |Lucas Penido|Bons pareamentos e divisões de tarefas|Falha em comunicação, poucos horários disponíveis para a realização das reuniões|Nenhuma|
 |Lucas Pereira| | ||
 |Lucas Siqueira| Pareamentos efetivos| Falta de comunicação |Nenhuma |
-|Paulo Victor||||
+|Paulo Victor|Foi pensado e bem dividido uma grande variedade de documentos, resultado em muitos documentos entregues|Falta de comunicação entre o grupo e reuniões não tão produtivas|Definir um dia e horário fixo para reuniões quando todos os membros puderem|
 |Thiago Ferreira| | | | |
 
