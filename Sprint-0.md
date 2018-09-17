@@ -63,7 +63,7 @@ Baseline de Requisitos | Concluído
 
 |Membro|Pontos Positivos|Pontos Negativos|Sugestões de melhoria|
 |---|------|-----|---|
-|Eduardo Brasil||||
+|Eduardo Brasil|Melhor entendimento sobre o projeto|horários incompatíveis entre componentes do time |nenhum |
 |Gabriela Moraes|Grande parte do escopo da sprint foi cumprido, pareamentos efetivos e ganho de conhecimento em relação a alguns artefatos| Alguns problemas em relação a organização|Nenhuma|
 |Guilherme Marques|Os paramentos foram bons, muitos documentos foram terminados| Os horários não estavam muito bom para o grupo, falta de comunicação e falta de reuniões com todos | Nenhum |
 |Lucas Lermen|Foram feitos bastante documentos e os pareamentos foram bons| Ocorreram alguns problemas de comunicação |Nenhuma|
