@@ -3,7 +3,7 @@
 |:--:|:--:|:--:|:--:|
 | 08/09/2018 | 0.1 | Criação do documento| Gabriela Moraes |
 | 09/09/2018 | 0.2 | Adição dos tópicos 2, 4 e 5| Gabriela Moraes |
-| 16/09/2018 | 0.2 | Adição dos tópicos 1 e 3| Gabriela Moraes |
+| 16/09/2018 | 0.3 | Adição dos tópicos 1 e 3| Gabriela Moraes |
 
 ## Sumário
 
