@@ -71,5 +71,5 @@ Baseline de Requisitos | Concluído
 |Lucas Pereira| | ||
 |Lucas Siqueira| Pareamentos efetivos| Falta de comunicação |Nenhuma |
 |Paulo Victor|Foi pensado e bem dividido uma grande variedade de documentos, resultado em muitos documentos entregues|Falta de comunicação entre o grupo e reuniões não tão produtivas|Definir um dia e horário fixo para reuniões quando todos os membros puderem|
-|Thiago Ferreira| | | | |
+|Thiago Ferreira| Divisão da documentação razoável e reuniões efetivas | Comunicação extremamente ruim, indisponibilidade dos membros | Tratar de forma mais aberta o que está sendo feito, dar maior liberdade aos membros de forma a reduzir a dependência de comunicação ou de reuniões e em geral a equipe se esforçar pra ter uma melhor comunicação| |
 
