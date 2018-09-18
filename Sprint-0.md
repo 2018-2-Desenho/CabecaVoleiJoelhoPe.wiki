@@ -68,7 +68,7 @@ Baseline de Requisitos | Concluído
 |Guilherme Marques|Os paramentos foram bons, muitos documentos foram terminados| Os horários não estavam muito bom para o grupo, falta de comunicação e falta de reuniões com todos | Nenhum |
 |Lucas Lermen|Foram feitos bastante documentos e os pareamentos foram bons| Ocorreram alguns problemas de comunicação |Nenhuma|
 |Lucas Penido|Bons pareamentos e divisões de tarefas|Falha em comunicação, poucos horários disponíveis para a realização das reuniões|Nenhuma|
-|Lucas Pereira| | ||
+|Lucas Pereira|Bons pareamentos e boa divisão das tarefas|Falta de comunicação em alguns momentos e dificuldade para reunir o grupo|Definir um horário fixo semanal para ocorrer uma reunião em grupo|
 |Lucas Siqueira| Pareamentos efetivos| Falta de comunicação |Nenhuma |
 |Paulo Victor|Foi pensado e bem dividido uma grande variedade de documentos, resultado em muitos documentos entregues|Falta de comunicação entre o grupo e reuniões não tão produtivas|Definir um dia e horário fixo para reuniões quando todos os membros puderem|
 |Thiago Ferreira| Divisão da documentação razoável e reuniões efetivas | Comunicação extremamente ruim, indisponibilidade dos membros | Tratar de forma mais aberta o que está sendo feito, dar maior liberdade aos membros de forma a reduzir a dependência de comunicação ou de reuniões e em geral a equipe se esforçar pra ter uma melhor comunicação| |
