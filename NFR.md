@@ -9,9 +9,9 @@ ___
 ## Sumário
 
 1. [Introdução](#1-introdução)
-2. [NFR's](#2nfr's)
-2.1 [Versão 0.1](21-versão-01)
-2.2 [Versão 0.2](22-versão-02)
+2. [NFR's](#2nfr's)<br/>
+2.1 [Versão 0.1](21-versão-01)<br/>
+2.2 [Versão 0.2](22-versão-02)<br/>
 3. [Ferramenta Utilizada](#3-ferramenta-utilizada)
 
 ## 1. Introdução
