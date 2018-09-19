@@ -29,6 +29,7 @@ para avaliação de satisfação das metas-flexíveis.
 Primeira versão feita no papel <br/>
 
 ![NFR - Versão 0.1](./img/NFR/NFG-JOGO-PAPEL.png)
+[Imagem Ampliada](https://drive.google.com/file/d/1qVLu6N93rIg2_LivGBueDfZhJOOV64RV/view?usp=sharing)
 
 ### 2.2. Versão 0.2
 
