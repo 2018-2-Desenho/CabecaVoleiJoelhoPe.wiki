@@ -1,4 +1,4 @@
-## Histórico de Revisão
+﻿## Histórico de Revisão
 Data|Descrição|Versão|Autor(es)
 :--:|:--:|:--:|:--:
 18/09/2018|0.1|Criação do documento| Paulo Victor Lopes
@@ -9,13 +9,16 @@ ___
 ## Sumário
 
 1. [Introdução](#1-introdução)
-2. [NFR's](#2nfr's)<br/>
-2.1 [Versão 0.1](21-versão-01)<br/>
-2.2 [Versão 0.2](22-versão-02)<br/>
-3. [Ferramenta Utilizada](#3-ferramenta-utilizada)
+2. [NFR's](#2nfrs)<br/>
+2.1 [Versão 0.1](#21-versão-01)<br/>
+2.2 [Versão 0.2](#22-versão-02)<br/>
+3. [Ferramenta Utilizada](#3-ferramenta-utilizada)<br/>
 
 ## 1. Introdução
 
+Trata-se de um framework conceitual para condução da Engenharia de Requisitos
+orientada aos requisitos não funcionais, com uma extensão que apoia suposições
+para avaliação de satisfação das metas-flexíveis.
 
 ## 2. NFR's
 
@@ -25,9 +28,10 @@ Primeira versão feita no papel
 
 ### 2.2. Versão 0.2
 
-![](./img/NFR/NFR-JOGO.png)
-
+![NFR - Versão 0.2](./img/NFR/NFR-JOGO.png)
 
 ## 3. Ferramenta Utilizada
 
+Ferramenta utilizada foi o Star UML disponível no link: 
+[StarUML.io](http://staruml.io/)
 
