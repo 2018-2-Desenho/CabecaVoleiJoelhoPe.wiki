@@ -15,7 +15,7 @@
 * [Cenário 03 - Alterar o volume dos sons do jogo](Cenário-03)
 * [Cenário 04 - Iniciar uma nova campanha](Cenário-04)
 * [Cenário 05 - Encerrar o jogo](Cenário-05)
-* [Cenário 06 - Alterar a Arena de jogo](Cenário-06)
+* [Cenário 06 - Selecionar a Arena de jogo](Cenário-06)
 * [Cenário 07 - Selecionar um personagem jogável](Cenário-07)
 * [Cenário 08 - Sistema destrava um personagem](Cenário-08)
 * [Cenário 09 - Selecionar o modo de jogo](Cenário-09)
