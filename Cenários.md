@@ -25,5 +25,4 @@
 * [Cenário 13 - Ganhar um ponto](Cenário-13)
 * [Cenário 14 - Jogar uma nova partida sem retornar ao menu, contra outro jogador](Cenário-14)
 * [Cenário 15 - Inserir um Código de Save](Cenário-15)
-* [Cenário 16 - Alterar a dificuldade do jogo](Cenário-16)
 
