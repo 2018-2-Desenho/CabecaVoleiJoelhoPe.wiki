@@ -24,9 +24,10 @@ para avaliação de satisfação das metas-flexíveis.
 ## 2. NFR's
 
 ### 2.1. Versão 0.1
+
 Primeira versão feita no papel <br/>
 
-![](./img/NFR/NFR-JOGO-PAPEL.png)
+![NFR - Versão 0.1](./img/NFR/NFR-JOGO-PAPEL.png)
 
 ### 2.2. Versão 0.2
 
