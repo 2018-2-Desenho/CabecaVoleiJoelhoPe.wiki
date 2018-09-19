@@ -25,6 +25,8 @@ Primeira versão feita no papel
 
 ### 2.2. Versão 0.2
 
+![](./img/NFR/NFR-JOGO.png)
+
 
 ## 3. Ferramenta Utilizada
 
