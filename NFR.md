@@ -34,6 +34,8 @@ Primeira versão feita no papel <br/>
 
 ![NFR - Versão 0.2](./img/NFR/NFR-JOGO.png)
 
+[Imagem Ampliada](https://drive.google.com/file/d/16oyvX8IMPNUKU2lNYslqNvoHuEGFIr88/view?usp=sharing)
+
 ## 3. Ferramenta Utilizada
 
 Ferramenta utilizada foi o Star UML disponível no link: 
