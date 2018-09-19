@@ -38,7 +38,7 @@ ___
 #### Dinâmica III
 - [[:triangular_ruler: Diagramas de Classe | Diagramas-de-Classe]]
 - [[:triangular_ruler: SADT | SADT]]
-- [[:triangular_ruler: NFR | NFR]]
+- [[:thought_balloon: NFR | NFR]]
 
 ___
 #### Dinâmica IV
