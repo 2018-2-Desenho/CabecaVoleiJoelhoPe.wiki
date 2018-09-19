@@ -20,6 +20,7 @@ ___
 ## 2. NFR's
 
 ### 2.1. Versão 0.1
+Primeira versão feita no papel <br/>
 
 ![](./img/NFR/NFR-JOGO-PAPEL.png)
 
