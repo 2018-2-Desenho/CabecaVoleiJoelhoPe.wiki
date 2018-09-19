@@ -72,6 +72,13 @@ O jogo pode ser classificado dentro do gênero de esportes pois o mesmo tem elem
 
 ## 2.1 Principais Mecânicas de Gameplay
 
+### 2.1.1 Movimentação
+
+<p align ="justify"> O <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#9-personagens">personagem</a> consegue se movimentar para ambos os lados no eixo x e para cima no eixo y
+
+### 2.1.2 Pontuação
+<p align ="justify"> O <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#17-jogador">jogador</a> ganha um ponto quando a bola cair no campo do adversário ou forçar esse adversário a dar mais de 3 <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#28-toque">toques</a>
+
 
 # 3. História e Gameplay
 ## 3.1 História
