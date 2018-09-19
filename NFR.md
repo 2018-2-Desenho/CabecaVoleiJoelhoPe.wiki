@@ -8,7 +8,7 @@ ___
 
 ## Sumário
 
-1. [Introdução](#1-introdução)
+1. [Introdução](#1-introdução)<br/>
 2. [NFR's](#2nfrs)<br/>
 2.1 [Versão 0.1](#21-versão-01)<br/>
 2.2 [Versão 0.2](#22-versão-02)<br/>
@@ -35,4 +35,3 @@ Primeira versão feita no papel <br/>
 
 Ferramenta utilizada foi o Star UML disponível no link: 
 [StarUML.io](http://staruml.io/)
-
