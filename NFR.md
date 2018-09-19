@@ -14,6 +14,7 @@ ___
 2.1 [Versão 0.1](#21-versão-01)<br/>
 2.2 [Versão 0.2](#22-versão-02)<br/>
 3. [Ferramenta Utilizada](#3-ferramenta-utilizada)<br/>
+4.[Referências](#4referências)
 
 ## 1. Introdução
 
@@ -37,3 +38,8 @@ Primeira versão feita no papel <br/>
 
 Ferramenta utilizada foi o Star UML disponível no link: 
 [StarUML.io](http://staruml.io/)
+
+## 4. Referências
+
+- [1] Slide requisitos aula 17- Professores: Milene Serrano e Maurício Serrano
+
