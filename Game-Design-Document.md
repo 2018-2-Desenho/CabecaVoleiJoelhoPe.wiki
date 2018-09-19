@@ -10,6 +10,7 @@
 | 09/09/2018 | 0.5 | Adicionando diferenciação do jogo e linkagem de léxicos | Lucas Lermen |
 | 09/09/2018 | 0.6 | Adicionando tópicos 4.1 e 4.3 | Gabriela Moraes |
 | 11/09/2018 | 0.7 | Atualização do tópico modelo de monetização | Lucas Siqueira |
+| 19/09/2018 | 0.8 | Adicionando principais mecânicas de gameplay | Lucas Lermen e Lucas Pereira |
 
 ___
 
@@ -74,10 +75,10 @@ O jogo pode ser classificado dentro do gênero de esportes pois o mesmo tem elem
 
 ### 2.1.1 Movimentação
 
-<p align ="justify"> O <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#9-personagens">personagem</a> consegue se movimentar para ambos os lados no eixo x e para cima no eixo y
+<p align ="justify"> O <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#9-personagens">personagem</a> consegue se movimentar para ambos os lados no eixo x e para cima no eixo y.
 
 ### 2.1.2 Pontuação
-<p align ="justify"> O <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#17-jogador">jogador</a> ganha um ponto quando a bola cair no campo do adversário ou forçar esse adversário a dar mais de 3 <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#28-toque">toques</a>
+<p align ="justify"> O <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#17-jogador">jogador</a> ganha um ponto quando a bola cair no campo do adversário ou forçar esse adversário a dar mais de 3 <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#28-toque">toques</a>.
 
 
 # 3. História e Gameplay
