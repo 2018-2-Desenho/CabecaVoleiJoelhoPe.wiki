@@ -5,7 +5,7 @@
 |30/08/2018|0.2|Adição de Cenários 1,2,3,4,5,6, 7 e 8|Thiago Ferreira|
 |08/09/2018|0.3|Adição de Cenários 9,10,11,12|Gabriela Moraes|
 |11/09/2018|0.4|Adição do Cenário 13|Lucas Siqueira|
-|17/09/2018|0.5|Adição de Cenários 14, 15 e 16|Thiago Ferreira|
+|17/09/2018|0.5|Adição de Cenários 14, 15|Thiago Ferreira|
 
 
 ### Cenários
