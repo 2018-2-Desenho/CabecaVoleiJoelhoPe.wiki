@@ -23,7 +23,7 @@ ___
 
 Primeira versão feita no papel <br/>
 
-![](./img/NFR/NFR-JOGO1.png)
+![](./img/NFR/NFR-JOGO-PAPEL.png)
 
 ### 2.2. Versão 0.2
 
