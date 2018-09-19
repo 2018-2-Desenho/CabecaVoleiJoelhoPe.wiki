@@ -21,7 +21,9 @@ ___
 
 ### 2.1. Versão 0.1
 
-Primeira versão feita no papel
+Primeira versão feita no papel <br/>
+
+![](./img/NFR/NFR-JOGO1.png)
 
 ### 2.2. Versão 0.2
 
