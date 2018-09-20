@@ -106,16 +106,34 @@ Na parte inferior da tela estaria localizada o quadro com o ícone do personagem
 <p align ="justify">O jogo pode ser jogado de forma que haja apenas um jogador, onde o oponente seria comandado pelo computador, ou por dois jogadores, onde um iria utilizar as teclas WASD para controlar o jogador número 1 e o outro utilizaria as setas do teclado para controlar o jogador número 2.  </p>
 
 ### 3.3.3 Colisão:
-<p align ="justify">  </p>
+O jogo contará com diversos tipos de colisão, estas sendo fundamentais para a mecânica do jogo em si.
+Estas colisões são:
+* Com a rede
+* Com os personagens
+* Com o chão
+* Com as paredes
+* Com o teto
+<p align ="justify"> A colisão com a parte superior da rede causará o efeito de retardamento na velocidade da bola e desvio de direção, de forma que, caso a bola atinja a parte inferior da rede esta terá seu movimento no eixo X interrompido e estará sujeita à força gravitacional do jogo.
+Com relação às colisões com os jogadores/seus personagens , ocorrerá um aumento considerável de velocidade por parte do projétil, lançando-o na direção perpendicular à qual atingiu o personagem.
+Nas colisões com o chão, haverá um retardamento no eixo X e Y, apesar de não interromper o movimento, a bola se moverá de forma a kickar até seu movimento cessar ou terá o movimento interrompido após 2 segundos caso esta continue a se mover.
+As paredes causarão um efeito de desvio de acordo com o ângulo de colisão, refletindo o projétil com aproximadamente a mesma força com que este atingiu a mesma. 
+A colisão com o teto causará um pequeno aumento na força com que o projétil atingiu o mesmo, devido à simulação de efeito de gravidade, refletindo o projétil da mesma forma que a parede, de acordo com o ângulo.
+ </p>
 
 ### 3.3.4 Controles:
-<p align ="justify">  </p>
+<p align ="justify"> Para a movimentação do personagem teríamos dois controladores distintos, sendo assim, as teclas WASD utilizadas para a movimentação padrão do jogador número 1, em partidas solo e multiplayer e na ocasião de um jogo multiplayer onde haveria dois jogadores humanos, faria-se uso das teclas direcionais para a movimentação. Neste caso a tecla A e a seta ← moveriam o personagem para a esquerda, a tecla D e a seta → moveria o personagem para a direita, o W e a tecla ↑ realizaria a ação de um pulo para cima e a tecla S e ↓ fariam o personagem agachar.
+Para a liberação dos poderes especiais específicos de cada personagem, o jogador número 1 faria uso da barra de espaço e o jogador número 2 faria uso da tecla Ctrl direita. 
+ </p>
 
 ### 3.3.5 Inimigos:
-<p align ="justify">  </p>
+<p align ="justify"> O inimigo principal é consiste em um adversário, podendo este ser, a inteligência artificial do jogo ou um jogador humano, onde para derrotá-lo, deve-se atingir o número máximo de pontuação e ganhar a partida. </p>
 
 ### 3.3.6 Cenario:
-<p align ="justify">  </p>
+<p align ="justify"> O jogo será dividido em 8 cenários diferentes, onde cada um será único, contendo uma paisagem e sonoridade específica. Além da dificuldade do jogo ir aumentando conforme o jogador muda de cenário. </p>
+
+### 3.3.7 Vitória:
+<p align ="justify"> O jogador alcançará a vitória em uma partida caso ele consiga o número máximo de pontos (7 pontos) tendo 2 pontos de vantagem. Caso essa condição de vantagem não seja cumprida, o jogo será prorrogado até que ela seja atingida.</p>
+
 
 # 4. Recursos Necessários
 Os Recursos que serão utilizados no jogo serão: 
