@@ -11,7 +11,8 @@
 | 09/09/2018 | 0.6 | Adicionando tópicos 4.1 e 4.3 | Gabriela Moraes |
 | 11/09/2018 | 0.7 | Atualização do tópico modelo de monetização | Lucas Siqueira |
 | 19/09/2018 | 0.8 | Adicionando principais mecânicas de gameplay | Lucas Lermen e Lucas Pereira |
-
+| 20/09/2018 | 0.9 | Desenvolvimento tópicos 3.1 e 3.2 | Thiago Ferreira e Lucas Penido |
+| 20/09/2018 | 1.0 | Desenvolvimento subtópicos do tópico 3.3 | Thiago Ferreira e Lucas Penido |
 ___
 
 # 1. Visão Geral
@@ -83,18 +84,26 @@ O jogo pode ser classificado dentro do gênero de esportes pois o mesmo tem elem
 
 # 3. História e Gameplay
 ## 3.1 História
-<p align ="justify"> </p>
+<p align ="justify">Em um futuro distópico a humanidade foi subjugada por caranguejos tirânicos da galáxia de andrômeda, estes para seu entretenimento puseram os humanos que restaram para disputarem um torneio de futevôlei que determinaria o destino da humanidade: Viver livremente como mestres do futevôlei ou morrer como escravos fabricadores de bola de futevôlei. O destino da humanidade está em suas mãos, só um verdadeiro mestre de cabeça vôlei joelho e pé poderá triunfar. </p>
 
 ## 3.2 Gameplay (Resumo)
-<p align ="justify">  </p>
+<p align ="justify"> A Gameplay consistirá em uma partida, composta por 2 jogadores, onde, um destes jogadores será obrigatoriamente representado por um jogador humano. Para iniciar uma partida, o(s) jogador(es) selecionarão seus personagens de preferência, onde cada um destes terá uma aparência distinta. Ao selecionar os personagens o jogador poderá escolher um de oito cenários existentes, onde cada um destes terá uma aparência e sonoridade diferenciada dos demais. Feito a seleção de cenário e personagens o jogador será redirecionado à partida, onde, baseada em uma partida de futevôlei, será possível realizar movimentos nos eixos X e Y para atingir o projétil representante da bola. Ao atingir determinada superfície o projétil será arremessado por um fator de colisão que irá direcioná-lo em determinada direção, dependendo do local de contato e da velocidade com que este contato ocorreu. O objetivo do jogo é fazer pontos no adversário, onde, estes serão contabilizados quando a bola atingir o ponto ‘0’ do eixo Y, sendo a pontuação contabilizada para o jogador da esquerda, caso o projétil toque este ponto à direita da rede, que será neste caso o ponto ‘0’ do eixo X e vice versa. O jogo será encerrado quando determinado jogador atingir uma pontuação equivalente à 7 pontos. </p>
 
 
 ## 3.3 Gameplay (Detalhado)
 ### 3.3.1 HUD:
-<p align ="justify">  </p>
+A interface de jogo será composta por 4 elementos distintos, sendo estes:
+* Placar
+* Tempo
+* Quadrinho com Rosto do Personagem
+* Barra de Especial<br>
 
+Na parte superior-central da tela de jogo estaria localizada um cronômetro que faria captação do tempo decorrente da partida.<br> 
+Nos cantos superiores esquerdo e direito ficaria o placar de cada jogador, estando o placar do jogador número 1 situado na parte esquerda da tela e o do jogador número 2 na parte direita. Este placar seria representado por números, onde, a cada ponto marcado um ponto seria contabilizado para este jogador, somando, a cada ponto feito, +1 à pontuação anterior.<br>
+Na parte inferior da tela estaria localizada o quadro com o ícone do personagem e a barra de especial, estando a barra de especial anexada ao lado direito do quadro para o jogador número 1 e na parte esquerda para o jogador número 2, onde o ícone ficaria nos cantos respectivos da tela.
+<br>
 ### 3.3.2 Jogador:
-<p align ="justify">  </p>
+<p align ="justify">O jogo pode ser jogado de forma que haja apenas um jogador, onde o oponente seria comandado pelo computador, ou por dois jogadores, onde um iria utilizar as teclas WASD para controlar o jogador número 1 e o outro utilizaria as setas do teclado para controlar o jogador número 2.  </p>
 
 ### 3.3.3 Colisão:
 <p align ="justify">  </p>
