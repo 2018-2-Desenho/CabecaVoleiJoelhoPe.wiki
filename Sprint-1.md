@@ -35,7 +35,7 @@ Tarefas|Status
 Game Design Document |
 Cenários | Concluído
 Histórias de Usuário | Concluído
-MoSCoW | 
+MoSCoW | Concluído
 Plano de Gerenciamento de Custos | Não Concluído
 Diagramas de Classe | Não Concluído
 SADT | Concluído
