@@ -3,10 +3,8 @@
 1. [Resumo](#1-resumo)
 2. [Sprint Backlog](#2-sprint-backlog)
 3. [Resultados da sprint](#3-resultados-da-sprint)  
-3.1.[Fechamento da sprint](#31-fechamento-da-sprint)  
-3.2.[Burndown](#32-burndown)  
-3.3.[Velocity](#33-velocity)  
-3.4.[Retrospectiva](#34-retrospectiva)  
+3.1.[Fechamento da sprint](#31-fechamento-da-sprint)    
+3.2.[Retrospectiva](#32-retrospectiva)  
 
 ## 1. Resumo
 
@@ -34,17 +32,17 @@
 
 Tarefas|Status
 --|--
-||
+Game Design Document |
+Cenários | Concluído
+Histórias de Usuário | Concluído
+MoSCoW | 
+Plano de Gerenciamento de Custos | Não Concluído
+Diagramas de Classe | Não Concluído
+SADT | Concluído
+NFR | Concluído
+Baseline de requisitos - Não funcionais | Concluído
 
-### 3.2 _Burndown_
-
-
-
-### 3.3 _Velocity_
-
-
-
-### 3.4 Retrospectiva
+### 3.2 Retrospectiva
 
 |Membro|Pontos Positivos|Pontos Negativos|Sugestões de melhoria|
 |---|------|-----|---|
