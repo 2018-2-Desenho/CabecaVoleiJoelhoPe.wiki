@@ -10,11 +10,14 @@
 
 ## 1. Resumo
 
-- Período: -----
+- Período: 25/09 - 01/10
 - Scrum master: -----
 - Product Owner: ----
 
 ## 2. Sprint Backlog
+- [[Plano de Gerenciamento de Custos | Plano-de-Gerenciamento-de-Custos]]
+- [[Documento de Arquitetura | Documento de Arquitetura]]
+- [[Diagrama de Domínio | Diagrama de Domínio]]
 
 ## 3. Resultados da sprint
 
@@ -24,7 +27,10 @@
 
 Tarefas|Status
 --|--
-||
+Plano de Gerenciamento de Custos | 
+Documento de Arquitetura | 
+Diagrama de Domínio | 
+
 
 ### 3.2 _Burndown_
 
