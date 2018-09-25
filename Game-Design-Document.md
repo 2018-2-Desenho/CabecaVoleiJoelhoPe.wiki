@@ -13,6 +13,7 @@
 | 19/09/2018 | 0.8 | Adicionando principais mecânicas de gameplay | Lucas Lermen e Lucas Pereira |
 | 20/09/2018 | 0.9 | Desenvolvimento tópicos 3.1 e 3.2 | Thiago Ferreira e Lucas Penido |
 | 20/09/2018 | 1.0 | Desenvolvimento subtópicos do tópico 3.3 | Thiago Ferreira e Lucas Penido |
+| 24/09/2018 | 1.1 | Adição dos créditos | Lucas Lermen |
 ___
 
 # 1. Visão Geral
@@ -162,5 +163,8 @@ A princípio o jogo não contará com editor de níveis
 ### 4.3.3 Animação dos personagens não jogáveis
 <p align="justify">Os personagens não jogáveis estarão somente no modo single-player e também possuirão a animação de chutar a bola.</p>
 
-
 # 5. Créditos
+Baseado no template criado por:
+
+- Alec Markarian
+- Benjamin Stanley
