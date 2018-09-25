@@ -49,7 +49,7 @@ Diagrama de Domínio |
 |Guilherme Marques||||
 |Lucas Lermen||||
 |Lucas Penido||||
-|Lucas Pereira| Ocorreu uma reunião com 8 de 9 membros presentes | Tive impressão que produzimos pouco durante a sprint | Tentar reunir todos os membros nas reuniões |
+|Lucas Pereira||||
 |Lucas Siqueira||||
 |Paulo Victor||||
 |Thiago Ferreira|||||
