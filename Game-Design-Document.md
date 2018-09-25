@@ -14,6 +14,7 @@
 | 20/09/2018 | 0.9 | Desenvolvimento tópicos 3.1 e 3.2 | Thiago Ferreira e Lucas Penido |
 | 20/09/2018 | 1.0 | Desenvolvimento subtópicos do tópico 3.3 | Thiago Ferreira e Lucas Penido |
 | 24/09/2018 | 1.1 | Adição dos créditos | Lucas Lermen |
+| 24/09/2018 | 1.2 | Atualização tópico 4| Lucas Siqueira |
 ___
 
 # 1. Visão Geral
@@ -163,9 +164,10 @@ A princípio o jogo não contará com editor de níveis
 
 ## 4.2 Som
 ### 4.2.1 Lista de Sons (Ambiente)
-<p align="justify"></p>
+<p align="justify">Os sons de ambiente serão escolhidos conforme o desenvolvimento do projeto.</p>
 
 ### 4.2.2 Lista de Sons (Jogador)
+<p align="justify">Os sons do jogador serão escolhidos conforme o desenvolvimento do projeto.</p>
 
 ## 4.3 Animação
 ### 4.3.1 Animação de ambiente
