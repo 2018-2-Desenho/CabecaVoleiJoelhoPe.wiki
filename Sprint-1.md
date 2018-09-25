@@ -10,7 +10,7 @@
 
 ## 1. Resumo
 
-- Período: 12/09 - 19/09
+- Período: 12/09 - 24/09
 - Scrum master: -----
 - Product Owner: ----
 
