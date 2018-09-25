@@ -52,7 +52,7 @@ Baseline de requisitos - Não funcionais | Concluído
 |Lucas Lermen||||
 |Lucas Penido||||
 |Lucas Pereira| Ocorreu uma reunião com 8 de 9 membros presentes | Tive impressão que produzimos pouco durante a sprint | Tentar reunir todos os membros nas reuniões |
-|Lucas Siqueira|Melhorou a comunicação da equipe, tiveram pareamentos efetivos e grande parte do escopo da sprint foi concluído|Uma divida antiga continuou como dividas|Nenhuma|
+|Lucas Siqueira|Melhorou a comunicação da equipe, tiveram pareamentos efetivos e grande parte do escopo da sprint foi concluído|Uma divida antiga continuou como divida|Nenhuma|
 |Paulo Victor||||
 |Thiago Ferreira|||||
 
