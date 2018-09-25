@@ -14,7 +14,7 @@
 | 20/09/2018 | 0.9 | Desenvolvimento tópicos 3.1 e 3.2 | Thiago Ferreira e Lucas Penido |
 | 20/09/2018 | 1.0 | Desenvolvimento subtópicos do tópico 3.3 | Thiago Ferreira e Lucas Penido |
 | 24/09/2018 | 1.1 | Adição dos créditos | Lucas Lermen |
-| 24/09/2018 | 1.2 | Atualização tópico 4| Lucas Siqueira |
+| 24/09/2018 | 1.2 | Atualização tópico 4.2| Lucas Siqueira |
 ___
 
 # 1. Visão Geral
