@@ -26,12 +26,12 @@
 8|US07 - Iniciar partida no Modo Single-Player|-|-|X|-|-|-|-|-|-
 9|US08 - Selecionar opção de "Recuperar progresso" no Menu|-|-|-|X|-|-|-|-|-
 10|US09 - Selecionar a opção "Configurações" no Menu|-|-|-|-|-|-|-|X|-
-11|US10 - Selecionar a opção "Ajuda" no Menu|-|-|-|-|-|-|-|-|-
-12|US11 - Selecionar opção "Créditos" no Menu|-|-|-|-|-|-|-|-|-
-13|US12 - Selecionar a opção "Sair" no Menu|-|-|-|-|-|-|-|-|-
-14|US13 - Adicionar Powers|-|-|-|-|-|-|-|-|-
-15|US14 - Controlar o bloqueio dos personagens|-|-|-|-|-|-|-|-|-
-16|TS01 - Aplicar a parte de arte no jogo|-|-|-|-|-|-|-|-|-
+11|US10 - Selecionar a opção "Ajuda" no Menu|-|-|-|-|-|-|-|X|-
+12|US11 - Selecionar opção "Créditos" no Menu|-|-|-|-|-|-|-|X|-
+13|US12 - Selecionar a opção "Sair" no Menu|-|-|-|-|-|-|-|X|-
+14|US13 - Adicionar Powers|-|-|-|-|-|-|X|-|-
+15|US14 - Controlar o bloqueio dos personagens|-|-|-|-|-|-|X|-|-
+16|TS01 - Aplicar a parte de arte no jogo|-|-|X|-|-|-|-|-|-
 
 ## 3. Referências
 - [1] 
