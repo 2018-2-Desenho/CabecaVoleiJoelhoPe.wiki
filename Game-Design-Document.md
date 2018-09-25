@@ -29,9 +29,23 @@ O Cenário do jogo se passa em uma arena que conta com quadra similar a de futev
 O jogo pode ser classificado dentro do gênero de esportes pois o mesmo tem elementos do [futevôlei](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#7-futevolei).
 
 ## 1.2 Resumo das principais mecânicas
+As principais mecânicas do jogo são:
+ 
+Os movimentos dos jogadores será realizado através das teclas do teclado
+
+O personagem poderá executar o movimento de saltar, chutar a bola ou cabecear a mesma.
+
+O jogo também contará com "Powers" que serão distribuídos ao longo da partida.
+
+A dificuldade do jogo será alterada de acordo com a fase em que se encontra o player.
+
+O espaço da quadra será delimitado evitando assim a saída da bola
+
+O jogador só poderá realizar 3 toques na bola e partida será encerrada ao se concluir 7 pontos
 
 ## 1.3 Plataformas Almejadas
 
+Windows e Linux.
 
 ## 1.4 Modelo de monetização
 <p align ="justify"> A monetização do projeto não será realizada, pois o mesmo será feito para a disciplina de Desenho e Arquitetura de Software, sendo assim será distribuído gratuitamente. </p>
