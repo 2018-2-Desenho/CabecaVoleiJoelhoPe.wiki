@@ -13,13 +13,13 @@
 2. [Representação da Arquitetura](#2-representação-da-arquitetura) 
 3. [Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura) 
 4. [Visão de Casos de Uso](#4-visão-de-casos-de-uso)  
-4.1. [Realizações de Casos de Uso](#41-realizações-de-casos-de-uso)
+4.1. [Realizações de Casos de Uso](#41-realizações-de-casos-de-uso)  
 5. [Visão Lógica](#5-visão-lógica)  
 5.1. [Visão Geral](#51-visão-geral)    
-5.2. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#52-pacotes-de-design-significtivos-do-ponto-de-vista-da-arquitetura)    
+5.2. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)    
 6. [Visão de Processos](#6-visão-de-processos)
-7. [Visão de Implantação](#5-visão-de-implantação)
-8. [Visão de Implementação](#5-visão-de-implementação)  
+7. [Visão de Implantação](#7-visão-de-implantação)
+8. [Visão de Implementação](#8-visão-de-implementação)  
 8.1 [Visão Geral](#81-visão-geral)  
 8.2 [Camadas](#82-camadas)   
 9. [Visão de Dados](#9-visão-de-dados)       
@@ -59,7 +59,7 @@
 ## 4.1. Realizações de Casos de Uso
 <p align="justify">[Esta seção ilustra o funcionamento do software, apresentando algumas realizações (ou cenários) de casos de uso selecionadas e explica como os diversos elementos do modelo de design contribuem para a respectiva funcionalidade.]</p>
 
-# 5.Visão Lógica
+# 5. Visão Lógica
 <p align="justify">[Esta seção descreve as partes significativas do ponto de vista da arquitetura do modelo de design, como sua divisão em subsistemas e pacotes. Além disso, para cada pacote significativo, ela mostra sua divisão em classes e utilitários de classe. Apresente as classes significativas do ponto de vista da arquitetura e descreva suas responsabilidades, bem como alguns relacionamentos, operações e atributos de grande importância.]</p>
 
 ## 5.1. Visão Geral
