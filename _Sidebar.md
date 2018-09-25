@@ -39,6 +39,7 @@ ___
 - [[:triangular_ruler: Diagramas de Classe | Diagramas-de-Classe]]
 - [[:triangular_ruler: SADT | SADT]]
 - [[:thought_balloon: NFR | NFR]]
+- [[:books: Documento de Arquitetura | Documento-de-Arquitetura]]
 
 ___
 #### Dinâmica IV
