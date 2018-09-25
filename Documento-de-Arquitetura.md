@@ -85,7 +85,7 @@
 ## 8.2. Camadas
 <p align="justify">[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]</p>
 
-# 9. Visão de Dados (opcional)
+# 9. Visão de Dados
 <p align="justify">[Uma descrição da perspectiva de armazenamento de dados persistentes do sistema. Esta seção será opcional se os dados persistentes forem poucos ou inexistentes ou se a conversão entre o Modelo de Design e o Modelo de Dados for trivial.]</p>
 
 # 10. Tamanho e Desempenho
