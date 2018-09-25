@@ -16,7 +16,7 @@
 ## 2. MoSCoW
 
 |ID|Descrição|Comentários|Must|Should|Could|Would|Justificativa
-|--|--|--|--|--|--|--|--
+--|--|--|--|--|--|--|--
 1|US01 - Menu||X|||||||O Menu é a base para os fluxos do jogo. É responsável por direcionar o usuário
 2|US02 - Escolher modo de jogo|Modo Single-Player ou Multiplayer||X||||||É importante, porém não é primordial ter a opção de escolher o jogo tão urgentemente realizada
 3|US03 - Selecionar personagem||||X|||||A seleção de personagens torna o jogo mais divertido, mas não é primordial
