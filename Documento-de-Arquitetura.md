@@ -16,13 +16,11 @@
 4.1. [Visão Geral](#51-visão-geral)    
 4.2. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)    
 5. [Visão de Processos](#5-visão-de-processos)
-6. [Visão de Implantação](#6-visão-de-implantação)
-7. [Visão de Implementação](#7-visão-de-implementação)  
-7.1 [Visão Geral](#71-visão-geral)  
-7.2 [Camadas](#72-camadas)   
-8. [Visão de Dados](#8-visão-de-dados)       
-9. [Tamanho e Desempenho](#9-tamanho-e-desempenho)              
-10. [Qualidade](#10-qualidade)        
+6. [Visão de Implementação](#6-visão-de-implementação)  
+6.1 [Visão Geral](#61-visão-geral)  
+6.2 [Camadas](#62-camadas)        
+7. [Tamanho e Desempenho](#7-tamanho-e-desempenho)              
+8. [Qualidade](#8-qualidade)        
 
 ## 1. Introdução
 <p align="justify">[A introdução do Documento de Arquitetura de Software deve apresentar uma visão geral de todo o Documento de Arquitetura de Software. Ela deve incluir a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e uma visão geral do Documento de Arquitetura de Software.]</p>
@@ -65,23 +63,17 @@
 # 5. Visão de Processos
 <p align="justify">[Esta seção descreve a decomposição do sistema em processos leves (threads simples de controle) e processos pesados (agrupamentos de processos leves). Organize a seção em grupos de processos que se comunicam ou interagem. Descreva os modos principais de comunicação entre processos, como transmissão de mensagens e interrupções.]</p>
 
-# 6. Visão de Implantação
-<p align="justify">[Esta seção descreve uma ou mais configurações da rede física (hardware) na qual o software é implantado e executado. Ela é uma visão do Modelo de Implantação. Para cada configuração, ela deve indicar no mínimo os nós físicos (computadores, CPUs) que executam o software e as respectivas interconexões (barramento, LAN, ponto a ponto e assim por diante.) Inclua também um mapeamento dos processos da Visão de Processos nos nós físicos.]</p>
-
-# 7. Visão de Implementação
+# 6. Visão de Implementação
 <p align="justify">[Esta seção descreve a estrutura geral do modelo de implementação, a divisão do software em camadas e subsistemas no modelo de implementação e todos os componentes significativos do ponto de vista da arquitetura.]</p>
 
-## 7.1. Visão Geral
+## 6.1. Visão Geral
 <p align="justify">[Esta subseção nomeia e define as diversas camadas e o seu conteúdo, as regras que determinam a inclusão em uma camada específica e as fronteiras entre as camadas. Inclua um diagrama de componentes que mostre os relacionamentos entre as camadas. ]</p>
 
-## 7.2. Camadas
+## 6.2. Camadas
 <p align="justify">[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]</p>
 
-# 8. Visão de Dados
-<p align="justify">[Uma descrição da perspectiva de armazenamento de dados persistentes do sistema. Esta seção será opcional se os dados persistentes forem poucos ou inexistentes ou se a conversão entre o Modelo de Design e o Modelo de Dados for trivial.]</p>
-
-# 9. Tamanho e Desempenho
+#7. Tamanho e Desempenho
 <p align="justify">[Uma descrição das principais características de dimensionamento do software que têm um impacto na arquitetura, bem como as restrições do desempenho desejado.]</p>
 
-# 10. Qualidade
+# 8. Qualidade
 <p align="justify">[Uma descrição de como a arquitetura do software contribui para todos os recursos (exceto a funcionalidade) do sistema: extensibilidade, confiabilidade, portabilidade e assim por diante. Se essas características tiverem significado especial, como, por exemplo, implicações de proteção, segurança ou privacidade, elas devem ser claramente delineadas.]</p>
