@@ -10,7 +10,7 @@
 
 **Pré-condições**: O [jogador](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#17-jogador) deve ter executado o [jogo](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#16-jogo), iniciado uma partida e o placar chegar á ficar 6 x 6.
 
-**Pós-condição**: O sistema aumentará o a pontuação necessária para ganhar, e o [jogador](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#17-jogador) precisará de uma vantagem de 2 pontos em relação ao seu adversário para ganhar a partida. 
+**Pós-condição**: O sistema aumentará o a pontuação necessária para finalizar a partida, e o [jogador](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#17-jogador) precisará de uma vantagem de 2 pontos em relação ao seu adversário para ganhar a partida. 
 
 **Episódios**:
 - [Jogador](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#17-jogador) executa o [jogo](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#16-jogo);
