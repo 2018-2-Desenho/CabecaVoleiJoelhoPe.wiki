@@ -15,12 +15,11 @@
 4. [Visão Lógica](#5-visão-lógica)  
 4.1. [Visão Geral](#51-visão-geral)    
 4.2. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)    
-5. [Visão de Processos](#5-visão-de-processos)
-6. [Visão de Implementação](#6-visão-de-implementação)  
-6.1 [Visão Geral](#61-visão-geral)  
-6.2 [Camadas](#62-camadas)        
-7. [Tamanho e Desempenho](#7-tamanho-e-desempenho)              
-8. [Qualidade](#8-qualidade)        
+5. [Visão de Implementação](#5-visão-de-implementação)  
+5.1 [Visão Geral](#51-visão-geral)  
+5.2 [Camadas](#52-camadas)        
+6. [Tamanho e Desempenho](#6-tamanho-e-desempenho)              
+7. [Qualidade](#7-qualidade)        
 
 ## 1. Introdução
 <p align="justify">[A introdução do Documento de Arquitetura de Software deve apresentar uma visão geral de todo o Documento de Arquitetura de Software. Ela deve incluir a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e uma visão geral do Documento de Arquitetura de Software.]</p>
@@ -60,20 +59,17 @@
 
 <p align="justify">Para cada classe significativa no pacote, inclua o respectivo nome, uma breve descrição e, opcionalmente, uma descrição de algumas de suas responsabilidades, operações e atributos mais importantes.]</p>
 
-# 5. Visão de Processos
-<p align="justify">[Esta seção descreve a decomposição do sistema em processos leves (threads simples de controle) e processos pesados (agrupamentos de processos leves). Organize a seção em grupos de processos que se comunicam ou interagem. Descreva os modos principais de comunicação entre processos, como transmissão de mensagens e interrupções.]</p>
-
-# 6. Visão de Implementação
+# 5. Visão de Implementação
 <p align="justify">[Esta seção descreve a estrutura geral do modelo de implementação, a divisão do software em camadas e subsistemas no modelo de implementação e todos os componentes significativos do ponto de vista da arquitetura.]</p>
 
-## 6.1. Visão Geral
+## 5.1. Visão Geral
 <p align="justify">[Esta subseção nomeia e define as diversas camadas e o seu conteúdo, as regras que determinam a inclusão em uma camada específica e as fronteiras entre as camadas. Inclua um diagrama de componentes que mostre os relacionamentos entre as camadas. ]</p>
 
-## 6.2. Camadas
+## 5.2. Camadas
 <p align="justify">[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]</p>
 
-# 7. Tamanho e Desempenho
+# 6. Tamanho e Desempenho
 <p align="justify">[Uma descrição das principais características de dimensionamento do software que têm um impacto na arquitetura, bem como as restrições do desempenho desejado.]</p>
 
-# 8. Qualidade
+# 7. Qualidade
 <p align="justify">[Uma descrição de como a arquitetura do software contribui para todos os recursos (exceto a funcionalidade) do sistema: extensibilidade, confiabilidade, portabilidade e assim por diante. Se essas características tiverem significado especial, como, por exemplo, implicações de proteção, segurança ou privacidade, elas devem ser claramente delineadas.]</p>
