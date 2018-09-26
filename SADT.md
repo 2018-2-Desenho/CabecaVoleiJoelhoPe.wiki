@@ -19,4 +19,3 @@
 
 ## 3. Referências Bibliográficas
 >[1] - Slides Aula 08 de Arquitetura e Desenho de Software
->[2] - 
