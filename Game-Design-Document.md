@@ -76,7 +76,7 @@ Windows e Linux.
  - O jogo influenciou no *design* de [personagens](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#9-personagens), de [cenários](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#6-arena) e a mecânica do jogo. 
 
 ## 1.7 The elevator Pitch
-<p align ="justify"> Você gosta de futevôlei, é uma pessoa competitiva e a procura de diversão sem sair de casa? Então Cabeça Volei Joelho Pé é o jogo certo para você. </p>
+<p align ="justify"> Você gosta de <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#7-futevolei">futevôlei</a>? É uma pessoa competitiva?  Está á procura de diversão sem sair de casa? Então Cabeça Volei Joelho Pé é o jogo certo para você. </p>
 
 ## 1.8 Descrição do Projeto:
 <p align ="justify">  </p>
