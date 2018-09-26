@@ -12,19 +12,17 @@
 1.5. [Visão Geral](#15-visão-geral)    
 2. [Representação da Arquitetura](#2-representação-da-arquitetura) 
 3. [Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura) 
-4. [Visão de Casos de Uso](#4-visão-de-casos-de-uso)  
-4.1. [Realizações de Casos de Uso](#41-realizações-de-casos-de-uso)  
-5. [Visão Lógica](#5-visão-lógica)  
-5.1. [Visão Geral](#51-visão-geral)    
-5.2. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)    
-6. [Visão de Processos](#6-visão-de-processos)
-7. [Visão de Implantação](#7-visão-de-implantação)
-8. [Visão de Implementação](#8-visão-de-implementação)  
-8.1 [Visão Geral](#81-visão-geral)  
-8.2 [Camadas](#82-camadas)   
-9. [Visão de Dados](#9-visão-de-dados)       
-10. [Tamanho e Desempenho](#10-tamanho-e-desempenho)              
-11. [Qualidade](#11-qualidade)        
+4. [Visão Lógica](#5-visão-lógica)  
+4.1. [Visão Geral](#51-visão-geral)    
+4.2. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)    
+5. [Visão de Processos](#5-visão-de-processos)
+6. [Visão de Implantação](#6-visão-de-implantação)
+7. [Visão de Implementação](#7-visão-de-implementação)  
+7.1 [Visão Geral](#71-visão-geral)  
+7.2 [Camadas](#72-camadas)   
+8. [Visão de Dados](#8-visão-de-dados)       
+9. [Tamanho e Desempenho](#9-tamanho-e-desempenho)              
+10. [Qualidade](#10-qualidade)        
 
 ## 1. Introdução
 <p align="justify">[A introdução do Documento de Arquitetura de Software deve apresentar uma visão geral de todo o Documento de Arquitetura de Software. Ela deve incluir a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e uma visão geral do Documento de Arquitetura de Software.]</p>
@@ -53,43 +51,37 @@
 # 3. Metas e Restrições de Arquitetura
 <p align="justify">[Esta seção descreve os requisitos de software e os objetivos que têm um impacto significativo na arquitetura, como proteção, segurança, privacidade, uso de um produto desenvolvido internamente e adquirido pronto para ser usado, portabilidade, distribuição e reutilização. Ela também captura as restrições especiais que podem ser aplicáveis: estratégia de design e implementação, ferramentas de desenvolvimento, estrutura das equipes, cronograma, código-fonte legado e assim por diante.]</p>
 
-# 4. Visão de Casos de Uso
-<p align="justify">[Esta seção lista os casos de uso ou cenários do modelo de casos de uso se eles representam uma funcionalidade central e significativa do sistema final ou se têm uma ampla cobertura de arquitetura, ou seja, se experimentam muitos elementos arquiteturais ou se enfatizam ou ilustram um determinado ponto frágil da arquitetura.]</p>
-
-## 4.1. Realizações de Casos de Uso
-<p align="justify">[Esta seção ilustra o funcionamento do software, apresentando algumas realizações (ou cenários) de casos de uso selecionadas e explica como os diversos elementos do modelo de design contribuem para a respectiva funcionalidade.]</p>
-
-# 5. Visão Lógica
+# 4. Visão Lógica
 <p align="justify">[Esta seção descreve as partes significativas do ponto de vista da arquitetura do modelo de design, como sua divisão em subsistemas e pacotes. Além disso, para cada pacote significativo, ela mostra sua divisão em classes e utilitários de classe. Apresente as classes significativas do ponto de vista da arquitetura e descreva suas responsabilidades, bem como alguns relacionamentos, operações e atributos de grande importância.]</p>
 
-## 5.1. Visão Geral
+## 4.1. Visão Geral
 <p align="justify">[Esta subseção descreve toda a decomposição do modelo de design em termos de camadas e de hierarquia de pacotes.]</p>
 
-## 5.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+## 4.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 <p align="justify">[Para cada pacote significativo, inclua uma subseção com o respectivo nome, uma breve descrição e um diagrama com todos os pacotes e classes significativos nele contidos.</p>
 
 <p align="justify">Para cada classe significativa no pacote, inclua o respectivo nome, uma breve descrição e, opcionalmente, uma descrição de algumas de suas responsabilidades, operações e atributos mais importantes.]</p>
 
-# 6. Visão de Processos
+# 5. Visão de Processos
 <p align="justify">[Esta seção descreve a decomposição do sistema em processos leves (threads simples de controle) e processos pesados (agrupamentos de processos leves). Organize a seção em grupos de processos que se comunicam ou interagem. Descreva os modos principais de comunicação entre processos, como transmissão de mensagens e interrupções.]</p>
 
-# 7. Visão de Implantação
+# 6. Visão de Implantação
 <p align="justify">[Esta seção descreve uma ou mais configurações da rede física (hardware) na qual o software é implantado e executado. Ela é uma visão do Modelo de Implantação. Para cada configuração, ela deve indicar no mínimo os nós físicos (computadores, CPUs) que executam o software e as respectivas interconexões (barramento, LAN, ponto a ponto e assim por diante.) Inclua também um mapeamento dos processos da Visão de Processos nos nós físicos.]</p>
 
-# 8. Visão de Implementação
+# 7. Visão de Implementação
 <p align="justify">[Esta seção descreve a estrutura geral do modelo de implementação, a divisão do software em camadas e subsistemas no modelo de implementação e todos os componentes significativos do ponto de vista da arquitetura.]</p>
 
-## 8.1. Visão Geral
+## 7.1. Visão Geral
 <p align="justify">[Esta subseção nomeia e define as diversas camadas e o seu conteúdo, as regras que determinam a inclusão em uma camada específica e as fronteiras entre as camadas. Inclua um diagrama de componentes que mostre os relacionamentos entre as camadas. ]</p>
 
-## 8.2. Camadas
+## 7.2. Camadas
 <p align="justify">[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]</p>
 
-# 9. Visão de Dados
+# 8. Visão de Dados
 <p align="justify">[Uma descrição da perspectiva de armazenamento de dados persistentes do sistema. Esta seção será opcional se os dados persistentes forem poucos ou inexistentes ou se a conversão entre o Modelo de Design e o Modelo de Dados for trivial.]</p>
 
-# 10. Tamanho e Desempenho
+# 9. Tamanho e Desempenho
 <p align="justify">[Uma descrição das principais características de dimensionamento do software que têm um impacto na arquitetura, bem como as restrições do desempenho desejado.]</p>
 
-# 11. Qualidade
+# 10. Qualidade
 <p align="justify">[Uma descrição de como a arquitetura do software contribui para todos os recursos (exceto a funcionalidade) do sistema: extensibilidade, confiabilidade, portabilidade e assim por diante. Se essas características tiverem significado especial, como, por exemplo, implicações de proteção, segurança ou privacidade, elas devem ser claramente delineadas.]</p>
