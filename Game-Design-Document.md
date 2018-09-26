@@ -15,6 +15,7 @@
 | 20/09/2018 | 1.0 | Desenvolvimento subtópicos do tópico 3.3 | Thiago Ferreira e Lucas Penido |
 | 24/09/2018 | 1.1 | Adição dos créditos | Lucas Lermen |
 | 24/09/2018 | 1.2 | Atualização tópico 4.2| Lucas Siqueira |
+| 26/09/2018 | 1.3 | Adição tópico 1.7| Lucas Siqueira |
 ___
 
 # 1. Visão Geral
@@ -75,13 +76,9 @@ Windows e Linux.
  - O jogo influenciou no *design* de [personagens](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#9-personagens), de [cenários](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#6-arena) e a mecânica do jogo. 
 
 ## 1.7 The elevator Pitch
-<p align ="justify">  </p>
+<p align ="justify"> Você gosta de futevôlei, é uma pessoa competitiva e a procura de diversão sem sair de casa? Então Cabeça Volei Joelho Pé é o jogo certo para você. </p>
 
-
-## 1.8 Descrição do Projeto(Breve):
-<p align ="justify">  </p>
-
-## 1.9 Descrição do Projeto(Detalhada):
+## 1.8 Descrição do Projeto:
 <p align ="justify">  </p>
 
 # 2. O que diferencia esse projeto dos outros?
