@@ -1,7 +1,7 @@
 ## Histórico de revisão
 | Data | Versão | Descrição | Autor(es) |
 |:--:|:--:|:--:|:--:|
-| 18/09/2018 | 0.1 | Criação do documento colocando o template| Gabriela Moraes |
+| 25/09/2018 | 0.1 | Criação do documento colocando o template| Gabriela Moraes |
 
 ## Sumário
 1. [Introdução](#1-introdução)         
