@@ -72,7 +72,7 @@
 ## 6.2. Camadas
 <p align="justify">[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]</p>
 
-#7. Tamanho e Desempenho
+# 7. Tamanho e Desempenho
 <p align="justify">[Uma descrição das principais características de dimensionamento do software que têm um impacto na arquitetura, bem como as restrições do desempenho desejado.]</p>
 
 # 8. Qualidade
