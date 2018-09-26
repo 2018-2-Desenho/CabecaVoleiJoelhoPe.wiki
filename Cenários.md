@@ -6,6 +6,7 @@
 |08/09/2018|0.3|Adição de Cenários 9,10,11,12|Gabriela Moraes|
 |11/09/2018|0.4|Adição do Cenário 13|Lucas Siqueira|
 |17/09/2018|0.5|Adição de Cenários 14, 15|Thiago Ferreira|
+|26/09/2018|0.5|Adição do Cenário 16|Lucas Siqueira|
 
 
 ### Cenários
@@ -25,4 +26,5 @@
 * [Cenário 13 - Ganhar um ponto](Cenário-13)
 * [Cenário 14 - Jogar uma nova partida sem retornar ao menu, contra outro jogador](Cenário-14)
 * [Cenário 15 - Inserir um Código de Save](Cenário-15)
+* [Cenário 16 - Aumentar a pontuação para a vítoria](Cenário-16)
 
