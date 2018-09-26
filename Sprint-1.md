@@ -47,7 +47,7 @@ Baseline de requisitos - Não funcionais | Concluído
 |Membro|Pontos Positivos|Pontos Negativos|Sugestões de melhoria|
 |---|------|-----|---|
 |Eduardo Brasil||||
-|Gabriela Moraes|A maior parte do escopo da sprint foi cumprida e alguns documentos que estavam como dívidas que são importantes ao projeto foram concluídos, houve melhora na comunicação do grupo por meio da implantação de daily e reunião fixa| Algumas dívidas técnicas não foram concluídas||
+|Gabriela Moraes|<p align="justify">A maior parte do escopo da sprint foi cumprida e alguns documentos que estavam como dívidas que são importantes ao projeto foram concluídos, houve melhora na comunicação do grupo por meio da implantação de daily e reunião fixa</p>| Algumas dívidas técnicas não foram concluídas|Nenhuma|
 |Guilherme Marques||||
 |Lucas Lermen|Maior parte do planejado foi cumprido|Alguns problemas pessoais atrapalharam um pouco o andamento da sprint|Nenhuma|
 |Lucas Penido||||
