@@ -49,7 +49,7 @@ Baseline de requisitos - Não funcionais | Concluído
 |Eduardo Brasil||||
 |Gabriela Moraes|A maior parte do escopo da sprint foi cumprida e alguns documentos que estavam como dívidas que são importantes ao projeto foram concluídos, houve melhora na comunicação do grupo por meio da implantação de daily e reunião fixa| Algumas dívidas técnicas não foram concluídas||
 |Guilherme Marques||||
-|Lucas Lermen||||
+|Lucas Lermen|Maior parte do planejado foi cumprido|Alguns problemas pessoais atrapalharam um pouco o andamento da sprint|Nenhuma|
 |Lucas Penido||||
 |Lucas Pereira| Ocorreu uma reunião com 8 de 9 membros presentes | Tive impressão que produzimos pouco durante a sprint | Tentar reunir todos os membros nas reuniões |
 |Lucas Siqueira|Melhorou a comunicação da equipe, tiveram pareamentos efetivos e grande parte do escopo da sprint foi concluído|Uma divida antiga continuou como divida|Nenhuma|
