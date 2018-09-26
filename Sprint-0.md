@@ -30,7 +30,7 @@
 - [[Plano de Gestão de Configuração de Software | Plano-de-Gestão-Configuração-de-Software]]
 - [[Descrição da metodologia | Descrição-da-metodologia]]
 - [[Diagrama da Metodologia | Diagrama-da-Metodologia]]
-- [[Baseline de Requisitos | Baseline-de-Requisitos]] - Requisitos funcionais
+- [[Baseline de Requisitos - Requisitos funcionais | Baseline-de-Requisitos]] 
 
 
 ## 3. Resultados da sprint
