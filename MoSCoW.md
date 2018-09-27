@@ -3,7 +3,7 @@
 |:--:|:--:|:--:|:--:|
 | 25/09/2018 | 0.1 | Criação do documento | Gabriela Moraes |
 | 24/09/2018 | 0.2 | Confecção do MoSCoW | Toda equipe|
-| 27/09/2018 | 0.3 | Adição da Introdução | Gabriela Moraes |
+| 26/09/2018 | 0.3 | Adição da Introdução | Gabriela Moraes |
 
 ## Sumário
 
