@@ -3,6 +3,7 @@
 |:--:|:--:|:--:|:--:|
 | 25/09/2018 | 0.1 | Criação do documento | Gabriela Moraes |
 | 24/09/2018 | 0.2 | Confecção do MoSCoW | Toda equipe|
+| 27/09/2018 | 0.3 | Adição da Introdução | Gabriela Moraes |
 
 ## Sumário
 
@@ -11,7 +12,7 @@
 3. [Referências](#3-referências)
 
 ## 1. Introdução
-<p align="justify"></p>
+<p align="justify">MoSCoW é técnica muito conhecida para priorização de requisitos. A técnica é muito simples: para cada requisito ou item do seu backlog, você deverá atribuir uma das quatro letras M, S, C ou W; e cada uma delas tem um significado diferente. Must(M) são os prioritários/críticos, Should(S) são os importantes, Could(C) são os desejáveis e Would(W) são os menos críticos. [1]</p>
 
 ## 2. MoSCoW
 |ID|Descrição|Comentários|Must|Should|Could|Would|Justificativa|
@@ -35,4 +36,4 @@
 
 
 ## 3. Referências
-- [1] 
+- [1] Slide 32 e 33 da aula 07 da disciplina de Requisitos de Software da UnB-Gama - Professores: Milene Serrano e Maurício Serrano
