@@ -2,6 +2,7 @@
 | Data | Versão | Descrição | Autor(es) |
 |:--:|:--:|:--:|:--:|
 | 25/09/2018 | 0.1 | Criação do documento colocando o template| Gabriela Moraes |
+| 30/09/2018 | 0.2 | Adição das Metas e Restrições de Arquitetura (Tópico 3)| Gabriela Moraes |
 
 ## Sumário
 1. [Introdução](#1-introdução)         
@@ -33,6 +34,8 @@
 <p align="justify">[Faça uma breve descrição da aplicação do Documento de Arquitetura de Software; o que é afetado ou influenciado por este documento.]</p>
 
 ## 1.3. Definições, Acrônimos e Abreviações
+- IDE (Integrated Development Environment) - Ambiente de desenvolvimento integrado. Ex: Eclipse, NetBeans, etc.
+
 <p align="justify">[Esta subseção deve apresentar as definições de todos os termos, acrônimos e abreviações necessários para a correta interpretação do Documento de Arquitetura de Software.  Essas informações podem ser fornecidas mediante referência ao Glossário do projeto.]</p>
 
 ## 1.4. Referências
@@ -46,7 +49,25 @@
 <p align="justify">[Esta seção descreve qual é a arquitetura de software do sistema atual e como ela é representada. Nas Visões de Casos de Uso, Lógica, do Processo, de Implantação e de Implementação, este documento enumera as visões necessárias e, para cada uma delas, explica os tipos de elementos do modelo que contém.]</p>
 
 # 3. Metas e Restrições de Arquitetura
-<p align="justify">[Esta seção descreve os requisitos de software e os objetivos que têm um impacto significativo na arquitetura, como proteção, segurança, privacidade, uso de um produto desenvolvido internamente e adquirido pronto para ser usado, portabilidade, distribuição e reutilização. Ela também captura as restrições especiais que podem ser aplicáveis: estratégia de design e implementação, ferramentas de desenvolvimento, estrutura das equipes, cronograma, código-fonte legado e assim por diante.]</p>
+- Desenvolver o jogo em Java na versão JDK8;
+
+- Não será utilizado IDE, será usado um editor de texto de preferência da equipe;
+
+- Não haverá camada de persistência;
+
+- Nenhuma informação pessoal do usuário será armazenada;
+
+- Suporte somente para computador(PC);
+
+- Suporte para sistemas operacionais: Windows e Linux;
+
+- A aplicação deve suportar dois jogadores jogando simultaneamente;
+
+- A aplicação não necessita de conexão com a internet;
+
+- A equipe possui oito integrantes;
+
+- A aplicação deve ser desenvolvida em aproximadamente 5 meses.
 
 # 4. Visão Lógica
 <p align="justify">[Esta seção descreve as partes significativas do ponto de vista da arquitetura do modelo de design, como sua divisão em subsistemas e pacotes. Além disso, para cada pacote significativo, ela mostra sua divisão em classes e utilitários de classe. Apresente as classes significativas do ponto de vista da arquitetura e descreva suas responsabilidades, bem como alguns relacionamentos, operações e atributos de grande importância.]</p>
