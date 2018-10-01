@@ -42,15 +42,4 @@ Diagrama de Domínio |
 
 ### 3.4 Retrospectiva
 
-|Membro|Pontos Positivos|Pontos Negativos|Sugestões de melhoria|
-|---|------|-----|---|
-|Eduardo Brasil||||
-|Gabriela Moraes||||
-|Guilherme Marques||||
-|Lucas Lermen||||
-|Lucas Penido||||
-|Lucas Pereira||||
-|Lucas Siqueira||||
-|Paulo Victor||||
-|Thiago Ferreira|||||
-
+<p align="justify"> No caso particular da sprint 2 será feita uma retrospectiva coletiva.</p>
