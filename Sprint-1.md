@@ -1,4 +1,4 @@
-## Sumário
+﻿## Sumário
 
 1. [Resumo](#1-resumo)
 2. [Sprint Backlog](#2-sprint-backlog)
@@ -53,6 +53,6 @@ Baseline de requisitos - Não funcionais | Concluído
 |Lucas Penido||||
 |Lucas Pereira| Ocorreu uma reunião com 8 de 9 membros presentes | Tive impressão que produzimos pouco durante a sprint | Tentar reunir todos os membros nas reuniões |
 |Lucas Siqueira|Melhorou a comunicação da equipe, tiveram pareamentos efetivos e grande parte do escopo da sprint foi concluído|Uma divida antiga continuou como divida|Nenhuma|
-|Paulo Victor||||
+|Paulo Victor|Pareamento efetivo, e melhora na comunicação|Produtividade caiu|Melhorar ainda mais comunicação e manter produtiidade alta|
 |Thiago Ferreira|||||
 
