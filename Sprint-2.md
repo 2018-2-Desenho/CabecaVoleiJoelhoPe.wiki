@@ -27,9 +27,9 @@
 
 Tarefas|Status
 --|--
-Plano de Gerenciamento de Custos | 
-Documento de Arquitetura | 
-Diagrama de Domínio | 
+Plano de Gerenciamento de Custos | Não concluído
+Documento de Arquitetura |  Não concluído
+Diagrama de Domínio | Não concluído
 
 
 ### 3.2 _Burndown_
@@ -42,4 +42,4 @@ Diagrama de Domínio |
 
 ### 3.4 Retrospectiva
 
-<p align="justify"> No caso particular da sprint 2 será feita uma retrospectiva coletiva.</p>
+<p align="justify"> No caso particular da sprint 2 será feita uma retrospectiva coletiva. A equipe ficou extremamente sobrecarregada com trabalhos de alta relevância de outras disciplinas e não conseguiu concluir as atividades previstas para a sprint.</p>
