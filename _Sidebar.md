@@ -54,8 +54,8 @@ ___
 ##### Sprints
 - [[:heavy_check_mark: Sprint 0/Pré-Fase | Sprint 0]]
 - [[:heavy_check_mark: Sprint 1 | Sprint 1]]
-- [[:watch: Sprint 2 | Sprint 2]]
-- [[:x: Sprint 3 | Sprint 3]]
+- [[:heavy_check_mark: Sprint 2 | Sprint 2]]
+- [[:watch: Sprint 3 | Sprint 3]]
 - [[:x: Sprint 4 | Sprint 4]]
 - [[:x: Sprint 5 | Sprint 5]]
 - [[:x: Sprint 6 | Sprint 6]]
