@@ -7,10 +7,10 @@
 
 ## Sumário
 
-1. [Introdução](#1-Introdução)</br>
-2. [Recursos Humanos](#2-Recursos-Humanos)</br>
-3. [Equipamento](#3-Equipamento)</br>
-4. [Total](#4-Total)</br>
+1. [Introdução](#1-introdução)</br>
+2. [Recursos Humanos](#2-recursos-humanos)</br>
+3. [Equipamento](#3-equipamento)</br>
+4. [Total](#4-total)</br>
 
 
 ## 1. Introdução
