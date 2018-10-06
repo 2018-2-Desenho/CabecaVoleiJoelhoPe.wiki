@@ -4,6 +4,7 @@
 | 25/09/2018 | 0.1 | Criação do documento colocando o template| Gabriela Moraes |
 | 30/09/2018 | 0.2 | Adição das Metas e Restrições de Arquitetura (Tópico 3)| Gabriela Moraes |
 | 05/10/2018 | 0.3 | Adição da Representação da arquitetura (Tópico 2)| Lucas Lermen |
+| 06/10/2018 | 0.4 | Adição da Qualidade (Tópico 7)| Gabriela Moraes |
 
 ## Sumário
 1. [Introdução](#1-introdução)         
@@ -94,4 +95,4 @@
 <p align="justify">[Uma descrição das principais características de dimensionamento do software que têm um impacto na arquitetura, bem como as restrições do desempenho desejado.]</p>
 
 # 7. Qualidade
-<p align="justify">[Uma descrição de como a arquitetura do software contribui para todos os recursos (exceto a funcionalidade) do sistema: extensibilidade, confiabilidade, portabilidade e assim por diante. Se essas características tiverem significado especial, como, por exemplo, implicações de proteção, segurança ou privacidade, elas devem ser claramente delineadas.]</p>
+<p align="justify">A arquitetura utilizada contribui em diversos aspectos. São utilizados padrões arquiteturais, como [a determinar], que possibilitam a extensibilidade e reaproveitamento de código da aplicação, não são armazenadas informações do usuário, o que contribui para a funcionalidade e a segurança, além de ser offline, fatores que contribuem para a confiabilidade, ademais a arquitetura escolhida também contribui para a eficiência e manutenibilidade da aplicação, já no quesito portabilidade, a mesma juntamente com a linguagem escolhida é um fator limitante pois a aplicação suporta apenas a plataforma PC.</p>
