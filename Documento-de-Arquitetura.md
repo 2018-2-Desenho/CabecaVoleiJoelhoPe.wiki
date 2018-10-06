@@ -46,7 +46,7 @@
 <p align="justify">[Esta subseção deve descrever o conteúdo restante do Documento de Arquitetura de Software e explicar como o Documento de Arquitetura de Software está organizado.]</p>
 
 # 2. Representação da Arquitetura
-<p align="justify">[Esta seção descreve qual é a arquitetura de software do sistema atual e como ela é representada. Nas Visões de Casos de Uso, Lógica, do Processo, de Implantação e de Implementação, este documento enumera as visões necessárias e, para cada uma delas, explica os tipos de elementos do modelo que contém.]</p>
+<p align="justify">A arquitetura do projeto proposto consiste na utilização unicamente de Java com apoio de algumas bibliotecas da linguagem para auxiliar com questões como a física da bola e dos jogadores.</p>
 
 # 3. Metas e Restrições de Arquitetura
 - Desenvolver o jogo em Java na versão JDK8;
