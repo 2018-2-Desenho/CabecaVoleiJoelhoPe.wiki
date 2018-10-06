@@ -3,6 +3,7 @@
 |:--:|:--:|:--:|:--:|
 | 25/09/2018 | 0.1 | Criação do documento colocando o template| Gabriela Moraes |
 | 30/09/2018 | 0.2 | Adição das Metas e Restrições de Arquitetura (Tópico 3)| Gabriela Moraes |
+| 05/10/2018 | 0.3 | Adição da Representação da arquitetura (Tópico 2)| Lucas Lermen |
 
 ## Sumário
 1. [Introdução](#1-introdução)         
