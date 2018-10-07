@@ -5,6 +5,7 @@
 | 30/09/2018 | 0.2 | Adição das Metas e Restrições de Arquitetura (Tópico 3)| Gabriela Moraes |
 | 05/10/2018 | 0.3 | Adição da Representação da arquitetura (Tópico 2)| Lucas Lermen |
 | 06/10/2018 | 0.4 | Adição da Qualidade (Tópico 7)| Gabriela Moraes |
+| 06/10/2018 | 0.5 | Introdução e Finalidade | Eduardo Lopes Brasil Martins |
 
 ## Sumário
 1. [Introdução](#1-introdução)         
