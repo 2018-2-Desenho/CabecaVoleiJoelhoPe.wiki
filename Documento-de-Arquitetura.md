@@ -25,12 +25,11 @@
 7. [Qualidade](#7-qualidade)        
 
 ## 1. Introdução
-<p align="justify">[A introdução do Documento de Arquitetura de Software deve apresentar uma visão geral de todo o Documento de Arquitetura de Software. Ela deve incluir a finalidade, o escopo, as definições, os acrônimos, as abreviações, as referências e uma visão geral do Documento de Arquitetura de Software.]</p>
+
+Este artefato tem como intuito detalhar a arquitetura utilizada no desenvolvimento do sistema #CabeçaVoleiJoelhoPe
 
 ## 1.1. Finalidade
-<p align="justify">Este documento apresenta uma visão geral abrangente da arquitetura do sistema e utiliza uma série de visões arquiteturais diferentes para ilustrar os diversos aspectos do sistema. Sua intenção é capturar e transmitir as decisões significativas do ponto de vista da arquitetura que foram tomadas em relação ao sistema.</p>
-
-<p align="justify">[Esta seção define a finalidade do Documento de Arquitetura de Software, na documentação geral do projeto, e contém uma breve descrição da estrutura do documento. Os públicos específicos do documento devem ser identificados, com uma indicação de como devem usá-lo.]</p>
+Este documento trata da implementação arquitetura do jogo Cabeça Volei joelho pé com base nos diagramas de classe,  UML e  da visão lógica do sistema com o detalhamento da arquitetura utilizada no desenvolvimento tendo como objetivo deixar de forma explícita as decisões estabelecidas.
 
 ## 1.2. Escopo
 <p align="justify">[Faça uma breve descrição da aplicação do Documento de Arquitetura de Software; o que é afetado ou influenciado por este documento.]</p>
