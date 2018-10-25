@@ -9,8 +9,8 @@
 ## 1. Resumo
 
 - Período: 25/09 - 01/10
-- Scrum master: -----
-- Product Owner: ----
+- Scrum master: Lucas Lermen
+- Product Owner: Gabriela Chaves
 
 ## 2. Sprint Backlog
 - [[Plano de Gerenciamento de Custos | Plano-de-Gerenciamento-de-Custos]]
