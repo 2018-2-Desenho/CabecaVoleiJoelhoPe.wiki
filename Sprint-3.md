@@ -10,9 +10,8 @@
 
 ## 1. Resumo
 
-- Período: -----
-- Scrum master: -----
-- Product Owner: ----
+- Período: 01/08-08/10  
+- Devido a grande quantidade de tarefas sobre os membros do grupo, incluindo a própria prova da matéria, optou-se pela não realização de atividades nessa sprint.
 
 ## 2. Sprint Backlog
 
