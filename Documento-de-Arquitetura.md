@@ -21,7 +21,9 @@
 4.2. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)    
 5. [Visão de Implementação](#5-visão-de-implementação)  
 5.1 [Visão Geral](#51-visão-geral)  
-5.2 [Camadas](#52-camadas)        
+5.2 [Camadas](#52-camadas)  
+5.3 [Stand Alone](#53-stand-alone)
+5.4 [Arquitetura Relaxada](#54-arquitetura-relaxada)      
 6. [Tamanho e Desempenho](#6-tamanho-e-desempenho)              
 7. [Qualidade](#7-qualidade)        
 
@@ -89,6 +91,12 @@ Este documento trata da implementação arquitetura do jogo Cabeça Volei joelho
 <p align="justify">[Esta subseção nomeia e define as diversas camadas e o seu conteúdo, as regras que determinam a inclusão em uma camada específica e as fronteiras entre as camadas. Inclua um diagrama de componentes que mostre os relacionamentos entre as camadas. ]</p>
 
 ## 5.2. Camadas
+<p align="justify">[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]</p>
+
+## 5.3. Stand Alone
+<p align="justify">[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]</p>
+
+## 5.4. Arquitetura Relaxada
 <p align="justify">[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]</p>
 
 # 6. Tamanho e Desempenho
