@@ -10,9 +10,7 @@
 
 ## 1. Resumo
 
-- Período: -----
-- Scrum master: -----
-- Product Owner: ----
+- Período: 22/10-29/10
 
 ## 2. Sprint Backlog
 
