@@ -22,7 +22,7 @@
 5. [Visão de Implementação](#5-visão-de-implementação)  
 5.1 [Visão Geral](#51-visão-geral)  
 5.2 [Camadas](#52-camadas)  
-5.3 [Stand Alone](#53-stand-alone)
+5.3 [Stand Alone](#53-stand-alone)  
 5.4 [Arquitetura Relaxada](#54-arquitetura-relaxada)      
 6. [Tamanho e Desempenho](#6-tamanho-e-desempenho)              
 7. [Qualidade](#7-qualidade)        
