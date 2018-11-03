@@ -7,6 +7,8 @@
 | 06/10/2018 | 0.4 | Adição da Qualidade (Tópico 7)| Gabriela Moraes |
 | 06/10/2018 | 0.5 | Introdução e Finalidade | Eduardo Lopes Brasil Martins |
 | 03/11/2018 | 0.6 | Escopo (Tópico 1.2) e Visão Geral (Tópico 1.5)| Paulo Victor Lopes |
+| 03/11/2018 | 0.7 | Representação da arquitetura (Tópico 2)| Lucas Lermen |
+
 
 ## Sumário
 
@@ -36,26 +38,20 @@ Este artefato tem como intuito detalhar a arquitetura utilizada no desenvolvimen
 
 ## 1.1. Finalidade
 
-Este documento trata da implementação arquitetura do jogo #CabeçaVoleiJoelhoPe com base nos diagramas de classe,  UML e  da visão lógica do sistema com o detalhamento da arquitetura utilizada no desenvolvimento tendo como objetivo deixar de forma explícita as decisões estabelecidas.
+<p align="justify">Este documento trata da implementação arquitetura do jogo #CabeçaVoleiJoelhoPe com base nos diagramas de classe,  UML e  da visão lógica do sistema com o detalhamento da arquitetura utilizada no desenvolvimento tendo como objetivo deixar de forma explícita as decisões estabelecidas.
 
 ## 1.2. Escopo
 
-O Projeto tem como objetivo criar um jogo, mas de forma a obedecer padrões de projeto e soluções reutilizáveis. Desta forma, este documento trará as especificações arquiteturais utilizadas.
-
-<p align="justify">[Faça uma breve descrição da aplicação do Documento de Arquitetura de Software; o que é afetado ou influenciado por este documento.]</p>
+<p align="justify">O Projeto tem como objetivo criar um jogo, mas de forma a obedecer padrões de projeto e soluções reutilizáveis. Desta forma, este documento trará as especificações arquiteturais utilizadas.
 
 ## 1.3. Definições, Acrônimos e Abreviações
 
 - IDE (Integrated Development Environment) - Ambiente de desenvolvimento integrado. Ex: Eclipse, NetBeans, etc.
 
-<p align="justify">[Esta subseção deve apresentar as definições de todos os termos, acrônimos e abreviações necessários para a correta interpretação do Documento de Arquitetura de Software.  Essas informações podem ser fornecidas mediante referência ao Glossário do projeto.]</p>
-
 ## 1.4. Referências
 
 - [Template de Documento de Arquitetura - 03/11/2018 - FUNPAR](http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup_sad.htm)
 - [Exemplo de Documento de Arquitetura - 03/11/2018 - Classificação de Risco Pediátrico (CRP)](https://github.com/fga-eps-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura)
-
-<p align="justify">[Esta subseção deve apresentar uma lista completa de todos os documentos mencionados no Documento de Arquitetura de Software. Cada documento deve ser identificado por título, número de relatório (se aplicável), data e organização responsável pela publicação. Especifique as fontes das quais é possível obter referências. Essas informações podem ser fornecidas por um anexo ou outro documento.]</p>
 
 ## 1.5. Visão Geral
 
@@ -68,11 +64,17 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 * Tamanho e Desempenho 
 * Qualidade 
 
-<p align="justify">[Esta subseção deve descrever o conteúdo restante do Documento de Arquitetura de Software e explicar como o Documento de Arquitetura de Software está organizado.]</p>
-
 # 2. Representação da Arquitetura
 
-<p align="justify">A arquitetura do projeto proposto consiste na utilização unicamente de Java com apoio de algumas bibliotecas da linguagem para auxiliar com questões como a física da bola e dos jogadores.</p>
+<p align="justify">A realização projeto proposto se apoia na utilização unicamente de Java com apoio de algumas bibliotecas da linguagem para auxiliar com questões como a física da bola e dos jogadores. A arquitetura do jogo consiste de três camadas: </p>
+
+- A util, com códigos de terceiros e/ou classes que podem ser aproveitadas em outros projetos;
+  
+- A model, com classes utilizadas para realizar a modelagem dos elementos do jogo;  
+
+- A camada de apresentação, focada em aspectos dos menus da aplicação.  
+
+<p align="justify">Entre a model e a camada de apresentação existe uma classe Game que não está em nenhuma camada por possuir características tanto de apresentação como de modelagem.</p>
 
 # 3. Metas e Restrições de Arquitetura
 
