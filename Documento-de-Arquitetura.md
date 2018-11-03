@@ -6,7 +6,7 @@
 | 05/10/2018 | 0.3 | Adição da Representação da arquitetura (Tópico 2)| Lucas Lermen |
 | 06/10/2018 | 0.4 | Adição da Qualidade (Tópico 7)| Gabriela Moraes |
 | 06/10/2018 | 0.5 | Introdução e Finalidade | Eduardo Lopes Brasil Martins |
-| 03/11/2018 | 0.6 | Escopo e Visão Geral| Paulo Victor Lopes |
+| 03/11/2018 | 0.6 | Escopo (Tópico 1.2) e Visão Geral (Tópico 1.5)| Paulo Victor Lopes |
 
 ## Sumário
 
@@ -18,10 +18,10 @@
 1.5. [Visão Geral](#15-visão-geral)  
 2. [Representação da Arquitetura](#2-representação-da-arquitetura)  
 3. [Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura)  
-4. [Visão Lógica](#5-visão-lógica)  
+4. [Visão Lógica](#4-visão-lógica)  
 4.1. [Visão Geral](#41-visão-geral)  
 4.2. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#42-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)  
-4.3. [Classes](#43-classes)  
+4.2.1 [Classes](#421-classes)  
 5. [Visão de Implementação](#5-visão-de-implementação)  
 5.1 [Visão Geral](#51-visão-geral)  
 5.2 [Camadas](#52-camadas)  
@@ -36,11 +36,13 @@ Este artefato tem como intuito detalhar a arquitetura utilizada no desenvolvimen
 
 ## 1.1. Finalidade
 
-Este documento trata da implementação arquitetura do jogo CabeçaVoleiJoelhoPe com base nos diagramas de classe,  UML e  da visão lógica do sistema com o detalhamento da arquitetura utilizada no desenvolvimento tendo como objetivo deixar de forma explícita as decisões estabelecidas.
+Este documento trata da implementação arquitetura do jogo #CabeçaVoleiJoelhoPe com base nos diagramas de classe,  UML e  da visão lógica do sistema com o detalhamento da arquitetura utilizada no desenvolvimento tendo como objetivo deixar de forma explícita as decisões estabelecidas.
 
 ## 1.2. Escopo
 
 O Projeto tem como objetivo criar um jogo, mas de forma a obedecer padrões de projeto e soluções reutilizáveis. Desta forma, este documento trará as especificações arquiteturais utilizadas.
+
+<p align="justify">[Faça uma breve descrição da aplicação do Documento de Arquitetura de Software; o que é afetado ou influenciado por este documento.]</p>
 
 ## 1.3. Definições, Acrônimos e Abreviações
 
@@ -51,6 +53,8 @@ O Projeto tem como objetivo criar um jogo, mas de forma a obedecer padrões de p
 ## 1.4. Referências
 
 - [Template de Documento de Arquitetura - 03/11/2018 - FUNPAR](http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/a_and_d/rup_sad.htm)
+- [Exemplo de Documento de Arquitetura - 03/11/2018 - Classificação de Risco Pediátrico (CRP)](https://github.com/fga-eps-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Documento-de-Arquitetura)
+
 <p align="justify">[Esta subseção deve apresentar uma lista completa de todos os documentos mencionados no Documento de Arquitetura de Software. Cada documento deve ser identificado por título, número de relatório (se aplicável), data e organização responsável pela publicação. Especifique as fontes das quais é possível obter referências. Essas informações podem ser fornecidas por um anexo ou outro documento.]</p>
 
 ## 1.5. Visão Geral
@@ -80,7 +84,7 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 - Nenhuma informação pessoal do usuário será armazenada;
 
-- Suporte somente para computador(PC);
+- Suporte somente para computador (PC);
 
 - Suporte para sistemas operacionais: Windows e Linux;
 
@@ -104,9 +108,9 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 <p align="justify">[Para cada pacote significativo, inclua uma subseção com o respectivo nome, uma breve descrição e um diagrama com todos os pacotes e classes significativos nele contidos.</p>
 
-## 4.3. Classes
+## 4.2.1 Classes
 
-<p align="justify">Para cada classe significativa no pacote, inclua o respectivo nome, uma breve descrição e, opcionalmente, uma descrição de algumas de suas responsabilidades, operações e atributos mais importantes.]</p>
+<p align="justify">[Para cada classe significativa no pacote, inclua o respectivo nome, uma breve descrição e, opcionalmente, uma descrição de algumas de suas responsabilidades, operações e atributos mais importantes.]</p>
 
 # 5. Visão de Implementação
 
