@@ -8,7 +8,7 @@
 | 06/10/2018 | 0.5 | Introdução e Finalidade | Eduardo Lopes Brasil Martins |
 | 03/11/2018 | 0.6 | Escopo (Tópico 1.2) e Visão Geral (Tópico 1.5)| Paulo Victor Lopes |
 | 03/11/2018 | 0.7 | Representação da arquitetura (Tópico 2)| Lucas Lermen |
-| 04/11/2018 | 0.8 | Estilo arquitetural stand alone(Tópico 5.2)| Gabriela Moraes |
+| 04/11/2018 | 0.8 | Estilo arquitetural stand alone(Tópico 5.2), arquitetura relaxa (Tópico 5.4)| Gabriela Moraes |
 
 ## Sumário
 
@@ -137,7 +137,9 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 ## 5.4. Arquitetura Relaxada
 
-<p align="justify">[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]</p>
+<p align="justify">Esse conceito faz parte das diretrizes do estilo arquitetural N-Camadas. A arquitetura relaxada acontece quando há a necessidade de uma camada superior depender de mais de uma camada inferior.[2]</p>
+
+<p align="justify">A arquitetural utilizada no projeto configura um caso de arquitetura relaxada. Em razão da camada de Apresentação depender da camada Util e da Classe Game, e a mesma depende das camadas Util e Model.</p>
 
 # 6. Tamanho e Desempenho
 
@@ -148,4 +150,5 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 <p align="justify">A arquitetura utilizada contribui em diversos aspectos. São utilizados padrões arquiteturais, como [a determinar], que possibilitam a extensibilidade e reaproveitamento de código da aplicação, não são armazenadas informações do usuário, o que contribui para a funcionalidade e a segurança, além de ser offline, fatores que contribuem para a confiabilidade, ademais a arquitetura escolhida também contribui para a eficiência e manutenibilidade da aplicação, já no quesito portabilidade, a mesma juntamente com a linguagem escolhida é um fator limitante pois a aplicação suporta apenas a plataforma PC.</p>
 
 ## 8. Referências Bibliográficas
->[1] - Slide 19 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018
+>[1] - Slide 19 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018<br>
+>[2] - Slide 54 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018
