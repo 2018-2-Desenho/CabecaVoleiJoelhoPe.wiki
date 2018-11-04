@@ -8,7 +8,7 @@
 | 06/10/2018 | 0.5 | Introdução e Finalidade | Eduardo Lopes Brasil Martins |
 | 03/11/2018 | 0.6 | Escopo (Tópico 1.2) e Visão Geral (Tópico 1.5)| Paulo Victor Lopes |
 | 03/11/2018 | 0.7 | Representação da arquitetura (Tópico 2)| Lucas Lermen |
-| 04/11/2018 | 0.8 | Estilo arquitetural stand alone(Tópico 5.2), arquitetura relaxada (Tópico 5.4), refatoração do tópico 3| Gabriela Moraes |
+| 04/11/2018 | 0.8 | Estilo arquitetural stand alone(Tópico 5.2), arquitetura relaxada (Tópico 5.4), em camadas (Tópico 5.2) e refatoração do tópico 3| Gabriela Moraes |
 
 ## Sumário
 
@@ -136,6 +136,15 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 <p align="justify">É um estilo arquitetural utilizado para modelar a interface dos subsistemas, organizar o sistema em um conjunto de camadas onde cada uma fornece um conjunto de serviços, apoiar o desenvolvimento incremental de subsistemas em diferentes camadas, outra característica seria que uma camada ao sofrer uma alteração afeta apenas a camada adjacente, normalmente. [2]</p>
 
 <p align="justify">Tem como vantagens a reutilização de camadas, as dependências tendem a permanecer locais minimizando os impactos entre camadas, flexibilização para organizar multi-níveis de abstração e é um modelo que permite trabalhar com sistemas de dinâmicas complexas. Porém, também possui desvantagens, a principal seria o "cascateamento" de alterações para as camadas superiores, quando o comportamento de uma camada inferior sofre adaptações e/ou mudanças e/ou adequações.[3]</p>
+
+<p align="justify">A arquitetura do projeto é divida em 3 camadas sendo elas: </p>
+
+- Apresentação: será responsável por qualquer serviço de apresentação e interface gráfica do Usuário;
+
+- Model:
+
+- Util:
+
 
 ## 5.4. Arquitetura Relaxada
 
