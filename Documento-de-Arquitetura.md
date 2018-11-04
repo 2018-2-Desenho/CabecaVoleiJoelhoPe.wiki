@@ -8,7 +8,7 @@
 | 06/10/2018 | 0.5 | Introdução e Finalidade | Eduardo Lopes Brasil Martins |
 | 03/11/2018 | 0.6 | Escopo (Tópico 1.2) e Visão Geral (Tópico 1.5)| Paulo Victor Lopes |
 | 03/11/2018 | 0.7 | Representação da arquitetura (Tópico 2)| Lucas Lermen |
-
+| 04/11/2018 | 0.8 | Estilo arquitetural stand alone(Tópico 5.2)| Gabriela Moraes |
 
 ## Sumário
 
