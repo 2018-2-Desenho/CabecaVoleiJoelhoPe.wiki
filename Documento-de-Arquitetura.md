@@ -34,7 +34,7 @@
 
 ## 1. Introdução
 
-Este artefato tem como intuito detalhar a arquitetura utilizada no desenvolvimento do sistema #CabeçaVoleiJoelhoPe.
+Este artefato tem como intuito detalhar a arquitetura utilizada no desenvolvimento do sistema CabeçaVoleiJoelhoPe.
 
 ## 1.1. Finalidade
 
@@ -108,7 +108,7 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 ## 4.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
-<p align="justify">[Para cada pacote significativo, inclua uma subseção com o respectivo nome, uma breve descrição e um diagrama com todos os pacotes e classes significativos nele contidos.</p>
+![](./img/diagramas/DiagramaPacotes.png)
 
 ## 4.2.1 Classes
 
