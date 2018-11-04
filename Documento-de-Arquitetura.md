@@ -26,8 +26,8 @@
 4.2.1 [Classes](#421-classes)  
 5. [Visão de Implementação](#5-visão-de-implementação)  
 5.1 [Visão Geral](#51-visão-geral)  
-5.2 [Camadas](#52-camadas)  
-5.3 [Stand Alone](#53-stand-alone)  
+5.2 [Stand Alone](#52-stand-alone)
+5.3 [Camadas](#53-camadas)    
 5.4 [Arquitetura Relaxada](#54-arquitetura-relaxada)  
 6. [Tamanho e Desempenho](#6-tamanho-e-desempenho)  
 7. [Qualidade](#7-qualidade)  
@@ -122,11 +122,15 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 <p align="justify">[Esta subseção nomeia e define as diversas camadas e o seu conteúdo, as regras que determinam a inclusão em uma camada específica e as fronteiras entre as camadas. Inclua um diagrama de componentes que mostre os relacionamentos entre as camadas. ]</p>
 
-## 5.2. Camadas
+## 5.2. Stand Alone
 
-<p align="justify">[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]</p>
+<p align="justify">É um estilo arquitetural que visa a simplicidade e sua utilização é voltada para projetos simples pois quando o projeto possui maior complexidade, esse estilo se torna bastante limitado.</p>
 
-## 5.3. Stand Alone
+<p align="justify">Consiste em projetar uma solução autossuficiente, a qual não depende de terceiros. Normalmente, esses terceiros são servidores especializados em fornecer serviços e/ou conteúdos.[1]</p>
+
+<p align="justify">Esse estilo arquitetural foi escolhido para o desenvolvimento do Cabeça Vôlei Joelho e Pé. Pois o jogo é um projeto simples, com baixo grau de complexidade que não envolve terceiros e é autossuficiente. Características essas que configuram o padrão stand alone.</p>
+
+## 5.3. Camadas
 
 <p align="justify">[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]</p>
 
@@ -141,3 +145,6 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 # 7. Qualidade
 
 <p align="justify">A arquitetura utilizada contribui em diversos aspectos. São utilizados padrões arquiteturais, como [a determinar], que possibilitam a extensibilidade e reaproveitamento de código da aplicação, não são armazenadas informações do usuário, o que contribui para a funcionalidade e a segurança, além de ser offline, fatores que contribuem para a confiabilidade, ademais a arquitetura escolhida também contribui para a eficiência e manutenibilidade da aplicação, já no quesito portabilidade, a mesma juntamente com a linguagem escolhida é um fator limitante pois a aplicação suporta apenas a plataforma PC.</p>
+
+## 8. Referências Bibliográficas
+>[1] - Slide 19 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018
