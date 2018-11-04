@@ -8,7 +8,7 @@
 | 06/10/2018 | 0.5 | Introdução e Finalidade | Eduardo Lopes Brasil Martins |
 | 03/11/2018 | 0.6 | Escopo (Tópico 1.2) e Visão Geral (Tópico 1.5)| Paulo Victor Lopes |
 | 03/11/2018 | 0.7 | Representação da arquitetura (Tópico 2)| Lucas Lermen |
-| 04/11/2018 | 0.8 | Estilo arquitetural stand alone(Tópico 5.2), arquitetura relaxada (Tópico 5.4)| Gabriela Moraes |
+| 04/11/2018 | 0.8 | Estilo arquitetural stand alone(Tópico 5.2), arquitetura relaxada (Tópico 5.4), refatoração do tópico 3| Gabriela Moraes |
 
 ## Sumário
 
@@ -81,7 +81,7 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 - Desenvolver o jogo em Java na versão JDK8;
 
-- Não será utilizado IDE, será usado um editor de texto de preferência da equipe;
+- Será utilizada a IDE NetBeans;
 
 - Não haverá camada de persistência;
 
