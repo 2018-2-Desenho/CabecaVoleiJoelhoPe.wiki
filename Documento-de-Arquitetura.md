@@ -133,13 +133,15 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 ## 5.3. Camadas
 
-<p align="justify">[Para cada camada, inclua uma subseção com o respectivo nome, uma lista dos subsistemas localizados na camada e um diagrama de componentes.]</p>
+<p align="justify">É um estilo arquitetural utilizado para modelar a interface dos subsistemas, organizar o sistema em um conjunto de camadas onde cada uma fornece um conjunto de serviços, apoiar o desenvolvimento incremental de subsistemas em diferentes camadas, outra característica seria que uma camada ao sofrer uma alteração afeta apenas a camada adjacente, normalmente. [2]</p>
+
+<p align="justify">Tem como vantagens a reutilização de camadas, as dependências tendem a permanecer locais minimizando os impactos entre camadas, flexibilização para organizar multi-níveis de abstração e é um modelo que permite trabalhar com sistemas de dinâmicas complexas. Porém, também possui desvantagens, a principal seria o "cascateamento" de alterações para as camadas superiores, quando o comportamento de uma camada inferior sofre adaptações e/ou mudanças e/ou adequações.[3]</p>
 
 ## 5.4. Arquitetura Relaxada
 
-<p align="justify">Esse conceito faz parte das diretrizes do estilo arquitetural N-Camadas. A arquitetura relaxada acontece quando há a necessidade de uma camada superior depender de mais de uma camada inferior.[2]</p>
+<p align="justify">Esse conceito faz parte das diretrizes do estilo arquitetural N-Camadas. A arquitetura relaxada acontece quando há a necessidade de uma camada superior depender de mais de uma camada inferior.[4]</p>
 
-<p align="justify">A arquitetural utilizada no projeto configura um caso de arquitetura relaxada. Em razão da camada de Apresentação depender da camada Util e da Classe Game, e a mesma depende das camadas Util e Model.</p>
+<p align="justify">A arquitetura utilizada no projeto configura um caso de arquitetura relaxada. Em razão da camada de Apresentação depender da camada Util e da Classe Game, e a mesma depende das camadas Util e Model.</p>
 
 # 6. Tamanho e Desempenho
 
@@ -151,4 +153,6 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 ## 8. Referências Bibliográficas
 >[1] - Slide 19 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018<br>
->[2] - Slide 54 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018
+>[2] - Slide 50 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018<br>
+>[3] - Slide 55 e 56 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018<br>
+>[4] - Slide 54 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018
