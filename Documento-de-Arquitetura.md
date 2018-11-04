@@ -26,11 +26,12 @@
 4.2.1 [Classes](#421-classes)  
 5. [Visão de Implementação](#5-visão-de-implementação)  
 5.1 [Visão Geral](#51-visão-geral)  
-5.2 [Stand Alone](#52-stand-alone)
+5.2 [Stand Alone](#52-stand-alone)  
 5.3 [Camadas](#53-camadas)    
 5.4 [Arquitetura Relaxada](#54-arquitetura-relaxada)  
 6. [Tamanho e Desempenho](#6-tamanho-e-desempenho)  
 7. [Qualidade](#7-qualidade)  
+8. [Referências Bibliográficas](#8-referências-bibliográficas)
 
 ## 1. Introdução
 
