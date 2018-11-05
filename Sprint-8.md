@@ -10,9 +10,9 @@
 
 ## 1. Resumo
 
-- Período: -----
-- Scrum master: -----
-- Product Owner: ----
+- Período: 05/11/2018 - 12/11/2018
+- Scrum master: Lucas Lermen
+- Product Owner: Gabriela Moraes
 
 ## 2. Sprint Backlog
 
@@ -24,13 +24,18 @@
 
 Tarefas|Status
 --|--
-||
+US01 - Menu ||
+US02 - Selecionar Personagem ||
+US03 - Selecionar Arena ||
+US04 - Iniciar partida no Modo Multiplayer||
+US05 - Selecionar a opção "Configurações" no Menu||
+US06 - Selecionar a opção "Ajuda" no Menu||
+US07 - Selecionar a opção "Créditos" no Menu||
+US08 - Selecionar a opção de "Sair" no Menu||
+TS05 - Criar classe Game ||
+US13 - Definir classe personagem||
 
-### 3.2 _Burndown_
 
-
-
-### 3.3 _Velocity_
 
 
 
