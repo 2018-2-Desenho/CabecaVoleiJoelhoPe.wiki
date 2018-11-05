@@ -6,7 +6,7 @@ ___
 
 ___
 
-#### Dinâmica I
+#### Dinâmica I - Artefatos Genéricos
 - [[:question: 5W2H | 5W2H]]
 - [[:collision: Introspecção | Introspecção]]
 - [[:art: RichPicture | RichPicture]]
@@ -29,24 +29,24 @@ ___
 - [[:computer: Plano de Gestão de Configuração de Software | Plano-de-Gestão-Configuração-de-Software]]
 
 ___
-#### Dinâmica II
+#### Dinâmica II - Metologia
 - [[:memo: Descrição da metodologia | Descrição-da-metodologia]]
 - [[:arrows_counterclockwise: Diagrama da Metodologia | Diagrama-da-Metodologia]]
 
 
 ___
-#### Dinâmica III
+#### Dinâmica III - Modelagem
 - [[:triangular_ruler: Diagramas de Classe | Diagramas-de-Classe]]
 - [[:triangular_ruler: SADT | SADT]]
 - [[:thought_balloon: NFR | NFR]]
+
+___
+#### Dinâmica IV - Padrões de projeto
+- [[:bookmark_tabs: GoFs| GoFs]]
+- [[:scroll: GRASPs | GRASPs]]
+___
+#### Dinâmica V - Arquitetura
 - [[:books: Documento de Arquitetura | Documento-de-Arquitetura]]
-
-___
-#### Dinâmica IV
-
-___
-#### Dinâmica V
-
 ___
 #### Iniciativas Extras
 
