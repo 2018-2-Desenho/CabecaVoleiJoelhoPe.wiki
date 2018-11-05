@@ -118,7 +118,7 @@ As versões do diagrama de classes podem ser vizualizadas [aqui](https://github.
 
 ## 5.1. Visão Geral
 
-<p align="justify">A arquitetura do software em questão está baseada em um modelo de camadas, juntamente com o Stand Alone. Devido a simplicidade do projeto, esses dois estilos arquiteturais utilizados de maneira híbrida se encaixam adequadamente ao escopo do mesmo.</p>
+<p align="justify">A arquitetura do software em questão está baseada em um modelo de arquitetura relaxada baseada camadas, juntamente com o Stand Alone. Devido a simplicidade do projeto, esses dois estilos arquiteturais utilizados de maneira híbrida se encaixam adequadamente ao escopo do mesmo.</p>
 
 ## 5.2. Stand Alone
 
@@ -138,9 +138,9 @@ As versões do diagrama de classes podem ser vizualizadas [aqui](https://github.
 
 - Apresentação: será responsável por qualquer serviço de apresentação e interface gráfica do Usuário;
 
-- Model:
+- Model: será responsável pela modelagem dos elementos a ser exibida para o usuário;
 
-- Util:
+- Util: será responsável pelo gerenciamento de vários pontos da aplicação. Classes podem ser reaproveitadas e estendidas para outros projetos. 
 
 
 ## 5.4. Arquitetura Relaxada
