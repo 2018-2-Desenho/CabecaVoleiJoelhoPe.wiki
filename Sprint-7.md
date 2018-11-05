@@ -9,8 +9,8 @@
 ## 1. Resumo
 
 - Período: 29/10/2018 - 05/11/2018
-- Scrum master: -----
-- Product Owner: ----
+- Scrum master: Lucas Lermen
+- Product Owner: Gabriela Moraes
 
 ## 2. Sprint Backlog
 
