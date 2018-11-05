@@ -9,6 +9,7 @@
 | 03/11/2018 | 0.6 | Escopo (Tópico 1.2) e Visão Geral (Tópico 1.5)| Paulo Victor Lopes |
 | 03/11/2018 | 0.7 | Representação da arquitetura (Tópico 2)| Lucas Lermen |
 | 04/11/2018 | 0.8 | Estilo arquitetural stand alone(Tópico 5.2), arquitetura relaxada (Tópico 5.4), em camadas (Tópico 5.2) e refatoração do tópico 3 e 7| Gabriela Moraes |
+| 05/11/2018 | 0.9 | Visão Lógica (Tópico 4) e Visão geral da Visão de Implementação (Tópico 5.1)| Lucas Lermen |
 
 ## Sumário
 
@@ -101,11 +102,9 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 # 4. Visão Lógica
 
-<p align="justify">[Esta seção descreve as partes significativas do ponto de vista da arquitetura do modelo de design, como sua divisão em subsistemas e pacotes. Além disso, para cada pacote significativo, ela mostra sua divisão em classes e utilitários de classe. Apresente as classes significativas do ponto de vista da arquitetura e descreva suas responsabilidades, bem como alguns relacionamentos, operações e atributos de grande importância.]</p>
-
 ## 4.1. Visão Geral
 
-<p align="justify">[Esta subseção descreve toda a decomposição do modelo de design em termos de camadas e de hierarquia de pacotes.]</p>
+<p align="justify">As principais classes do ponto de vista da arquitetura do software e as implementações das funcionalidades são divididas pacotes que representam as camadas da aplicação. A divisão em pacotes está representada no diagrama abaixo.</p>
 
 ## 4.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
@@ -113,15 +112,13 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 ## 4.2.1 Classes
 
-<p align="justify">[Para cada classe significativa no pacote, inclua o respectivo nome, uma breve descrição e, opcionalmente, uma descrição de algumas de suas responsabilidades, operações e atributos mais importantes.]</p>
+As versões do diagrama de classes pode ser vizualizada [aqui](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Diagramas-de-Classe).
 
 # 5. Visão de Implementação
 
-<p align="justify">[Esta seção descreve a estrutura geral do modelo de implementação, a divisão do software em camadas e subsistemas no modelo de implementação e todos os componentes significativos do ponto de vista da arquitetura.]</p>
-
 ## 5.1. Visão Geral
 
-<p align="justify">[Esta subseção nomeia e define as diversas camadas e o seu conteúdo, as regras que determinam a inclusão em uma camada específica e as fronteiras entre as camadas. Inclua um diagrama de componentes que mostre os relacionamentos entre as camadas. ]</p>
+<p align="justify">A arquitetura do software em questão está baseada em um modelo de camadas, juntamente com o Stand Alone. Devido a simplicidade do projeto, esses dois estilos arquiteturais utilizados de maneira híbrida se encaixam adequadamente ao escopo do mesmo.</p>
 
 ## 5.2. Stand Alone
 
