@@ -3,14 +3,12 @@
 1. [Resumo](#1-resumo)
 2. [Sprint Backlog](#2-sprint-backlog)
 3. [Resultados da sprint](#3-resultados-da-sprint)  
-3.1.[Fechamento da sprint](#31-fechamento-da-sprint)  
-3.2.[Burndown](#32-burndown)  
-3.3.[Velocity](#33-velocity)  
-3.4.[Retrospectiva](#34-retrospectiva)  
+3.1.[Fechamento da sprint](#31-fechamento-da-sprint)    
+3.2.[Retrospectiva](#32-retrospectiva)  
 
 ## 1. Resumo
 
-- Período: -----
+- Período: 29/10/2018 - 05/11/2018
 - Scrum master: -----
 - Product Owner: ----
 
@@ -24,17 +22,13 @@
 
 Tarefas|Status
 --|--
-||
+Terminar Documento de arquitetura| Concluído|
+TS02 - Criar estrutura de sprites| Concluído|
+TS03 - Criar estrutura de gerentes do jogo| Concluído|
+TS04 - Adicionar o Main Loop||
+US13 - Definir classe personagem| Não Concluído|
 
-### 3.2 _Burndown_
-
-
-
-### 3.3 _Velocity_
-
-
-
-### 3.4 Retrospectiva
+### 3.2 Retrospectiva
 
 |Membro|Pontos Positivos|Pontos Negativos|Sugestões de melhoria|
 |---|------|-----|---|
