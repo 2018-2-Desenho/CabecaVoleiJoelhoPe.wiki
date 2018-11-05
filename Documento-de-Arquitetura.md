@@ -27,7 +27,7 @@
 5. [Visão de Implementação](#5-visão-de-implementação)  
 5.1 [Visão Geral](#51-visão-geral)  
 5.2 [Stand Alone](#52-stand-alone)  
-5.3 [Camadas](#53-camadas)    
+5.3 [Em Camadas](#53-em-camadas)    
 5.4 [Arquitetura Relaxada](#54-arquitetura-relaxada)  
 6. [Tamanho e Desempenho](#6-tamanho-e-desempenho)  
 7. [Qualidade](#7-qualidade)  
@@ -131,7 +131,7 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 <p align="justify">Esse estilo arquitetural foi escolhido para o desenvolvimento do Cabeça Vôlei Joelho e Pé. Pois o jogo é um projeto simples, com baixo grau de complexidade que não envolve terceiros e é autossuficiente. Características essas que configuram o padrão stand alone.</p>
 
-## 5.3. Camadas
+## 5.3. Em Camadas
 
 <p align="justify">É um estilo arquitetural utilizado para modelar a interface dos subsistemas, organizar o sistema em um conjunto de camadas onde cada uma fornece um conjunto de serviços, apoiar o desenvolvimento incremental de subsistemas em diferentes camadas, outra característica seria que uma camada ao sofrer uma alteração afeta apenas a camada adjacente, normalmente. [2]</p>
 
@@ -158,7 +158,7 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 # 7. Qualidade
 
-<p align="justify">A arquitetura utilizada contribui em diversos aspectos. São utilizados padrões arquiteturais, como [a determinar], que possibilitam a extensibilidade e reaproveitamento de código da aplicação, não são armazenadas informações do usuário, o que contribui para a funcionalidade e a segurança, além de ser offline, fatores que contribuem para a confiabilidade, ademais a arquitetura escolhida também contribui para a eficiência e manutenibilidade da aplicação, já no quesito portabilidade, a mesma juntamente com a linguagem escolhida é um fator limitante pois a aplicação suporta apenas a plataforma PC.</p>
+<p align="justify">A arquitetura utilizada contribui em diversos aspectos. A camada Util com códigos de terceiros e/ou classes que podem ser aproveitadas em outros projetos possibilita a extensibilidade e reaproveitamento de código da aplicação. Por utilizar o estilo stand alone, a aplicação é autossuficiente, não depende de terceiros, é offline, o que contribui para a segurança e confiabilidade, ademais a arquitetura escolhida também pode trazer algumas desvantagens pois se a camada inferior sofre alterações, as camadas que são dependentes da mesma terão que sofrer alterações, ou seja, a arquitetura possui um alto acoplamento, já no quesito portabilidade, a mesma juntamente com a linguagem escolhida é um fator limitante pois a aplicação suporta apenas a plataforma PC.</p>
 
 ## 8. Referências Bibliográficas
 >[1] - Slide 19 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018<br>
