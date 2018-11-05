@@ -112,7 +112,7 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 ## 4.2.1 Classes
 
-As versões do diagrama de classes pode ser vizualizada [aqui](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Diagramas-de-Classe).
+As versões do diagrama de classes podem ser vizualizadas [aqui](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Diagramas-de-Classe).
 
 # 5. Visão de Implementação
 
