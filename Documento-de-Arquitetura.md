@@ -151,7 +151,7 @@ As versões do diagrama de classes podem ser vizualizadas [aqui](https://github.
 
 # 6. Tamanho e Desempenho
 
-<p align="justify">[Uma descrição das principais características de dimensionamento do software que têm um impacto na arquitetura, bem como as restrições do desempenho desejado.]</p>
+<p align="justify">A aplicação será pequena e bastante simples, sem a utilização de requisições externas para funcionar. Devido a esses fatores, juntamente com o fato de rodar localmente , essa aplicação não tende a sofrer muitas quedas de desempenho, inclusive em máquinas com menor poder de processamento. </p>
 
 # 7. Qualidade
 
