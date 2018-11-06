@@ -17,7 +17,7 @@
 
 ## 1. Introdução
 
-   A observação é uma técnica de elicitação que possibilita observar as tarefas sendo executadas pelos interessados sem interferir no ambiente [1], como o nosso contexto trata-se de um jogo ainda não implementado, utilizamos da observação participativa para levantar requisitos a partir de jogos já existentes que implementam uma ideia de jogo semelhante a desejada.
+<p align="justify">A observação é uma técnica de elicitação que possibilita observar as tarefas sendo executadas pelos interessados sem interferir no ambiente [1], como o nosso contexto trata-se de um jogo ainda não implementado, utilizamos da observação participativa para levantar requisitos a partir de jogos já existentes que implementam uma ideia de jogo semelhante a desejada.</p>
 
 Jogos utilizados na observação:
 - Sports Heads [2].
@@ -82,7 +82,7 @@ Após o encerramento da partida o usuário tem a seguinte opção:
 
 ## 4. Conclusão
 
-Ao jogar os dois jogos chegamos a conclusão que o Sports Heads - Volleyball [2] se aproxima do que queremos em relação a [menus](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#8-menu), opções, [regras](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#29-regras) e questões relacionadas à interação do usuário com o jogo, no entanto deixa bastante a desejar na questão de jogabilidade, pois apresenta uma jogabilidade complicada, que acaba comprometendo a diversão que o jogo deveria proporcionar. Já o Crab Ball [3] ao nosso ver é bastante ruim em relação a [menus](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xico#8-menu), opções, [regras](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#29-regras) e interação com o usuário, mas possui uma jogabilidade mais ajustada proporcionando mais diversão e imersão ao jogador. Tendo em vista os pontos positivos e negativos citados acima ganhamos uma boa base para realização de uma introspecção.
+<p align="justify">Ao jogar os dois jogos chegamos a conclusão que o Sports Heads - Volleyball [2] se aproxima do que queremos em relação a  <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#8-menu">menus</a>, opções, <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#29-regras">regras</a> e questões relacionadas à interação do usuário com o jogo, no entanto deixa bastante a desejar na questão de jogabilidade, pois apresenta uma jogabilidade complicada, que acaba comprometendo a diversão que o jogo deveria proporcionar. Já o Crab Ball [3] ao nosso ver é bastante ruim em relação a <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#8-menu">menus</a>, opções, <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#29-regras">regras</a> e interação com o usuário, mas possui uma jogabilidade mais ajustada proporcionando mais diversão e imersão ao jogador. Tendo em vista os pontos positivos e negativos citados acima ganhamos uma boa base para realização de uma introspecção.</p>
 
 ## 5. Referências
 
