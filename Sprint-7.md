@@ -13,6 +13,11 @@
 - Product Owner: Gabriela Moraes
 
 ## 2. Sprint Backlog
+- Terminar Documento de arquitetura
+- TS02 - Criar estrutura de sprites
+- TS03 - Criar estrutura de gerentes do jogo
+- TS04 - Adicionar o Main Loop
+- US13 - Definir classe personagem
 
 ## 3. Resultados da sprint
 
