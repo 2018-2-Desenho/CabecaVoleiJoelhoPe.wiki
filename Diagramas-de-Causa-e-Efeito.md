@@ -16,9 +16,9 @@
 
 ## 1. Introdução
 
-O diagrama de causa e efeito, mais conhecido como diagrama de ishikawa ou espinha de peixe, é uma ferramenta utilizada para a análise de dispersões no processo.
+<p align="justify">O diagrama de causa e efeito, mais conhecido como diagrama de ishikawa ou espinha de peixe, é uma ferramenta utilizada para a análise de dispersões no processo.
 Ele visa fazer as pessoas pensarem sobre causas e razões possíveis que fazem com que um problema ocorra.<br/>
-É uma das 7 ferramenta da qualidade utilizada para o gerenciamento do controle de qualidade e sua composição leva em consideração de que as causas do problemas podem ser classificadas em 6 tipos diferentes de causas principais que afetam os processos (Método, Máquina, Medida, Meio Ambiente, Mão-de-Obra, Material)
+É uma das 7 ferramenta da qualidade utilizada para o gerenciamento do controle de qualidade e sua composição leva em consideração de que as causas do problemas podem ser classificadas em 6 tipos diferentes de causas principais que afetam os processos (Método, Máquina, Medida, Meio Ambiente, Mão-de-Obra, Material)</p>
 
 ## 2. Diagramas de Causa e Efeito
 
