@@ -11,7 +11,7 @@ ___
 1. [Introdução](#1-introdução)
 2. [Cronogramas](#2-cronogramas)  
 2.1. [Versão 0.1](#21-versão-01)  
-2.2. [Versão 0.2](#22-versão-02)
+2.2. [Versão 0.2](#22-versão-02)  
 2.3. [Versão 0.3](#23-versão-03)  
 3. [Referências](#3-referências)
 
