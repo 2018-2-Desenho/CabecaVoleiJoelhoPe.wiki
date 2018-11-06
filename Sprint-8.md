@@ -27,11 +27,13 @@ Tarefas|Status
 US01 - Menu ||
 US02 - Selecionar Personagem ||
 US03 - Selecionar Arena ||
-US04 - Iniciar partida no Modo Multiplayer||
-US05 - Selecionar a opção "Configurações" no Menu||
-US06 - Selecionar a opção "Ajuda" no Menu||
-US07 - Selecionar a opção "Créditos" no Menu||
-US08 - Selecionar a opção de "Sair" no Menu||
+US04 - Selecionar a opção "Configurações" no Menu||
+US05 - Selecionar a opção "Ajuda" no Menu||
+US06 - Selecionar a opção "Créditos" no Menu||
+US07 - Selecionar a opção de "Sair" no Menu||
+US08 - Definir classes Character/Player||
+US09 - Definir classe Net||
+US09 - Definir classe Net||
 TS05 - Criar classe Game ||
 US13 - Definir classe personagem||
 
