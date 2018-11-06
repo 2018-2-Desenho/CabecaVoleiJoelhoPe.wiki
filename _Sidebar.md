@@ -59,8 +59,8 @@ ___
 - [[:heavy_check_mark: Sprint 4 | Sprint 4]]
 - [[:heavy_check_mark: Sprint 5 | Sprint 5]]
 - [[:heavy_check_mark: Sprint 6 | Sprint 6]]
-- [[:watch: Sprint 7 | Sprint 7]]
-- [[:x: Sprint 8 | Sprint 8]]
+- [[:heavy_check_mark: Sprint 7 | Sprint 7]]
+- [[:watch: Sprint 8 | Sprint 8]]
 - [[:x: Sprint 9 | Sprint 9]]
 
 ##### Documentos
