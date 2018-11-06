@@ -33,11 +33,11 @@ US06 - Selecionar a opção "Créditos" no Menu||
 US07 - Selecionar a opção de "Sair" no Menu||
 US08 - Definir classes Character/Player||
 US09 - Definir classe Net||
-US09 - Definir classe Net||
-TS05 - Criar classe Game ||
+US10 - Definir classe Ground||
+US11 - Definir classe Ball||
 US13 - Definir classe personagem||
-
-
+TS05 - Criar classe Game ||
+TS06 - Aplicar padrão de projeto Builder||
 
 
 
