@@ -19,6 +19,7 @@ ___
 ## 2. Diagramas de Classe
 ### Diagrama de domínio
 <p align="justify">Por ser um domínio desconhecido pela maioria da equipe, optou-se por iniciar pelo <i>diagrama de domínio</i>.</p>
+<p align="justify"><i>Autores:</i></p>
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V1.png)
 
