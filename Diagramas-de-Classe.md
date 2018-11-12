@@ -16,8 +16,10 @@ ___
 ## 1. Introdução
 <p align="justify">Opcional, descreve brevemente o documento.</p>
 
-## 2. Diagramas de Classe:
-<p align="justify">Tópicos do documento.</p>
+## 2. Diagramas de Classe
+### Diagrama de domínio
+<p align="justify">Por ser um domínio desconhecido pela maioria da equipe, optou-se por iniciar pelo <i>diagrama de domínio</i>.</p>
+![]()
 
 ## 3. Conclusão
 <p align="justify">Opcional, descreve brevemente as conclusões ou a importância do documento.</p>
