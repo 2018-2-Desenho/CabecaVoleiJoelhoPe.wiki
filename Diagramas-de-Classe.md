@@ -23,6 +23,16 @@ ___
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V1.png)
 
+### Versão 0.1
+<p align="justify"><i>Autores:</i></p>
+
+![](./img/diagramas_de_classe/Diagrama_de_Dominio_V2.png)
+
+### Versão 0.2
+<p align="justify"><i>Autores:</i></p>
+
+![](./img/diagramas_de_classe/Diagrama_de_Dominio_V3.png)
+
 ## 3. Conclusão
 <p align="justify">Opcional, descreve brevemente as conclusões ou a importância do documento.</p>
 
