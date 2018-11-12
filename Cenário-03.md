@@ -1,6 +1,7 @@
 ## Alterar o volume dos sons do jogo
 
 ## Objetivo:
+* Alterar o volume dos sons do jogo
 
 ## Contexto:
 * O usuário desligará o som do [jogo](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#16-jogo)
