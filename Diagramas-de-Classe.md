@@ -9,8 +9,7 @@ ___
 
 1. [Introdução](#1-introdução)
 2. [Diagramas de Classe](#2-diagramas-de-classe)
-3. [Conclusão](#3-conclusão)
-4. [Referências](#4-referências)
+3. [Referências](#3-referências)
 
 ___
 
@@ -34,8 +33,5 @@ ___
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V3.png)
 
-## 3. Conclusão
-<p align="justify">Opcional, descreve brevemente as conclusões ou a importância do documento.</p>
-
-## 4. Referências
+## 3. Referências
 >[1] - UML Diagrams.Disponível em: https://www.uml-diagrams.org/class-diagrams-overview.html. Acessado em 12/11/2018.
