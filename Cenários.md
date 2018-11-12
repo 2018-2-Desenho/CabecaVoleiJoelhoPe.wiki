@@ -7,6 +7,9 @@
 |11/09/2018|0.4|Adição do Cenário 13|Lucas Siqueira|
 |17/09/2018|0.5|Adição de Cenários 14, 15|Thiago Ferreira|
 |26/09/2018|0.6|Adição do Cenário 16|Lucas Siqueira|
+|12/11/2018|0.7|Termino Hyperlinkagem de todos os cenários com os léxicos.|Thiago Ferreira|
+|13/11/2018|0.8|Revisão Léxicos|Thiago Ferreira|
+
 
 
 ### Cenários
