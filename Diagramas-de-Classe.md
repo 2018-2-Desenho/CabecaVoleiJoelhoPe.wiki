@@ -2,6 +2,7 @@
 | Data | Versão | Descrição | Autor(es) |
 |:--:|:--:|:--:|:--:|
 | 05/11/2018 | 0.1 | Criação da página para os diagramas de classe| Lucas Lermen |
+| 12/11/2018 | 0.2 | Adição da Introdução| Gabriela Moraes |
 ___
 
 ## Sumário
@@ -14,7 +15,7 @@ ___
 ___
 
 ## 1. Introdução
-<p align="justify">Opcional, descreve brevemente o documento.</p>
+<p align="justify">É um diagrama estático da UML que reúne os elementos mais importantes de um sistema orientado a objetos. Nele são exibidos um conjunto de classes, interfaces e seus relacionamentos. As classes especificam tanto as propriedades quanto os comportamentos dos objetos.[1]</p>
 
 ## 2. Diagramas de Classe
 ### Diagrama de domínio
@@ -37,5 +38,4 @@ ___
 <p align="justify">Opcional, descreve brevemente as conclusões ou a importância do documento.</p>
 
 ## 4. Referências
-
-- Referencia 1
+>[1] - UML Diagrams.Disponível em: https://www.uml-diagrams.org/class-diagrams-overview.html. Acessado em 12/11/2018.
