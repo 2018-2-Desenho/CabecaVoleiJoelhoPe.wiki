@@ -4,7 +4,7 @@
 2. [Sprint Backlog](#2-sprint-backlog)
 3. [Resultados da sprint](#3-resultados-da-sprint)  
 3.1.[Fechamento da sprint](#31-fechamento-da-sprint)    
-3.2.[Retrospectiva](#32-retrospectiva)  
+3.2.[Retrospectiva](#32-retrospectiva-coletiva)  
 
 ## 1. Resumo
 
