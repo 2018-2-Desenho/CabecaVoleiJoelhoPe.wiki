@@ -60,8 +60,8 @@ ___
 - [[:heavy_check_mark: Sprint 5 | Sprint 5]]
 - [[:heavy_check_mark: Sprint 6 | Sprint 6]]
 - [[:heavy_check_mark: Sprint 7 | Sprint 7]]
-- [[:watch: Sprint 8 | Sprint 8]]
-- [[:x: Sprint 9 | Sprint 9]]
+- [[:heavy_check_mark:Sprint 8 | Sprint 8]]
+- [[:watch: Sprint 9 | Sprint 9]]
 
 ##### Documentos
 - [[:speech_balloon: Argumentação | Argumentação]]
