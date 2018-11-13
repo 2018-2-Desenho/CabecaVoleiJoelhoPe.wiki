@@ -22,20 +22,19 @@
 
 Tarefas|Status
 --|--
-US01 - Menu ||
-US02 - Selecionar Personagem ||
-US03 - Selecionar Arena ||
-US04 - Selecionar a opção "Configurações" no Menu||
-US05 - Selecionar a opção "Ajuda" no Menu||
-US06 - Selecionar a opção "Créditos" no Menu||
-US07 - Selecionar a opção de "Sair" no Menu||
-US08 - Definir classes Character/Player||
-US09 - Definir classe Net||
-US10 - Definir classe Ground||
-US11 - Definir classe Ball||
-US13 - Definir classe personagem||
-TS05 - Criar classe Game ||
-TS06 - Aplicar padrão de projeto Builder||
+US01 - Menu | Concluído|
+US02 - Selecionar Personagem |Concluído|
+US03 - Selecionar Arena |Concluído|
+US04 - Selecionar a opção "Configurações" no Menu|Concluído|
+US05 - Selecionar a opção "Ajuda" no Menu|Concluído|
+US06 - Selecionar a opção "Créditos" no Menu|Concluído|
+US07 - Selecionar a opção de "Sair" no Menu|Concluído|
+US08 - Definir classes Character/Player|Concluído|
+US09 - Definir classe Net|Concluído|
+US10 - Definir classe Ground|Concluído|
+US11 - Definir classe Ball|Concluído|
+TS05 - Criar classe Game |Concluído|
+TS06 - Aplicar padrão de projeto Builder|Não concluído|
 
 
 
