@@ -4,9 +4,7 @@
 2. [Sprint Backlog](#2-sprint-backlog)
 3. [Resultados da sprint](#3-resultados-da-sprint)  
 3.1.[Fechamento da sprint](#31-fechamento-da-sprint)  
-3.2.[Burndown](#32-burndown)  
-3.3.[Velocity](#33-velocity)  
-3.4.[Retrospectiva](#34-retrospectiva)  
+3.2.[Retrospectiva Coletiva](#32-retrospectiva-coletiva)  
 
 ## 1. Resumo
 
@@ -41,17 +39,5 @@ TS06 - Aplicar padrão de projeto Builder||
 
 
 
-### 3.4 Retrospectiva
-
-|Membro|Pontos Positivos|Pontos Negativos|Sugestões de melhoria|
-|---|------|-----|---|
-|Eduardo Brasil||||
-|Gabriela Moraes||||
-|Guilherme Marques||||
-|Lucas Lermen||||
-|Lucas Penido||||
-|Lucas Pereira||||
-|Lucas Siqueira||||
-|Paulo Victor||||
-|Thiago Ferreira|||||
-
+### 3.2 Retrospectiva Coletiva
+<p align="justify"></p>
