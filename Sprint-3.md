@@ -1,7 +1,3 @@
-## Sumário
-
-1. [Resumo](#1-resumo)
-
 ## 1. Resumo
 
 - Período: 01/10-08/10  
