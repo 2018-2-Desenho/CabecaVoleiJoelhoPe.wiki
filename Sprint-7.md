@@ -30,20 +30,10 @@ Tarefas|Status
 Terminar Documento de arquitetura| Concluído|
 TS02 - Criar estrutura de sprites| Concluído|
 TS03 - Criar estrutura de gerentes do jogo| Concluído|
-TS04 - Adicionar o Main Loop||
+TS04 - Adicionar o Main Loop|Concluído|
 US13 - Definir classe personagem| Não Concluído|
 
-### 3.2 Retrospectiva
+### 3.2 Retrospectiva Coletiva
+<p align="justify"></p>
 
-|Membro|Pontos Positivos|Pontos Negativos|Sugestões de melhoria|
-|---|------|-----|---|
-|Eduardo Brasil||||
-|Gabriela Moraes||||
-|Guilherme Marques||||
-|Lucas Lermen||||
-|Lucas Penido||||
-|Lucas Pereira||||
-|Lucas Siqueira||||
-|Paulo Victor||||
-|Thiago Ferreira|||||
 
