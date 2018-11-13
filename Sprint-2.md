@@ -15,7 +15,7 @@
 ## 2. Sprint Backlog
 - [[Plano de Gerenciamento de Custos | Plano-de-Gerenciamento-de-Custos]]
 - [[Documento de Arquitetura | Documento de Arquitetura]]
-- [[Diagrama de Domínio | Diagrama de Domínio]]
+- [[Diagrama de Domínio | Diagramas de Classe]]
 
 ## 3. Resultados da sprint
 
