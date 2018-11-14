@@ -34,6 +34,6 @@ TS04 - Adicionar o Main Loop|Concluído|
 US13 - Definir classe personagem| Não Concluído|
 
 ### 3.2 Retrospectiva Coletiva
-<p align="justify"></p>
+<p align="justify">A equipe retomou o desenvolvimento do projeto conforme o que havia sido decidido na reunião realizada na Sprint 7. Como ponto positivo, foram entregues tarefas que eram extremamente relevantes para o projeto. Houve uma ponto negativo pois uma história não foi entregue.</p>
 
 
