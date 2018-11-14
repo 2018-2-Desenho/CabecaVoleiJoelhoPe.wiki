@@ -39,4 +39,4 @@ TS06 - Aplicar padrão de projeto Builder|Não concluído|
 
 
 ### 3.2 Retrospectiva Coletiva
-<p align="justify"></p>
+<p align="justify">A equipe entregou histórias de alta importância e o projeto começou a tomar forma, porém novamente uma história não foi entregue e a mesma era também relevante ao projeto. A equipe precisa otimizar o planejamento e os prazos.</p>
