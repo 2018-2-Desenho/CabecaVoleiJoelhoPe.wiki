@@ -90,7 +90,7 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 - Suporte somente para computador (PC);
 
-- Suporte para sistemas operacionais: Windows e Linux;
+- Suporte somente para plataforma Windows;
 
 - A aplicação deve suportar dois jogadores jogando simultaneamente;
 
