@@ -78,8 +78,6 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 - A camada de **apresentação**, focada em aspectos dos menus da aplicação.  
 
-<p align="justify">Entre a model e a camada de apresentação existe uma classe Game que não está em nenhuma camada por possuir características tanto de apresentação como de modelagem.</p>
-
 # 3. Metas e Restrições de Arquitetura
 
 - Desenvolver o jogo em Java na versão JDK8;
@@ -136,9 +134,11 @@ As versões do diagrama de classes podem ser vizualizadas [aqui](https://github.
 
 <p align="justify">Tem como vantagens a reutilização de camadas, as dependências tendem a permanecer locais minimizando os impactos entre camadas, flexibilização para organizar multi-níveis de abstração e é um modelo que permite trabalhar com sistemas de dinâmicas complexas. Porém, também possui desvantagens, a principal seria o "cascateamento" de alterações para as camadas superiores, quando o comportamento de uma camada inferior sofre adaptações e/ou mudanças e/ou adequações.[3]</p>
 
-<p align="justify">A arquitetura do projeto é divida em 3 camadas sendo elas: </p>
+<p align="justify">A arquitetura do projeto é divida em 4 camadas sendo elas: </p>
 
 - Apresentação: será responsável por qualquer serviço de apresentação e interface gráfica do Usuário;
+
+- Game: será responsável por tudo que é necessário para executar a partida;
 
 - Model: será responsável pela modelagem dos elementos a ser exibida para o usuário;
 
@@ -149,7 +149,7 @@ As versões do diagrama de classes podem ser vizualizadas [aqui](https://github.
 
 <p align="justify">Esse conceito faz parte das diretrizes do estilo arquitetural N-Camadas. A arquitetura relaxada acontece quando há a necessidade de uma camada superior depender de mais de uma camada inferior.[4]</p>
 
-<p align="justify">A arquitetura utilizada no projeto configura um caso de arquitetura relaxada. Em razão da camada de Apresentação depender da camada Util e da Classe Game, e a mesma depende das camadas Util e Model.</p>
+<p align="justify">A arquitetura utilizada no projeto configura um caso de arquitetura relaxada. Em razão da camada de Apresentação depender das camadas Game e Util, e a Game depende das camadas Util e Model.</p>
 
 # 6. Tamanho e Desempenho
 
