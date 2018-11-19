@@ -68,13 +68,15 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 # 2. Representação da Arquitetura
 
-<p align="justify">A realização projeto proposto se apoia na utilização unicamente de Java com apoio de algumas bibliotecas da linguagem para auxiliar com questões como a física da bola e dos jogadores. A arquitetura do jogo consiste de três camadas: </p>
+<p align="justify">A realização projeto proposto se apoia na utilização unicamente de Java com apoio de algumas bibliotecas da linguagem para auxiliar com questões como a física da bola e dos jogadores. A arquitetura do jogo consiste de quatro camadas: </p>
 
-- A util, com códigos de terceiros e/ou classes que podem ser aproveitadas em outros projetos;
+- A **util**, com códigos de terceiros e/ou classes que podem ser aproveitadas em outros projetos;
   
-- A model, com classes utilizadas para realizar a modelagem dos elementos do jogo;  
+- A **model**, com classes utilizadas para realizar a modelagem dos elementos do jogo; 
 
-- A camada de apresentação, focada em aspectos dos menus da aplicação.  
+- A **game**, com classes responsáveis pela execução da partida e seus auxiliares;  
+
+- A camada de **apresentação**, focada em aspectos dos menus da aplicação.  
 
 <p align="justify">Entre a model e a camada de apresentação existe uma classe Game que não está em nenhuma camada por possuir características tanto de apresentação como de modelagem.</p>
 
