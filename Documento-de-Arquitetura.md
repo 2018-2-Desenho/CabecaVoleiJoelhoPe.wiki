@@ -10,6 +10,7 @@
 | 03/11/2018 | 0.7 | Representação da arquitetura (Tópico 2)| Lucas Lermen |
 | 04/11/2018 | 0.8 | Estilo arquitetural stand alone(Tópico 5.2), arquitetura relaxada (Tópico 5.4), em camadas (Tópico 5.2) e refatoração do tópico 3 e 7| Gabriela Moraes |
 | 05/11/2018 | 0.9 | Visão Lógica (Tópico 4), Visão geral da Visão de Implementação (Tópico 5.1) e Tamanho e desempenho(Tópico 6)| Lucas Lermen |
+| 19/11/2018 | 1.0 | Refatoração dos tópicos Representação da Arquitetura (Tópico 2), Metas e  e Tamanho e desempenho(Tópico 6)| Gabriela Moraes |
 
 ## Sumário
 
