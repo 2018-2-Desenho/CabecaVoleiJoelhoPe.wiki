@@ -109,7 +109,16 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 ## 4.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
+### Versão 01.
+Autores: Gabriela Moraes e Lucas Lermen
+
 ![](./img/diagramas/DiagramaPacotes.png)
+
+### Versão 02.
+Autores: Gabriela Moraes e Lucas Lermen
+
+![](./img/diagramas/DiagramaPacotesV2.png)
+
 
 ## 4.2.1 Classes
 
