@@ -12,7 +12,7 @@
 3. [Referências](#3-referências)
 
 ## 1. Introdução
-<p align="justify"></p>
+<p align="justify">São artefatos de desenvolvimento utilizados em sistemas geridos segundo metodologias ágeis e que descrevem de maneira simples uma funcionalidade a partir do ponto de vista do usuário. Utilizadas para organizar requisitos com foco nos objetivos do usuário e como o sistema alcança esses objetivos, e para fracionar os requisitos tornando a estimativa do esforço para realizar aquele objetivo mais fácil. Devem ser curtas, simples e claras. [1]</p>
 
 ## 2. Histórias de Usuário
 ## US01  -  Menu
@@ -173,4 +173,4 @@
 
 
 ## 3. Referências
-- [1] 
+- [1] PRIMO, Glauco. Disponível em: http://blog.myscrumhalf.com/2011/10/user-stories-o-que-sao-como-usar/. Acessado em 20/11/2018.
