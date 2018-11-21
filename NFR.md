@@ -37,6 +37,11 @@ Primeira versão feita no papel <br/>
 
 [Imagem Ampliada](https://drive.google.com/file/d/16oyvX8IMPNUKU2lNYslqNvoHuEGFIr88/view?usp=sharing)
 
+### 2.3. Versão 0.3
+Essa versão retrata o que conseguimos seguir do que foi planejado nas versões anteriores. 
+
+![NFR - Versão 0.3](./img/NFR/NFR-JOGOATT.png)
+
 ## 3. Ferramenta Utilizada
 
 Ferramenta utilizada foi o Star UML disponível no link: 
