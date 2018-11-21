@@ -1,5 +1,3 @@
-﻿Imagem
-
 <p align="justify">Bem vindos a Wiki do <i>CabecaVoleiJoelhoPe</i>! É um jogo de futevôlei em Java desenvolvido para a matéria de Arquitetura e Desenho de Software da Universidade de Brasília(UnB) campus Gama(FGA).</p>
 
 ### Equipe
