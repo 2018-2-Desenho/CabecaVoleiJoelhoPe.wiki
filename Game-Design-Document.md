@@ -16,6 +16,7 @@
 | 24/09/2018 | 1.1 | Adição dos créditos | Lucas Lermen |
 | 24/09/2018 | 1.2 | Atualização tópico 4.2| Lucas Siqueira |
 | 26/09/2018 | 1.3 | Adição tópico 1.7| Lucas Siqueira |
+| 20/11/2018 | 1.4 | Ajustes no tópico 1.3, 4.3.2, 4.3.3| Gabriela Moraes|
 ___
 
 # 1. Visão Geral
@@ -48,6 +49,8 @@ O jogador só poderá realizar 3 toques na bola e partida será encerrada ao se 
 ## 1.3 Plataformas Almejadas
 
 Windows e Linux.
+
+<p align="justify">Foi detectada uma restrição na plataforma Linux, logo a plataforma almejada será o sistema operacional Windows</p>
 
 ## 1.4 Modelo de monetização
 <p align ="justify"> A monetização do projeto não será realizada, pois o mesmo será feito para a disciplina de Desenho e Arquitetura de Software, sendo assim será distribuído gratuitamente. </p>
@@ -128,7 +131,7 @@ Estas colisões são:
 * Com o teto
 <p align ="justify"> A colisão com a parte superior da rede causará o efeito de retardamento na velocidade da bola e desvio de direção, de forma que, caso a bola atinja a parte inferior da rede esta terá seu movimento no eixo X interrompido e estará sujeita à força gravitacional do jogo.
 Com relação às colisões com os jogadores/seus personagens , ocorrerá um aumento considerável de velocidade por parte do projétil, lançando-o na direção perpendicular à qual atingiu o personagem.
-Nas colisões com o chão, haverá um retardamento no eixo X e Y, apesar de não interromper o movimento, a bola se moverá de forma a kickar até seu movimento cessar ou terá o movimento interrompido após 2 segundos caso esta continue a se mover.
+Nas colisões com o chão, haverá um retardamento no eixo X e Y, apesar de não interromper o movimento, a bola se moverá de forma a quicar até seu movimento cessar ou terá o movimento interrompido após 2 segundos caso esta continue a se mover.
 As paredes causarão um efeito de desvio de acordo com o ângulo de colisão, refletindo o projétil com aproximadamente a mesma força com que este atingiu a mesma. 
 A colisão com o teto causará um pequeno aumento na força com que o projétil atingiu o mesmo, devido à simulação de efeito de gravidade, refletindo o projétil da mesma forma que a parede, de acordo com o ângulo.
  </p>
@@ -171,10 +174,11 @@ A princípio o jogo não contará com editor de níveis
 <p align="justify">O ambiente será estático.</p>
 
 ### 4.3.2 Animação do Jogador
-<p align="justify">Os personagens possuirão a animação de chutar a bola.</p>
+<p align="justify">Os personagens possuirão as animações de parado, pulando, correndo e caindo.</p>
 
 ### 4.3.3 Animação dos personagens não jogáveis
 <p align="justify">Os personagens não jogáveis estarão somente no modo single-player e também possuirão a animação de chutar a bola.</p>
+<p align="justify">Devido à não implementação do modo single-player, o jogo não terá personagem não jogáveis.</p>
 
 # 5. Créditos
 Baseado no template criado por:
