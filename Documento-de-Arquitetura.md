@@ -107,6 +107,8 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 # 4. Visão de Casos de Uso
 
+![](./img/diagrama_de_caso_de_uso/Diagrama_de_caso_de_uso01.png)
+
 ## 4.1. Especificação Resumida  
 
 # 5. Visão Lógica
@@ -134,6 +136,8 @@ As versões do diagrama de classes podem ser vizualizadas [aqui](https://github.
 
 
 # 6. Visão de Implantação
+
+![](./img/diagrama_de_implatacao/Diagrama_de_implantacao01.png)
 
 # 7. Visão de Implementação
 
