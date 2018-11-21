@@ -1,3 +1,9 @@
+## Alteração no escopo
+
+<p align="justify">O presente documento foi confeccionado baseado no escopo inicial e durante o desenvolvimento foram realizadas alterações desse escopo. Para verificá-las <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Justificativa">clique aqui</a></p>
+
+## Histórico de Versão
+
 |Data|Versão|Descrição|Autor|
 |----|------|---------|-----|
 |04/09/2018|0.1|Criação do Documento|Thiago Ferreira|
