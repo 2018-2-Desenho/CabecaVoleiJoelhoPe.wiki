@@ -4,15 +4,13 @@
 2. [Sprint Backlog](#2-sprint-backlog)
 3. [Resultados da sprint](#3-resultados-da-sprint)  
 3.1.[Fechamento da sprint](#31-fechamento-da-sprint)  
-3.2.[Burndown](#32-burndown)  
-3.3.[Velocity](#33-velocity)  
-3.4.[Retrospectiva](#34-retrospectiva)  
+3.2.[Retrospectiva](#32-retrospectiva)  
 
 ## 1. Resumo
 
-- Período: -----
-- Scrum master: -----
-- Product Owner: ----
+- Período: 12/11/2018 - 22/11/2018
+- Scrum master: Lucas Lermen
+- Product Owner: Gabriela Moraes
 
 ## 2. Sprint Backlog
 
@@ -26,15 +24,8 @@ Tarefas|Status
 --|--
 ||
 
-### 3.2 _Burndown_
 
-
-
-### 3.3 _Velocity_
-
-
-
-### 3.4 Retrospectiva
+### 3.2 Retrospectiva
 
 |Membro|Pontos Positivos|Pontos Negativos|Sugestões de melhoria|
 |---|------|-----|---|
