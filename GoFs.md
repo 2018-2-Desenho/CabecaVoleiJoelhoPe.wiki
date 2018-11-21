@@ -12,12 +12,12 @@ Os GoF's são padrões documentados no livro escrito em 1995 pela gangue de quat
 
 
 # Padrões Aplicados no Projeto
-* [Builder](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/GoFs/_edit#builder)
-* [State](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/GoFs/_edit#state)
-* [Singleton](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/GoFs/_edit#singleton)
-* [Flyweight](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/GoFs/_edit#flyweight)
-* [Observer](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/GoFs/_edit#observer)
-* [Strategy](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/GoFs/_edit#strategy)
+* [Builder](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/GoFs#builder)
+* [State](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/GoFs#state)
+* [Singleton](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/GoFs#singleton)
+* [Flyweight](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/GoFs#flyweight)
+* [Observer](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/GoFs#observer)
+* [Strategy](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/GoFs#strategy)
 ## Builder
 ## State
 ## Singleton
