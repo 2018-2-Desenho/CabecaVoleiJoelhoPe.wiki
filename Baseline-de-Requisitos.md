@@ -14,9 +14,10 @@
 3. [Referências](#3-referências)
 
 ## 1. Introdução
-<p align="justify"></p>
+<p align="justify">Uma baseline é uma 'imagem' de uma versão de cada artefato no repositório do projeto. Ela funciona como um padrão oficial básico para os trabalhos subsequentes. É criada pelos seguintes motivos: reprodutibilidade, rastreabilidade e elaboração de relatórios. [1]</p>
+<p align="justify">Reprodutibilidade é a capacidade de retroceder no tempo e reproduzir determinado release de um sistema de software ou determinado ambiente de desenvolvimento do projeto. A rastreabilidade estabelece o relacionamento entre predecessor e sucessor nos artefatos do projeto. Sua finalidade é garantir que o design atenda aos requisitos, o código implemente o design e os executáveis sejam criados com o código correto. A elaboração de relatórios baseia-se na comparação do conteúdo das baselines. A comparação de baselines ajuda na depuração e criação de notas de release. [1]</p>
 
 ## 2. Baseline de Requisitos
 
 ## 3. Referências
-- [1] 
+- [1] FUNPAR. Conceitos:  Criação de uma Baseline. Disponivel em <http://www.funpar.ufpr.br:8080/rup/process/workflow/conf_mgt/co_basel.htm> Acesso em 21 NOV 2018. 
