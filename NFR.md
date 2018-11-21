@@ -38,7 +38,7 @@ Primeira versão feita no papel <br/>
 [Imagem Ampliada](https://drive.google.com/file/d/16oyvX8IMPNUKU2lNYslqNvoHuEGFIr88/view?usp=sharing)
 
 ### 2.3. Versão 0.3
-Essa versão retrata na coloração vermelha o que não seguimos do que foi planejado nas versões anteriores, devido a redução do escopo do projeto. 
+Essa versão retrata na coloração vermelha o que não seguimos do que foi planejado nas versões anteriores devido a redução do escopo do projeto. 
 
 ![NFR - Versão 0.3](./img/NFR/NFR-JOGOATT.jpg)
 
