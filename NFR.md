@@ -4,6 +4,7 @@ Data|Descrição|Versão|Autor(es)
 18/09/2018|0.1|Criação do documento| Paulo Victor Lopes
 18/09/2018|0.2|Inclusão do NFR 0.1| Lucas Siqueira, Paulo Victor Lopes
 18/09/2018|0.3|Inclusão do NFR 0.2| Lucas Siqueira, Paulo Victor Lopes
+21/11/2018|0.4|Inclusão do NFR 0.3| Lucas Siqueira
 
 ___
 
