@@ -146,6 +146,8 @@ Autores: Gabriela Moraes
 
 ![](./img/diagrama_de_implatacao/Diagrama_de_implantacao01.png)
 
+<p align="justify">As setas em vermelho destacam a comunicação que não está funcionando.</p>
+
 # 7. Visão de Implementação
 
 ## 7.1. Visão Geral
