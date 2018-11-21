@@ -56,10 +56,8 @@ Windows e Linux.
 <p align ="justify"> A monetização do projeto não será realizada, pois o mesmo será feito para a disciplina de Desenho e Arquitetura de Software, sendo assim será distribuído gratuitamente. </p>
 
 ## 1.5 Escopo do Projeto
-### 1.5.1 Escala de Tempo do Jogo
 
-
-### 1.5.2 Tamanho do Time
+### 1.5.1 Tamanho do Time
 <p align ="justify">São 8 membros:</p>
 
  * Eduardo Brasil - Programação;
