@@ -3,6 +3,7 @@
 |:--:|:--:|:--:|:--:|
 | 21/11/2018 | 0.1 | Criação do documento | Gabriela Moraes |
 
+## Restrição na plataforma Linux
 
 ## Retirada do modo Single-Player
 
