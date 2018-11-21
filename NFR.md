@@ -19,9 +19,7 @@ ___
 
 ## 1. Introdução
 
-Trata-se de um framework conceitual para condução da Engenharia de Requisitos
-orientada aos requisitos não funcionais, com uma extensão que apoia suposições
-para avaliação de satisfação das metas-flexíveis.
+<p align="justify">Trata-se de um framework conceitual para condução da Engenharia de Requisitos orientada aos requisitos não funcionais, com uma extensão que apoia suposições para avaliação de satisfação das metas-flexíveis.
 
 ## 2. NFR's
 
@@ -39,7 +37,7 @@ Primeira versão feita no papel <br/>
 [Imagem Ampliada](https://drive.google.com/file/d/16oyvX8IMPNUKU2lNYslqNvoHuEGFIr88/view?usp=sharing)
 
 ### 2.3. Versão 0.3
-Essa versão retrata, em vermelho, as funcionalidades do escopo inicial que não foram implementadas em vista da falta de tempo hábil. 
+<p align="justify">Essa versão retrata, em vermelho, as funcionalidades do escopo inicial que não foram implementadas em vista da falta de tempo hábil. 
 
 ![NFR - Versão 0.3](./img/NFR/NFR-JOGOATT.jpg)
 
