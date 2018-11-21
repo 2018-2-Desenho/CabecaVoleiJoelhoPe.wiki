@@ -50,6 +50,7 @@ ___
 ___
 #### Iniciativas Extras
 - [[:speech_balloon: Argumentação | Argumentação]]
+- [[:speech_balloon: Justificativa | Justificativa]]
 ___
 ##### Sprints
 - [[:heavy_check_mark: Sprint 0/Pré-Fase | Sprint 0]]
