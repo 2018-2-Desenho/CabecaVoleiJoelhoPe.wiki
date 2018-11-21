@@ -12,6 +12,7 @@
 | 05/11/2018 | 0.9 | Visão Lógica (Tópico 4), Visão geral da Visão de Implementação (Tópico 5.1) e Tamanho e desempenho(Tópico 6)| Lucas Lermen |
 | 19/11/2018 | 1.0 | Refatoração dos tópicos Representação da Arquitetura (Tópico 2), Metas e Restrições de Arquitetura(Tópico 3), Em Camadas (Tópico 5.3) e Arquitetura relaxa (Tópico 5.4)| Gabriela Moraes |
 | 19/11/2018 | 1.1 | Versão 0.2 do diagrama de pacotes| Lucas Lermen |
+| 21/11/2018 | 1.2 | Adicionando diagramas de casos de uso e implantação| Gabriela Moraes |
 
 ## Sumário
 
@@ -107,6 +108,8 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 # 4. Visão de Casos de Uso
 
+Autores: Gabriela Moraes e Lucas Lermen
+
 ![](./img/diagrama_de_caso_de_uso/Diagrama_de_caso_de_uso01.png)
 
 ## 4.1. Especificação Resumida  
@@ -136,6 +139,8 @@ As versões do diagrama de classes podem ser vizualizadas [aqui](https://github.
 
 
 # 6. Visão de Implantação
+
+Autores: Gabriela Moraes
 
 ![](./img/diagrama_de_implatacao/Diagrama_de_implantacao01.png)
 
