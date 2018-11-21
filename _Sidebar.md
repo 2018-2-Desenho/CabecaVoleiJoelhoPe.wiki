@@ -49,7 +49,7 @@ ___
 - [[:books: Documento de Arquitetura | Documento-de-Arquitetura]]
 ___
 #### Iniciativas Extras
-
+- [[:speech_balloon: Argumentação | Argumentação]]
 ___
 ##### Sprints
 - [[:heavy_check_mark: Sprint 0/Pré-Fase | Sprint 0]]
@@ -64,7 +64,7 @@ ___
 - [[:watch: Sprint 9 | Sprint 9]]
 
 ##### Documentos
-- [[:speech_balloon: Argumentação | Argumentação]]
+
 
 ##### Modelos
 - [[:book: Modelo de Ata de Reunião | Modelo de Ata de Reunião ]]
