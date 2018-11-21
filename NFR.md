@@ -37,7 +37,7 @@ Primeira versão feita no papel <br/>
 [Imagem Ampliada](https://drive.google.com/file/d/16oyvX8IMPNUKU2lNYslqNvoHuEGFIr88/view?usp=sharing)
 
 ### 2.3. Versão 0.3
-<p align="justify">Essa versão retrata, em vermelho, as funcionalidades do escopo inicial que não foram implementadas em vista da falta de tempo hábil. 
+<p align="justify">Essa versão retrata, em vermelho, as funcionalidades do escopo inicial que não foram implementadas em vista dos diversos contratempos sofridos durante o desenvolvimento. 
 
 ![NFR - Versão 0.3](./img/NFR/NFR-JOGOATT.jpg)
 
