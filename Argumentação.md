@@ -4,6 +4,7 @@
 | Data | Versão | Descrição | Autor(es) |
 |-|-|-|-|
 | 26/08/2018 | 0.1 | Criação do documento | Guilherme Marques e Lucas Lermen |
+| 26/08/2018 | 0.2 | Adição da argumentação de linguagem | Guilherme Marques e Lucas Lermen |
 
 ___
 
@@ -24,7 +25,7 @@ ___
 ## 2. Argumentações
 
 Algumas argumentações:
- * [[Argumentação da Linguagem | ArgumentaçãoLinguagem]]
+ * [[Argumentação da Linguagem | Argumentação Linguagem]]
 
 ## 3. Conclusão
 <p align="justify"></p>
