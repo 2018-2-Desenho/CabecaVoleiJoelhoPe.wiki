@@ -1,3 +1,7 @@
+## Alteração no escopo
+
+<p align="justify">O presente documento foi confeccionado baseado no escopo inicial e durante o desenvolvimento foram realizadas alterações no mesmo. Para verificá-las  <a href="">clique aqui</a> </p>
+
 ## Histórico de Revisão
 
 
@@ -28,6 +32,7 @@ O tema do jogo é o esporte [futevôlei](https://github.com/2018-2-Desenho/Cabec
 
 #### Cenário 
 O Cenário do jogo se passa em uma arena que conta com quadra similar a de futevôlei. O jogo contará com opção [multiplayer](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#4-multiplayer), composta de uma disputa entre dois jogadores humanos e modo [singleplayer](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#5-single-player), formado pela [carreira](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#30-carreira), onde estará presente o desbloqueio de [personagens](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#9-personagens). 
+
 
 #### Gênero
 O jogo pode ser classificado dentro do gênero de esportes pois o mesmo tem elementos do [futevôlei](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#7-futevolei).
