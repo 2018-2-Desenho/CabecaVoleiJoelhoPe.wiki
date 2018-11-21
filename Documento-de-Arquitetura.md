@@ -23,18 +23,21 @@
 1.5. [Visão Geral](#15-visão-geral)  
 2. [Representação da Arquitetura](#2-representação-da-arquitetura)  
 3. [Metas e Restrições de Arquitetura](#3-metas-e-restrições-de-arquitetura)  
-4. [Visão Lógica](#4-visão-lógica)  
-4.1. [Visão Geral](#41-visão-geral)  
-4.2. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#42-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)  
-4.2.1 [Classes](#421-classes)  
-5. [Visão de Implementação](#5-visão-de-implementação)  
-5.1 [Visão Geral](#51-visão-geral)  
-5.2 [Stand Alone](#52-stand-alone)  
-5.3 [Em Camadas](#53-em-camadas)    
-5.4 [Arquitetura Relaxada](#54-arquitetura-relaxada)  
-6. [Tamanho e Desempenho](#6-tamanho-e-desempenho)  
-7. [Qualidade](#7-qualidade)  
-8. [Referências Bibliográficas](#8-referências-bibliográficas)
+4. [Visão de Casos de Uso](#4-visão-de-casos-de-uso)  
+4.1. [Especificação Resumida](#41-especificação-resumida)  
+5. [Visão Lógica](#5-visão-lógica)  
+5.1. [Visão Geral](#51-visão-geral)  
+5.2. [Pacotes de Design Significativos do Ponto de Vista da Arquitetura](#52-pacotes-de-design-significativos-do-ponto-de-vista-da-arquitetura)  
+5.2.1 [Classes](#521-classes)  
+6. [Visão de Implantação](#6-visão-de-implantação)
+7. [Visão de Implementação](#7-visão-de-implementação)  
+7.1 [Visão Geral](#71-visão-geral)  
+7.2 [Stand Alone](#72-stand-alone)  
+7.3 [Em Camadas](#73-em-camadas)    
+7.4 [Arquitetura Relaxada](#74-arquitetura-relaxada)  
+8. [Tamanho e Desempenho](#8-tamanho-e-desempenho)  
+9. [Qualidade](#9-qualidade)  
+10. [Referências Bibliográficas](#10-referências-bibliográficas)
 
 ## 1. Introdução
 
@@ -102,13 +105,17 @@ Este documento traz de maneira detalhada e ordenada as soluções desenvolvidas 
 
 - A aplicação deve ser desenvolvida em aproximadamente 5 meses.
 
-# 4. Visão Lógica
+# 4. Visão de Casos de Uso
 
-## 4.1. Visão Geral
+## 4.1. Especificação Resumida  
+
+# 5. Visão Lógica
+
+## 5.1. Visão Geral
 
 <p align="justify">As principais classes do ponto de vista da arquitetura do software e as implementações das funcionalidades são divididas pacotes que representam as camadas da aplicação. A divisão em pacotes está representada no diagrama abaixo.</p>
 
-## 4.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
+## 5.2. Pacotes de Design Significativos do Ponto de Vista da Arquitetura
 
 ### Versão 0.1
 Autores: Gabriela Moraes e Lucas Lermen
@@ -121,17 +128,20 @@ Autores: Gabriela Moraes e Lucas Lermen
 ![](./img/diagramas/DiagramaPacotesV2.png)
 
 
-## 4.2.1 Classes
+## 5.2.1 Classes
 
 As versões do diagrama de classes podem ser vizualizadas [aqui](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Diagramas-de-Classe).
 
-# 5. Visão de Implementação
 
-## 5.1. Visão Geral
+# 6. Visão de Implantação
+
+# 7. Visão de Implementação
+
+## 7.1. Visão Geral
 
 <p align="justify">A arquitetura do software em questão está baseada em um modelo de arquitetura relaxada baseada camadas, juntamente com o Stand Alone. Devido a simplicidade do projeto, esses dois estilos arquiteturais utilizados de maneira híbrida se encaixam adequadamente ao escopo do mesmo.</p>
 
-## 5.2. Stand Alone
+## 7.2. Stand Alone
 
 <p align="justify">É um estilo arquitetural que visa a simplicidade e sua utilização é voltada para projetos simples pois quando o projeto possui maior complexidade, esse estilo se torna bastante limitado.</p>
 
@@ -139,7 +149,7 @@ As versões do diagrama de classes podem ser vizualizadas [aqui](https://github.
 
 <p align="justify">Esse estilo arquitetural foi escolhido para o desenvolvimento do Cabeça Vôlei Joelho e Pé. Pois o jogo é um projeto simples, com baixo grau de complexidade que não envolve terceiros e é autossuficiente. Características essas que configuram o padrão stand alone.</p>
 
-## 5.3. Em Camadas
+## 7.3. Em Camadas
 
 <p align="justify">É um estilo arquitetural utilizado para modelar a interface dos subsistemas, organizar o sistema em um conjunto de camadas onde cada uma fornece um conjunto de serviços, apoiar o desenvolvimento incremental de subsistemas em diferentes camadas, outra característica seria que uma camada ao sofrer uma alteração afeta apenas a camada adjacente, normalmente. [2]</p>
 
@@ -156,21 +166,22 @@ As versões do diagrama de classes podem ser vizualizadas [aqui](https://github.
 - Util: será responsável pelo gerenciamento de vários pontos da aplicação. Classes podem ser reaproveitadas e estendidas para outros projetos. 
 
 
-## 5.4. Arquitetura Relaxada
+## 7.4. Arquitetura Relaxada
 
 <p align="justify">Esse conceito faz parte das diretrizes do estilo arquitetural N-Camadas. A arquitetura relaxada acontece quando há a necessidade de uma camada superior depender de mais de uma camada inferior.[4]</p>
 
 <p align="justify">A arquitetura utilizada no projeto configura um caso de arquitetura relaxada. Em razão da camada de Apresentação depender das camadas Game e Util, e a Game depende das camadas Util e Model.</p>
 
-# 6. Tamanho e Desempenho
+
+# 8. Tamanho e Desempenho
 
 <p align="justify">A aplicação será pequena e bastante simples, sem a utilização de requisições externas para funcionar. Devido a esses fatores, juntamente com o fato de rodar localmente , essa aplicação não tende a sofrer muitas quedas de desempenho, inclusive em máquinas com menor poder de processamento. </p>
 
-# 7. Qualidade
+# 9. Qualidade
 
 <p align="justify">A arquitetura utilizada contribui em diversos aspectos. A camada Util com códigos de terceiros e/ou classes que podem ser aproveitadas em outros projetos possibilita a extensibilidade e reaproveitamento de código da aplicação. Por utilizar o estilo stand alone, a aplicação é autossuficiente, não depende de terceiros, é offline, o que contribui para a segurança e confiabilidade, ademais a arquitetura escolhida também pode trazer algumas desvantagens pois se a camada inferior sofre alterações, as camadas que são dependentes da mesma terão que sofrer alterações, ou seja, a arquitetura possui um alto acoplamento, já no quesito portabilidade, a mesma juntamente com a linguagem escolhida é um fator limitante pois a aplicação suporta apenas a plataforma PC.</p>
 
-## 8. Referências Bibliográficas
+# 10. Referências Bibliográficas
 >[1] - Slide 19 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018<br>
 >[2] - Slide 50 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018<br>
 >[3] - Slide 55 e 56 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018<br>
