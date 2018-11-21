@@ -14,4 +14,4 @@ ___
 ## Versão 0.2
 ![](./img/diagrama_metodologia/diagrama_metodologia02.png)
 
-[Imagem Ampliada](https://drive.google.com/file/d/1ere-C87bUC2N9BG5RECWDmZbYWMye0eQ/view?usp=sharing)
+[Imagem Ampliada](https://drive.google.com/file/d/18tMYilLCf2KDCz7QxxzSEWXHjQ0FN9-Z/view)
