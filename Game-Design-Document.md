@@ -17,6 +17,7 @@
 | 24/09/2018 | 1.2 | Atualização tópico 4.2| Lucas Siqueira |
 | 26/09/2018 | 1.3 | Adição tópico 1.7| Lucas Siqueira |
 | 20/11/2018 | 1.4 | Ajustes no tópico 1.3, 4.3.2, 4.3.3| Gabriela Moraes|
+| 20/11/2018 | 1.5 | Tópico 1.8| Gabriela Moraes e Lucas Lermen|
 ___
 
 # 1. Visão Geral
@@ -80,7 +81,7 @@ Windows e Linux.
 <p align ="justify"> Você gosta de <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/L%C3%A9xicos#7-futevolei">futevôlei</a>? É uma pessoa competitiva?  Está á procura de diversão sem sair de casa? Então Cabeça Volei Joelho Pé é o jogo certo para você. </p>
 
 ## 1.8 Descrição do Projeto:
-<p align ="justify">  </p>
+<p align ="justify">Jogo de futevôlei realizado durante a disciplina de Arquitetura e Desenho de Software da Universidade de Brasília(UnB) - Campus Gama, com foco em aplicação de padrões de projeto e de arquitetura.</p>
 
 # 2. O que diferencia esse projeto dos outros?
 
