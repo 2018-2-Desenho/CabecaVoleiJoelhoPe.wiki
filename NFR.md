@@ -40,7 +40,7 @@ Primeira versão feita no papel <br/>
 ### 2.3. Versão 0.3
 Essa versão retrata o que conseguimos seguir do que foi planejado nas versões anteriores. 
 
-![NFR - Versão 0.3](./img/NFR/NFR-JOGOATT.png)
+![NFR - Versão 0.3](./img/NFR/NFR-JOGOATT.jpg)
 
 ## 3. Ferramenta Utilizada
 
