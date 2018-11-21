@@ -6,6 +6,7 @@
 | 20/09/2018 | 0.3 | Adição dos requisitos não funcionais | Gabriela Moraes |
 | 21/09/2018 | 0.4 | Classificação dos requisitos em funcionais e não funcionas | Eduardo Brasil|
 | 24/09/2018 | 0.5 | Revisão da baseline | Gabriela Moraes e Lucas Lermen |
+| 21/11/2018 | 0.6 | Adição da introdução | Gabriela Moraes |
 
 ## Sumário
 
