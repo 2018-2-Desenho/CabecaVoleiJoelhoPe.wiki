@@ -1,6 +1,6 @@
 ## Alteração no escopo
 
-<p align="justify">O presente documento foi confeccionado baseado no escopo inicial e durante o desenvolvimento foram realizadas alterações no mesmo. Para verificá-las  <a href="">clique aqui</a> </p>
+<p align="justify">O presente documento foi confeccionado baseado no escopo inicial e durante o desenvolvimento foram realizadas alterações desse escopo. Para verificá-las  <a href="">clique aqui</a> </p>
 
 ## Histórico de Revisão
 
