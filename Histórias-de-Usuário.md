@@ -3,7 +3,7 @@
 |:--:|:--:|:--:|:--:|
 | 27/09/2018 | 0.1 | Criação do documento | Gabriela Moraes |
 | 25/09/2018 | 0.2 | Criação das histórias de usuário | Gabriela Moraes e Lucas Lermen |
-
+| 20/11/2018 | 0.3 | Adicionando Introdução | Gabriela Moraes |
 
 ## Sumário
 
