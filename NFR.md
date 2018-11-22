@@ -47,5 +47,4 @@ Ferramenta utilizada foi o Star UML disponível no link:
 [StarUML.io](http://staruml.io/)
 
 ## 4. Referências
-
-- [1] Slide requisitos aula 17 - Professores: Milene Serrano e Maurício Serrano
+>[1] Slide da aula 17 da disciplina de Requisitos de Software da UnB-Gama - Professores: Milene Serrano e Maurício Serrano
