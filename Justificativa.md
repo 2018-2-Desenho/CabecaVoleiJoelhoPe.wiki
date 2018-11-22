@@ -24,5 +24,8 @@
 - Retirada de powers
 
 <p align="justify"> Como o jogo está funcionando:</p>
+
 - O ponto se encerra quando a bola atinge o chão;
+
+
 - A partida se encerra quando um dos jogadores obtém 7 pontos primeiro, não havendo mais a diferença de dois no caso de placar 6-6;
