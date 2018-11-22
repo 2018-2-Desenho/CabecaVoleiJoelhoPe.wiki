@@ -148,9 +148,9 @@ Para a liberação dos poderes especiais específicos de cada personagem, o joga
  </p>
 
 ### 3.3.5 Inimigos:
-<p align ="justify"> O inimigo principal é consiste em um adversário, podendo este ser, a inteligência artificial do jogo ou um jogador humano, onde para derrotá-lo, deve-se atingir o número máximo de pontuação e ganhar a partida. </p>
+<p align ="justify"> O inimigo principal consiste em um adversário, podendo este ser, a inteligência artificial do jogo ou um jogador humano, onde para derrotá-lo, deve-se atingir o número máximo de pontuação e ganhar a partida. </p>
 
-### 3.3.6 Cenario:
+### 3.3.6 Cenário:
 <p align ="justify"> O jogo será dividido em 8 cenários diferentes, onde cada um será único, contendo uma paisagem e sonoridade específica. Além da dificuldade do jogo ir aumentando conforme o jogador muda de cenário. </p>
 
 ### 3.3.7 Vitória:
