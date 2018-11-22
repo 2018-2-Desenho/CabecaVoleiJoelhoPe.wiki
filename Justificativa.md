@@ -8,3 +8,5 @@
 ## Retirada do modo Single-Player
 
 ## Falha na integração com a camada de Apresentação
+
+## Alterações nas regras do jogo
