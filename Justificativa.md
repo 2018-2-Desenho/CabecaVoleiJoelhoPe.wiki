@@ -3,6 +3,7 @@
 |:--:|:--:|:--:|:--:|
 | 21/11/2018 | 0.1 | Criação do documento | Gabriela Moraes |
 | 22/11/2018 | 0.2 | Alterações dos comandos | Lucas Penido |
+| 22/11/2018 | 0.3 | Alterações no gcs | Guilherme Marques |
 
 ## Contexto da equipe
 <p align="justify">Nenhum dos integrantes possuía um alto nível de conhecimento em Java e em desenvolvimento de jogos, portanto, a curva de aprendizagem e novos desafios nunca antes enfrentados são fatores que não podem ser desconsiderados.</p>
@@ -37,3 +38,16 @@
 - Não há liberação de poderes com as teclas _espaço_ e _Crtl_
 - O personagem não abaixa, teclas _S_ e ↓
 - Não há opção de pausar, para sair do jogo usa-se a tecla _Esc_
+
+## Alterações no [GCS](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Plano-de-Gest%C3%A3o-Configura%C3%A7%C3%A3o-de-Software)
+
+<p align = "justify">O Plano de Gestão de Configuração de Software, teve que ser atualizado durante o semestre por conta da dificuldade das ferramenta e da ineficiencia delas em cumprir seus papeis. Algumas ferramentas de integração também foram retiradas por decisão do grupo, pois algumas dessas ferramentas não seriam utilizadas e portanto não faria sentido mante-las</p>
+
+
+<p align = "justify">Mudanças feitas: </p>
+
+* O Atom foi substituido pelo NetBeans por conta da integração dele com Java e as ferramentas já prontas da IDE NetBeans.
+
+* As ferramentas Maven e Travis CI foram retiradas, pois não iriamos utiliza-las.
+
+* A Política de Branchs também foi mudada para se adequar melhor à disciplina.
