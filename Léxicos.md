@@ -17,7 +17,7 @@ Data|Versão|Descrição|Autor(es)
 06/09/2018|1.0|Adição léxico desempate |Lucas Penido
 07/09/2018|1.1|Adição léxicos toque e regras |Lucas Lermen
 09/09/2018|1.2|Adição léxico carreira |Lucas Lermen
-09/09/2018|1.3|Adição léxico LucidChart e Drive |Lucas Lermen
+09/09/2018|1.3|Adição léxico LucidChart e Drive |Lucas Pereira
 ___
 
 ## Sumário
