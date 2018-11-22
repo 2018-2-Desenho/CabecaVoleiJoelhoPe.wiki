@@ -20,14 +20,14 @@ ___
 # Argumentações 
 
 ## 1. Introdução
-<p align="justify"></p>
+<p align="justify"></p> A Argumentação busca trazer uma visão mais técnica e complexa de resolução de conflitos entre argumentos utilizados em um determinado domínio que será analisado para o levantamento de requisitos.
 
 ## 2. Argumentações
 
-Algumas argumentações:
  * [[Argumentação da Linguagem | Argumentação Linguagem]]
 
 ## 3. Conclusão
-<p align="justify"></p>
+<p align="justify"></p> Foi importante para a solução de conflitos sobre temas relevantes do domínio em questão. A argumentação se mostrou uma arma poderosa para conflitos de argumentos de um determinado tema.
 
 ## 4. Referências
+>[1] Slide da aula 04 da disciplina de Requisitos de Software da UnB-Gama - Professores: Milene Serrano e Maurício Serrano
