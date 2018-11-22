@@ -16,7 +16,8 @@ Data|Versão|Descrição|Autor(es)
 02/09/2018|0.9|Adição léxicos juiz, placar, bloqueio, set point, match point, cortada |Eduardo Lopes Brasil
 06/09/2018|1.0|Adição léxico desempate |Lucas Penido
 07/09/2018|1.1|Adição léxicos toque e regras |Lucas Lermen
-09/09/2018|1.1|Adição léxico carreira |Lucas Lermen
+09/09/2018|1.2|Adição léxico carreira |Lucas Lermen
+09/09/2018|1.3|Adição léxico LucidChart e Drive |Lucas Lermen
 ___
 
 ## Sumário
@@ -50,8 +51,9 @@ ___
 27. [Desempate](#27-desempate)
 28. [Toque](#28-toque)
 29. [Regras](#29-regras)
-29. [Carreira](#30-carreira)
-
+30. [Carreira](#30-carreira)
+31. [LucidChart](#31-lucidchart)
+32. [Drive](#32-drive)
 ___
 
 ### 1. Powers
@@ -263,3 +265,17 @@ ___
 **Noção**| Aquilo que oferece oportunidade de progresso.
 **Classificação**| Objeto.
 **Impacto**|- O [jogador](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#17-jogador) vence sua partida e aumenta seu progresso na [carreira](https://github.com/2018-2-Desenho/JogoLegal/wiki/L%C3%A9xicos#30-carreira)
+
+### 31. LucidChart
+**Sinônimo**| |
+:--:|:--
+**Noção**| Solução para comunicação visual.
+**Classificação**| Objeto.
+**Impacto**|- Utilizando o Lucidchart usuários localizados em vários locais colaboram com seus colegas no desenho, revisão e compartilhamento de gráficos e diagramas.
+
+### 32. Drive
+**Sinônimo**| |
+:--:|:--
+**Noção**| Lugar seguro para você armazenar todos os seus arquivos e acessá-los.
+**Classificação**| Objeto.
+**Impacto**|- Utilizando o Drive usuários sozinhos ou em grupo localizados em vários locais criam, editam, revisam e compartilham documentos de e arquivos dos mais variados tipos.
