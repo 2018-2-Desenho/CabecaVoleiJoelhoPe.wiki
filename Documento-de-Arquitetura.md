@@ -134,6 +134,13 @@ Autores: Gabriela Moraes e Lucas Lermen
 
 ![](./img/diagramas/DiagramaPacotesV2.png)
 
+### Versão 0.3
+Autor: Lucas Lermen
+
+Esse diagrama apresenta, em <b>vermelho</b>, as ligações que não puderam ser implementadas.
+
+![](./img/diagramas/DiagramaPacotesV3.png)
+
 
 ## 5.2.1 Classes
 
