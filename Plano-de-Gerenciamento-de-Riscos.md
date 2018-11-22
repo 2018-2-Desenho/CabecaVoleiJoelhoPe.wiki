@@ -121,7 +121,7 @@ A tabela abaixo deve ser usada como referência:
 | R10 | Fácil adaptação a tecnologia | Técnico - Tecnologia | Baixo  | Baixo | Possibilidade de adição de novas features | 4
 
 ## 5. Conclusão
-<p align="justify"> Dos riscos que foram levantados no inicio do projeto, grande parte deles aconteceram o que causou grande impacto no resultado final do mesmo, os ricos ocorridos foram:
+<p align="justify"> Dos riscos que foram levantados no inicio do projeto, grande parte deles aconteceram o que causou grande impacto no resultado final do mesmo. Os ricos ocorridos foram:
 
 * **R01 Dificuldade com as tecnologias**
 
