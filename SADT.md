@@ -29,4 +29,4 @@ Autores: Gabriela Moraes
 ![](./img/sadt/SADT02.png)
 
 ## 3. Referências Bibliográficas
->[1] - Slides Aula 08 de Arquitetura e Desenho de Software
+>[1] Slides da aula 08 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professora: Milene Serrano
