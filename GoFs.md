@@ -23,4 +23,4 @@ Os GoF's são padrões documentados no livro escrito em 1995 pela gangue de quat
 ## Singleton
 ## Flyweight
 ## Observer
-### Strategy
+## Strategy
