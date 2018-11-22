@@ -25,4 +25,4 @@
 ## 2. Baseline de Requisitos
 
 ## 3. Referências
-- [1] FUNPAR. Conceitos:  Criação de uma Baseline. Disponivel em <http://www.funpar.ufpr.br:8080/rup/process/workflow/conf_mgt/co_basel.htm> Acesso em 21 NOV 2018. 
+>[1] FUNPAR. Criação de uma Baseline. Disponivel em <http://www.funpar.ufpr.br:8080/rup/process/workflow/conf_mgt/co_basel.htm> 
