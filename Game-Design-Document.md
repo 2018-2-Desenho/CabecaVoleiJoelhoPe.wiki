@@ -22,6 +22,7 @@
 | 26/09/2018 | 1.3 | Adição tópico 1.7| Lucas Siqueira |
 | 20/11/2018 | 1.4 | Ajustes no tópico 1.3, 4.3.2, 4.3.3| Gabriela Moraes|
 | 20/11/2018 | 1.5 | Tópico 1.8| Gabriela Moraes e Lucas Lermen|
+20/11/2018 | 1.6 | Adição do conteúdo do tópico 4.2.2 | Lucas Macêdo|
 ___
 
 # 1. Visão Geral
@@ -173,7 +174,11 @@ A princípio o jogo não contará com editor de níveis
 <p align="justify">Os sons de ambiente serão escolhidos conforme o desenvolvimento do projeto.</p>
 
 ### 4.2.2 Lista de Sons (Jogador)
-<p align="justify">Os sons do jogador serão escolhidos conforme o desenvolvimento do projeto.</p>
+<p align="justify">Os sons podem ser encontrados na pasta que armazena as imagens, sons e fontes do jogo, essa pasta se chama res e fica localizada junto aos pacotes java do jogo.</p>
+
+* Som de pulo emitido ao pular e salvo no arquivo nomeado "jump.wav" 
+* Som de queda emitido ao cair e salvo no arquivo nomeado "jumpEnd.wav"
+* Som de passos emitido ao se mover no eixo x e salvo no arquivo nomeado "step.wav"
 
 ## 4.3 Animação
 ### 4.3.1 Animação de ambiente
