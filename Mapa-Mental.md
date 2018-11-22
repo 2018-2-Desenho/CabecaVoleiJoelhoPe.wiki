@@ -36,6 +36,4 @@ Mapa mental é uma ferramenta pedagógica de organização de ideias por meio de
 
 ## 5. Referências
 
-- [1] O USO DE MAPAS CONCEITUAIS E DE MAPAS MENTAIS COMO
-FERRAMENTAS PEDAGÓGICAS NO CONTEXTO EDUCACIONAL
-DO ENSINO SUPERIOR. - Carlos Eduardo da Silva Galante
+>[1] DA SILVA GALANTE, Carlos Eduardo. O uso de mapas conceituais e de mapas mentais como ferramentas pedagógicas no contexto educacional do ensino superior
