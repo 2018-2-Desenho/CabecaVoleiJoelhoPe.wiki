@@ -2,6 +2,7 @@
 | Data | Versão | Descrição | Autor(es) |
 |:--:|:--:|:--:|:--:|
 | 21/11/2018 | 0.1 | Criação do documento | Gabriela Moraes |
+| 22/11/2018 | 0.2 | Alterações dos comandos | Lucas Penido |
 
 ## Contexto da equipe
 <p align="justify">Nenhum dos integrantes possuía um alto nível de conhecimento em Java e em desenvolvimento de jogos, portanto, a curva de aprendizagem e novos desafios nunca antes enfrentados são fatores que não podem ser desconsiderados.</p>
@@ -29,3 +30,10 @@
 
 
 - A partida se encerra quando um dos jogadores obtém 7 pontos primeiro, não havendo mais a diferença de dois no caso de placar 6-6;
+
+## Alterações nos comandos do jogo
+<p align="justify">Devido à redução do escopo e consequentemente à não implementação de algumas regras, alguns comandos foram retirados:</p>
+
+- Não há liberação de poderes com as teclas _espaço_ e _Crtl_
+- O personagem não abaixa, teclas _S_ e ↓
+- Não há opção de pausar, para sair do jogo usa-se a tecla _Esc_
