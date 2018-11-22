@@ -125,7 +125,7 @@ A tabela abaixo deve ser usada como referência:
 
 * **R01 Dificuldade com as tecnologias**
 
-Tivemos dificuldades em integrar o nosso menu ao jogo.
+Tivemos dificuldades em integrar o nosso jogo ao menu.
 
 * **R02 Redução dos membros da equipe**
 
