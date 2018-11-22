@@ -15,6 +15,7 @@
 | 21/11/2018 | 1.2 | Adicionando diagramas de casos de uso e implantação| Gabriela Moraes |
 | 22/11/2018 | 1.3 | Versão 0.3 do diagrama de pacotes| Lucas Lermen |
 | 22/11/2018 | 1.4 | Adição de tabela para especificação resumida dos casos de uso | Lucas Pereira |
+| 22/11/2018 | 1.5 | Adição da especificação resumida dos casos de uso UC04, UC05, UC06 e UC07| Lucas Pereira |
 
 ## Sumário
 
@@ -123,10 +124,10 @@ Autores: Gabriela Moraes e Lucas Lermen
 | UC01 - Escolher Arena |  |
 | UC02 - Escolher Personagem |  | 
 | UC03 - Jogar |  | 
-| UC04 - Obter Ajuda |  |
-| UC05 - Alterar Configurações |  |
-| UC06 - Consultar Créditos |  |
-| UC07 - Sair |  |
+| UC04 - Obter Ajuda | O Usuário do jogo pode acessar a opção "Obter Ajuda" no menu para visualizar o objetivo do jogo, as regras e os comandos disponíveis no teclado. |
+| UC05 - Alterar Configurações | O Usuário do jogo pode acessar a opção "Alterar Configurações" no menu para poder gerenciar o som do jogo, aumentando, diminuindo ou desligando. |
+| UC06 - Consultar Créditos | O Usuário do jogo pode acessar a opção "Consultar Créditos" no menu para visualizar créditos sobre imagens, sprites e desenvolvedores. |
+| UC07 - Sair | O Usuário do jogo pode acessar a opção "Sair" no menu para finalizar a execução e fechar a janela do jogo. |
 
 # 5. Visão Lógica
 
