@@ -14,6 +14,7 @@
 | 19/11/2018 | 1.1 | Versão 0.2 do diagrama de pacotes| Lucas Lermen |
 | 21/11/2018 | 1.2 | Adicionando diagramas de casos de uso e implantação| Gabriela Moraes |
 | 22/11/2018 | 1.3 | Versão 0.3 do diagrama de pacotes| Lucas Lermen |
+| 22/11/2018 | 1.4 | Adição de tabela para especificação resumida dos casos de uso | Lucas Pereira |
 
 ## Sumário
 
@@ -115,8 +116,17 @@ Autores: Gabriela Moraes e Lucas Lermen
 
 <p align="justify">Os casos de uso em <b>vermelho</b> foram implementados, porém devido a falha na integração do jogo com a camada de apresentação, eles não estão sendo exibidos durante a execução do jogo e suas respectivas funcionalidades foram adaptadas para o console.</p>
 
-
 ## 4.1. Especificação Resumida  
+
+| Caso de Uso | Visão Geral |
+|:--:|:--:|
+| UC01 - Escolher Arena |  |
+| UC02 - Escolher Personagem |  | 
+| UC03 - Jogar |  | 
+| UC04 - Obter Ajuda |  |
+| UC05 - Alterar Configurações |  |
+| UC06 - Consultar Créditos |  |
+| UC07 - Sair |  |
 
 # 5. Visão Lógica
 
