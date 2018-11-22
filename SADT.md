@@ -3,6 +3,7 @@
 |:--:|:--:|:--:|:--:|
 | 18/09/2018 | 0.1 | Criação do documento e adição da primeira versão do diagrama| Gabriela Moraes e Lucas Lermen |
 | 18/09/2018 | 0.2 | Adição Introdução| Thiago Ferreira |
+| 21/11/2018 | 0.3 | Adição da versão 0.2| Gabriela Moraes |
 
 ## Sumário
 
@@ -15,9 +16,16 @@
 
 ## 2. Diagrama SADT
 ### Versão 0.1
+Autores: Gabriela Moraes e Lucas Lermen
+
 ![](./img/sadt/SADT01.png)
 
-### Versão 0.1
+### Versão 0.2
+<p align="justify">Os elementos em **vermelho** não foram implementados devido à retirada do modo single-player.
+Os elementos em **azul** foram implementados, porém em consequência da falha na integração da camada de apresentação com o jogo, não estão sendo exibidos durante a execução do jogo.</p>
+
+Autores: Gabriela Moraes
+
 ![](./img/sadt/SADT02.png)
 
 ## 3. Referências Bibliográficas
