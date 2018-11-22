@@ -32,13 +32,17 @@ Nossos diagramas foram feitos com a ferramenta [LucidChart](https://www.lucidcha
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V1.png)
 
+
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/diagramas_de_classe/Diagrama_de_Dominio_V1.png)
+
+
 ### Versão 0.1 - 02/11/2018
 <p align="justify"><i>Autores: Lucas Pereira</i></p>
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V2.png)
 
 
-[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/diagramas_de_classe/Diagrama_de_Dominio_V1.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/diagramas_de_classe/Diagrama_de_Dominio_V2.png)
 
 
 ### Versão 0.2 - 08/11/2018
