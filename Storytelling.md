@@ -15,10 +15,14 @@ Este documento contém artefatos produzidos para a fase de elicitação de requi
 
 ## Storytelling do Arnaldo
 
+Autor: Thiago Ferreira
+
 ![](./img/storytelling/storytellingarnaldo.png)
 
 
 ## Storytelling sobre o modo Multiplayer
+
+Autor: Gabriela Moraes
 
 ![](./img/storytelling/storytellingmultiplayer.png)
 
