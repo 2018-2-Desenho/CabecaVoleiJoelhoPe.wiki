@@ -4,7 +4,7 @@
 2. [Sprint Backlog](#2-sprint-backlog)
 3. [Resultados da sprint](#3-resultados-da-sprint)  
 3.1.[Fechamento da sprint](#31-fechamento-da-sprint)  
-3.2.[Retrospectiva](#32-retrospectiva)  
+3.2.[Retrospectiva Coletiva](#32-retrospectiva-coletiva)  
 
 ## 1. Resumo
 
@@ -13,29 +13,22 @@
 - Product Owner: Gabriela Moraes
 
 ## 2. Sprint Backlog
+- TS06 - Integrar Menus
+- TS07 - Aplicar padrão de projeto Builder
+- TS08 - Aplicar padrão State no Player
+- Refatorar e atualizar documentação
+- Refatorar e atualizar diagrama de classes
 
 ## 3. Resultados da sprint
 
 ### 3.1 Fechamento da _Sprint_
 
-**Pontos Concluídos:** 
-
 Tarefas|Status
 --|--
-||
+TS06 - Integrar Menus ||
+TS07 - Aplicar padrão de projeto Builder ||
+TS08 - Aplicar padrão State no Player ||
+Refatorar e atualizar documentação ||
+Refatorar e atualizar diagrama de classes ||
 
-
-### 3.2 Retrospectiva
-
-|Membro|Pontos Positivos|Pontos Negativos|Sugestões de melhoria|
-|---|------|-----|---|
-|Eduardo Brasil||||
-|Gabriela Moraes||||
-|Guilherme Marques||||
-|Lucas Lermen||||
-|Lucas Penido||||
-|Lucas Pereira||||
-|Lucas Siqueira||||
-|Paulo Victor||||
-|Thiago Ferreira|||||
-
+### 3.2 Retrospectiva Coletiva
