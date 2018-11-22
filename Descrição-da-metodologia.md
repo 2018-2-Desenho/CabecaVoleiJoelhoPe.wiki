@@ -81,8 +81,8 @@ As fases do RUP são:
 
 ## 6. Referências
 
-- [1] https://www.significados.com.br/metodologia/
-- [2] https://www.desenvolvimentoagil.com.br/scrum/
-- [3] https://www.culturaagil.com.br/kanban-do-inicio-ao-fim/
-- [4] https://github.com/fga-eps-mds/A-Disciplina/wiki/Programa%C3%A7%C3%A3o-Extrema-(XP)
-- [5] https://www.palpitedigital.com/rup-rational-unified-process-fases/
+>[1] SIGNIFICADOS. Significado de Metodologia. Disponível em https://www.significados.com.br/metodologia/  
+>[2] DESENVOLVIMENTO ÁGIL. SCRUM. Disponível em https://www.desenvolvimentoagil.com.br/scrum/  
+>[3] BERNARDO, Kleber. Kanban: Do início ao fim. Disponível em https://www.culturaagil.com.br/kanban-do-inicio-ao-fim/  
+>[4] FGA-GPP-MDS. Programação Extrema(XP). Disponível em https://github.com/fga-eps-mds/A-Disciplina/wiki/Programa%C3%A7%C3%A3o-Extrema-(XP)  
+>[5] PALPITE DIGITAL. RUP – Rational Unified Process – Fases. Disponível em https://www.palpitedigital.com/rup-rational-unified-process-fases/  
