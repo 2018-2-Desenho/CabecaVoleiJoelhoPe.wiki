@@ -22,7 +22,7 @@ Autores: Gabriela Moraes e Lucas Lermen
 
 ### Versão 0.2
 <p align="justify">Os elementos em <b>vermelho</b> não foram implementados devido à retirada do modo single-player.
-Os elementos em <b>azul</b> foram implementados, porém em consequência da falha na integração da camada de apresentação com o jogo, não estão sendo exibidos durante a execução do jogo.</p>
+Os elementos em <b>azul</b> foram implementados, porém em consequência da falha na integração da camada de apresentação com o jogo, não estão sendo exibidos durante a execução do jogo e suas respectivas funcionalidades foram adaptadas para o console.</p>
 
 Autores: Gabriela Moraes
 
