@@ -23,12 +23,13 @@ ___
 3.2 [Probabilidade](#32-probabilidade)<br/>
 3.3 [Prioridade](#33-prioridade)</br>
 4. [Riscos Levantados](#4-riscos-levantados)
-5. [Referências](#5-referências)
+5. [Conclusão](#5-conclusão)
+6. [Referências](#6-referências)
 
 ___
 
 ## 1. Introdução
-<p align="justify">O Plano de gerênciamento de riscos consiste da identificação, análise, planejamento de respostas e controle dos riscos. Depos do planejamento, torna-se possível fazer a gerência dos riscos de forma a aumentar a probabilidade e o impacto dos eventos positivos e reduzir dos negativos. O presente documento descreve esse planejamento.</p>
+<p align="justify">O Plano de gerênciamento de riscos consiste da identificação, análise, planejamento de respostas e controle dos riscos. Depois do planejamento, torna-se possível fazer a gerência dos riscos de forma a aumentar a probabilidade e o impacto dos eventos positivos e reduzir dos negativos. O presente documento descreve esse planejamento.</p>
 
 ## 2. Estrutura Analítica de Riscos - EAR
 <p align="justify">A EAR facilita a identificação de riscos em projetos, servindo como guia para análise do contexto, da documentação e também para questionamento das partes interessadas. Tem como objetivo mostrar as principais categorias de risco para um tipo de projeto buscando especificidade, pois dessa forma o ganho de tempo na identificação é mais significativo[1]. </p>
@@ -118,7 +119,36 @@ A tabela abaixo deve ser usada como referência:
 | R09 | Qualidade do projeto não atender as expectativas do cliente(Professora) | Fatores externos - Cliente | Media | Alto | Acompanhamento do desenvolvimento junto ao cliente (Professora) | 12
 | R10 | Fácil adaptação a tecnologia | Técnico - Tecnologia | Baixo  | Baixo | Possibilidade de adição de novas features | 4
 
-## 5. Referências
+## 5. Conclusão
+<p align="justify"> Dos riscos que foram levantados no inicio do projeto, grande parte deles aconteceram o que causou grande impacto no resultado final do mesmo, os ricos ocorridos foram:
+
+* **R01 Dificuldade com as tecnologias**
+
+Tivemos dificuldades em integrar o nosso menu ao jogo.
+
+* **R02 Redução dos membros da equipe**
+
+Tivemos ao longo do semestre a perca de um membro da equipe.
+
+* **R03 Mudança de escopo**
+
+Devido a diversos contratempos sofridos no desenvolvimentos, tivemos que reduzir o nosso escopo inicial.
+
+* **R04 Falta de comunicação**
+
+Tivemos problemas com a comunicação da equipe devido a falta de horários comuns entre os membros. 
+
+* **R07 Entregas atrasadas**
+
+Tivemos atraso em algumas entregas devido a dificuldade da equipe com a tecnologia, pela pausa que tivemos no trabalho relacionada ao período próximo á prova, e também pela necessidade de dar atenção para outras disciplinas ao longo do semestre.
+
+* **R08 Dependência das atividades**
+
+Planejamos entregas que necessitavam de outras para serem feitas, o que resultou nessa dependência e nos causou um certo atraso.
+
+</p>
+
+## 6. Referências
 [1] ELI RODRIGUES (2013) "EAR para projetos de software" <br/>
 [2] NAKASHIMA, D. T. V. (2004) "Identificação de riscos em projetos de TI".
 
