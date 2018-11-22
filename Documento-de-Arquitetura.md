@@ -113,7 +113,8 @@ Autores: Gabriela Moraes e Lucas Lermen
 
 ![](./img/diagrama_de_caso_de_uso/Diagrama_de_caso_de_uso01.png)
 
-<p align="justify">Os casos de uso em <b>vermelho</b> foram implementados, porém devido a falha na integração do jogo com a camada de apresentação, eles não estão sendo executados.</p>
+<p align="justify">Os casos de uso em <b>vermelho</b> foram implementados, porém devido a falha na integração do jogo com a camada de apresentação, eles não estão sendo exibidos durante a execução do jogo e suas respectivas funcionalidades foram adaptadas para o console.</p>
+
 
 ## 4.1. Especificação Resumida  
 
