@@ -1,8 +1,11 @@
 ﻿## Histórico de revisão
 | Data | Versão | Descrição | Autor(es) |
 |:--:|:--:|:--:|:--:|
-| 05/11/2018 | 0.1 | Criação da página para os diagramas de classe| Lucas Lermen |
-| 12/11/2018 | 0.2 | Adição da Introdução| Gabriela Moraes |
+| 05/11/2018 | 0.1 | Criação da página para os diagramas de classe | Lucas Lermen |
+| 12/11/2018 | 0.2 | Adição da Introdução | Gabriela Moraes |
+| 22/11/2018 | 0.3 | Adição diagrama de Domínio | Lucas Pereira e Guilherme Marques |
+| 22/11/2018 | 0.4 | Atualização diagrama de Classe | Lucas Pereira |
+| 22/11/2018 | 0.5 | Atualização diagrama de Classe | Lucas Pereira |
 ___
 
 ## Sumário
@@ -17,19 +20,22 @@ ___
 <p align="justify">É um diagrama estático da UML que reúne os elementos mais importantes de um sistema orientado a objetos. Nele são exibidos um conjunto de classes, interfaces e seus relacionamentos. As classes especificam tanto as propriedades quanto os comportamentos dos objetos.[1]</p>
 
 ## 2. Diagramas de Classe
-### Diagrama de domínio
+
+Nossos diagramas foram feitos com a ferramenta [LucidChart](https://www.lucidchart.com/pages/pt) e armazenados no [Drive](https://drive.google.com/), as datas de criação dos mesmos será adicionada ao lado de seu titulo pois a data que consta no histórico de revisão diz respeito a data de sincronização do nosso [Drive](https://drive.google.com/) com a Wiki do GitHub. 
+
+### Diagrama de domínio - 08/10/2018
 <p align="justify">Por ser um domínio desconhecido pela maioria da equipe, optou-se por iniciar pelo <i>diagrama de domínio</i>.</p>
-<p align="justify"><i>Autores:</i></p>
+<p align="justify"><i>Autores: Lucas Pereira e Guilherme Marques</i></p>
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V1.png)
 
-### Versão 0.1
-<p align="justify"><i>Autores:</i></p>
+### Versão 0.1 - 02/11/2018
+<p align="justify"><i>Autores: Lucas Pereira</i></p>
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V2.png)
 
-### Versão 0.2
-<p align="justify"><i>Autores:</i></p>
+### Versão 0.2 - 02/11/2018
+<p align="justify"><i>Autores: Lucas Pereira</i></p>
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V3.png)
 
