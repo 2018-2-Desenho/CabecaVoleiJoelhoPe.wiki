@@ -145,7 +145,7 @@ Tivemos atraso em algumas entregas devido a dificuldade da equipe com a tecnolog
 
 * **R08 Dependência das atividades**
 
-Planejamos entregas que necessitavam de outras para serem feitas, o que resultou nessa dependência e nos causou atraso nessas entregas.
+Planejamos entregas que necessitavam de outras para serem feitas, o que resultou nessa dependência e causou atraso nessas entregas.
 
 </p>
 
