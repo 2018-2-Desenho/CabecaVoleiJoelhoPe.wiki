@@ -177,4 +177,4 @@
 
 
 ## 3. Referências
-- [1] PRIMO, Glauco. Disponível em: http://blog.myscrumhalf.com/2011/10/user-stories-o-que-sao-como-usar/. Acessado em 20/11/2018.
+> [1] PRIMO, Glauco. User Stories – O que são? Como Usar?. Disponível em: http://blog.myscrumhalf.com/2011/10/user-stories-o-que-sao-como-usar/
