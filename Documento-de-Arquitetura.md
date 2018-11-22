@@ -195,7 +195,7 @@ Autores: Gabriela Moraes
 <p align="justify">A arquitetura utilizada contribui em diversos aspectos. A camada Util com códigos de terceiros e/ou classes que podem ser aproveitadas em outros projetos possibilita a extensibilidade e reaproveitamento de código da aplicação. Por utilizar o estilo stand alone, a aplicação é autossuficiente, não depende de terceiros, é offline, o que contribui para a segurança e confiabilidade, ademais a arquitetura escolhida também pode trazer algumas desvantagens pois se a camada inferior sofre alterações, as camadas que são dependentes da mesma terão que sofrer alterações, ou seja, a arquitetura possui um alto acoplamento, já no quesito portabilidade, a mesma juntamente com a linguagem escolhida é um fator limitante pois a aplicação suporta apenas a plataforma PC.</p>
 
 # 10. Referências Bibliográficas
->[1] - Slide 19 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018<br>
->[2] - Slide 50 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018<br>
->[3] - Slide 55 e 56 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018<br>
->[4] - Slide 54 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professores: Milene Serrano. Acesso em 04/11/2018
+>[1] - Slide 19 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professora: Milene Serrano.  
+>[2] - Slide 50 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professora: Milene Serrano.  
+>[3] - Slide 55 e 56 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professora: Milene Serrano.  
+>[4] - Slide 54 da aula 21 da disciplina de Arquitetura e Desenho de Software da UnB-Gama - Professora: Milene Serrano
