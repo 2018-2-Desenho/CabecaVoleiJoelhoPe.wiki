@@ -118,10 +118,12 @@ A interface de jogo será composta por 4 elementos distintos, sendo estes:
 * Quadrinho com Rosto do Personagem
 * Barra de Especial<br>
 
-Na parte superior-central da tela de jogo estaria localizada um cronômetro que faria captação do tempo decorrente da partida.<br> 
-Nos cantos superiores esquerdo e direito ficaria o placar de cada jogador, estando o placar do jogador número 1 situado na parte esquerda da tela e o do jogador número 2 na parte direita. Este placar seria representado por números, onde, a cada ponto marcado um ponto seria contabilizado para este jogador, somando, a cada ponto feito, +1 à pontuação anterior.<br>
-Na parte inferior da tela estaria localizada o quadro com o ícone do personagem e a barra de especial, estando a barra de especial anexada ao lado direito do quadro para o jogador número 1 e na parte esquerda para o jogador número 2, onde o ícone ficaria nos cantos respectivos da tela.
-<br>
+<p align="justify">Na parte superior-central da tela de jogo estaria localizada um cronômetro que faria captação do tempo decorrente da partida.</p>
+
+<p align="justify">Nos cantos superiores esquerdo e direito ficaria o placar de cada jogador, estando o placar do jogador número 1 situado na parte esquerda da tela e o do jogador número 2 na parte direita. Este placar seria representado por números, onde, a cada ponto marcado um ponto seria contabilizado para este jogador, somando, a cada ponto feito, +1 à pontuação anterior.</p>
+
+<p align="justify">Na parte inferior da tela estaria localizada o quadro com o ícone do personagem e a barra de especial, estando a barra de especial anexada ao lado direito do quadro para o jogador número 1 e na parte esquerda para o jogador número 2, onde o ícone ficaria nos cantos respectivos da tela.</p>
+
 ### 3.3.2 Jogador:
 <p align ="justify">O jogo pode ser jogado de forma que haja apenas um jogador, onde o oponente seria comandado pelo computador, ou por dois jogadores, onde um iria utilizar as teclas WASD para controlar o jogador número 1 e o outro utilizaria as setas do teclado para controlar o jogador número 2.  </p>
 
