@@ -150,7 +150,7 @@ Planejamos entregas que necessitavam de outras para serem feitas, o que resultou
 </p>
 
 ## 6. Referências
-[1] ELI RODRIGUES (2013) "EAR para projetos de software" <br/>
-[2] NAKASHIMA, D. T. V. (2004) "Identificação de riscos em projetos de TI".
+>[1] RODRIGUES, Eli. EAR para projetos de software. Disponivel em https://www.elirodrigues.com/2013/09/21/gerenciamento-de-riscos-ear-para-projetos-de-software/  
+>[2] NAKASHIMA, D. T. V. Identificação de riscos em projetos de TI.
 
 
