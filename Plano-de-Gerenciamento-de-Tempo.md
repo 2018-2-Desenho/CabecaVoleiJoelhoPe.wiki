@@ -65,9 +65,9 @@ O cronograma do projeto está Disponível no link: [Cronograma](https://github.c
 
 
 ## 6. Referências Bibliográficas
->[1] - PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.<br/>
-<br/>[2] - https://www.projectconnections.com/templates/pmbok/knowledge-area/project-time-management.html <br/>
-<br/>[3] - CASTANHAGI, Rafael. Disponível em: https://projectdesignmanagement.com.br/blog/plano-de-gerenciamento-do-tempo-e-cronogrma-do-projeto-exemplo/. Acessado em 08/09/2018.<br/>
-<br/>[4] - https://github.com/fga-eps-mds/2017.2-MerendaMais/wiki/Plano-de-Gerenciamento-de-Cronograma<br/>
-<br>[5] - José Diego Mariano de Oliveira Passos, 19 de Março de 2015. Acessado em 09/09/2018. Disponível em (https://www.tiespecialistas.com.br/2015/03/tudo-no-seu-tempo-determinado-gerenciamento-tempo-projeto-segundo-o-pmbok/)<br/>
-<br/>[6] - MONTES, Eduardo. Disponível em: (https://escritoriodeprojetos.com.br/plano-de-gerenciamento-do-cronograma). Acessado em 16/09/2018.
+>[1] - PMI. Um guia do conhecimento em gerenciamento de projetos. Guia PMBOK 5a. ed. - EUA: Project Management Institute, 2013.  
+>[2] - PROJECT CONNECTIONS. Project Management. Disponível em https://www.projectconnections.com/templates/pmbok/knowledge-area/project-time-management.html  
+>[3] - CASTANHAGI, Rafael. Plano de Gerenciamento do Tempo e Cronograma (Exemplo). Disponível em https://projectdesignmanagement.com.br/blog/plano-de-gerenciamento-do-tempo-e-cronogrma-do-projeto-exemplo/  
+>[4] - MERENDA MAIS. Plano de gerenciamento de cronograma. Disponível em https://github.com/fga-eps-mds/2017.2-MerendaMais/wiki/Plano-de-Gerenciamento-de-Cronograma  
+>[5] - PASSOS, José Diego Mariano de Oliveira. Gerenciamento do Tempo do Projeto segundo o PMBOK. Disponível em https://www.tiespecialistas.com.br/2015/03/tudo-no-seu-tempo-determinado-gerenciamento-tempo-projeto-segundo-o-pmbok/  
+>[6] - MONTES, Eduardo. Plano de gerenciamento do cronograma. Disponível em https://escritoriodeprojetos.com.br/plano-de-gerenciamento-do-cronograma
