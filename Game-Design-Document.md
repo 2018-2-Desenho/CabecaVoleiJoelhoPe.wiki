@@ -22,7 +22,7 @@
 | 26/09/2018 | 1.3 | Adição tópico 1.7| Lucas Siqueira |
 | 20/11/2018 | 1.4 | Ajustes no tópico 1.3, 4.3.2, 4.3.3| Gabriela Moraes|
 | 20/11/2018 | 1.5 | Tópico 1.8| Gabriela Moraes e Lucas Lermen|
-20/11/2018 | 1.6 | Adição do conteúdo do tópico 4.2.2 | Lucas Macêdo|
+20/11/2018 | 1.6 | Adição do conteúdo do tópico 4.2.2 | Lucas Pereira|
 ___
 
 # 1. Visão Geral
