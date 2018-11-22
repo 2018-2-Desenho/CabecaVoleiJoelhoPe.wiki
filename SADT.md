@@ -21,8 +21,8 @@ Autores: Gabriela Moraes e Lucas Lermen
 ![](./img/sadt/SADT01.png)
 
 ### Versão 0.2
-<p align="justify">Os elementos em **vermelho** não foram implementados devido à retirada do modo single-player.
-Os elementos em **azul** foram implementados, porém em consequência da falha na integração da camada de apresentação com o jogo, não estão sendo exibidos durante a execução do jogo.</p>
+<p align="justify">Os elementos em <b>vermelho</b> não foram implementados devido à retirada do modo single-player.
+Os elementos em <b>azul</b> foram implementados, porém em consequência da falha na integração da camada de apresentação com o jogo, não estão sendo exibidos durante a execução do jogo.</p>
 
 Autores: Gabriela Moraes
 
