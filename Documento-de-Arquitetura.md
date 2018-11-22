@@ -13,6 +13,7 @@
 | 19/11/2018 | 1.0 | Refatoração dos tópicos Representação da Arquitetura (Tópico 2), Metas e Restrições de Arquitetura(Tópico 3), Em Camadas (Tópico 5.3) e Arquitetura relaxa (Tópico 5.4)| Gabriela Moraes |
 | 19/11/2018 | 1.1 | Versão 0.2 do diagrama de pacotes| Lucas Lermen |
 | 21/11/2018 | 1.2 | Adicionando diagramas de casos de uso e implantação| Gabriela Moraes |
+| 22/11/2018 | 1.3 | Versão 0.3 do diagrama de pacotes| Lucas Lermen |
 
 ## Sumário
 
