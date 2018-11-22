@@ -25,8 +25,6 @@ ___
 
 Nossos diagramas foram feitos com a ferramenta [LucidChart](https://www.lucidchart.com/pages/pt) e armazenados no [Drive](https://drive.google.com/), as datas de criação dos mesmos será adicionada ao lado de seu titulo pois a data que consta no histórico de revisão diz respeito a data de sincronização do nosso [Drive](https://drive.google.com/) com a Wiki do GitHub. 
 
-Para poder ver as imagens de forma ampliada acesse nossa [pasta](https://drive.google.com/open?id=12pjWmP7Y0omin-NBESAajvjLBeD7-43U) de versionamento do artefato no [Drive](https://drive.google.com/).
-
 ### Diagrama de domínio - 08/10/2018
 <p align="justify">Por ser um domínio desconhecido pela maioria da equipe, optou-se por iniciar pelo <i>diagrama de domínio</i>. Ele representa à ideia inicial do grupo em relação ao que seria o jogo, sendo evoluído posteriormente em diagramas de classe.</p>
 <p align="justify"><i>Autores: Lucas Pereira e Guilherme Marques</i></p>
@@ -52,6 +50,10 @@ Para poder ver as imagens de forma ampliada acesse nossa [pasta](https://drive.g
 <p align="justify"><i>Autores: Lucas Siqueira</i></p>
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V5.png)
+
+### PDFs
+
+Para poder ver as imagens de forma ampliada e em formato pdf acesse nossa [pasta](https://drive.google.com/open?id=12pjWmP7Y0omin-NBESAajvjLBeD7-43U) de versionamento do artefato no [Drive](https://drive.google.com/).
 
 ## 3. Referências
 >[1] - UML Diagrams. UML Class and Object Diagrams Overview .Disponível em https://www.uml-diagrams.org/class-diagrams-overview.html.
