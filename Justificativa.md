@@ -12,3 +12,4 @@
 ## Alterações nas regras do jogo
 ### 3 toques
 ### Vantagem de 2 pontos
+### Retirada de powers
