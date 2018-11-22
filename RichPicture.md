@@ -32,4 +32,4 @@
 ![](./img/rich_picture/multiplayer.jpg)
 
 ## 3. Referências
-- [1] Slide 10 da aula 04 da disciplina de Requisitos de Software da UnB-Gama - Professores: Milene Serrano e Maurício Serrano
+>[1] Slide 10 da aula 04 da disciplina de Requisitos de Software da UnB-Gama - Professores: Milene Serrano e Maurício Serrano
