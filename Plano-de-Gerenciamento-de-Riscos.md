@@ -120,28 +120,28 @@ A tabela abaixo deve ser usada como referência:
 | R09 | Qualidade do projeto não atender as expectativas do cliente(Professora) | Fatores externos - Cliente | Media | Alto | Acompanhamento do desenvolvimento junto ao cliente (Professora) | 12
 | R10 | Fácil adaptação a tecnologia | Técnico - Tecnologia | Baixo  | Baixo | Possibilidade de adição de novas features | 4
 
-## 5. Conclusão
+## 5. Conclusão (Após a finalização do projeto)
 <p align="justify"> Dos riscos que foram levantados no inicio do projeto, grande parte deles aconteceram o que causou grande impacto no resultado final do mesmo. Os riscos ocorridos foram:
 
 * **R01 Dificuldade com as tecnologias**
 
-Tivemos dificuldades em integrar o nosso jogo ao menu.
+O grupo teve dificuldades em integrar o nosso jogo ao menu.
 
 * **R02 Redução dos membros da equipe**
 
-Tivemos ao longo do semestre a perca de um membro da equipe.
+O grupo teve ao longo do semestre a perca de um membro da equipe.
 
 * **R03 Mudança de escopo**
 
-Devido a diversos contratempos sofridos no desenvolvimentos, tivemos que reduzir o nosso escopo inicial.
+Devido a diversos contratempos sofridos no desenvolvimentos, o grupo teve que reduzir o nosso escopo inicial.
 
 * **R04 Falta de comunicação**
 
-Tivemos problemas com a comunicação da equipe devido a falta de horários comuns entre os membros. 
+O grupo teve problemas com a comunicação da equipe devido a falta de horários comuns entre os membros. 
 
 * **R07 Entregas atrasadas**
 
-Tivemos atraso em algumas entregas devido a dificuldade da equipe com a tecnologia, pela pausa que tivemos no trabalho relacionada ao período próximo á prova, e também pela necessidade de dar atenção para outras disciplinas ao longo do semestre.
+O grupo teve atraso em algumas entregas devido a dificuldade da equipe com alguns pontos da tecnologia, pela pausa devido ao período próximo á prova, e também pela necessidade de atentar para outras disciplinas ao longo do semestre.
 
 * **R08 Dependência das atividades**
 
