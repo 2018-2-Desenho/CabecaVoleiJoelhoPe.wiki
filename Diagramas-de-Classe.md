@@ -7,6 +7,7 @@
 | 22/11/2018 | 0.4 | Atualização diagrama de Classe | Lucas Pereira |
 | 22/11/2018 | 0.5 | Atualização diagrama de Classe | Lucas Pereira |
 | 22/11/2018 | 0.6 | Atualização diagrama de Classe | Lucas Siqueira |
+| 22/11/2018 | 0.7 | Adição da data de criação das versões do diagrama e link do drive | Lucas Pereira |
 ___
 
 ## Sumário
@@ -23,6 +24,8 @@ ___
 ## 2. Diagramas de Classe
 
 Nossos diagramas foram feitos com a ferramenta [LucidChart](https://www.lucidchart.com/pages/pt) e armazenados no [Drive](https://drive.google.com/), as datas de criação dos mesmos será adicionada ao lado de seu titulo pois a data que consta no histórico de revisão diz respeito a data de sincronização do nosso [Drive](https://drive.google.com/) com a Wiki do GitHub. 
+
+Para poder ver as imagens de forma ampliada acesse nossa [pasta](https://drive.google.com/open?id=12pjWmP7Y0omin-NBESAajvjLBeD7-43U) de versionamento do artefato no [Drive](https://drive.google.com/).
 
 ### Diagrama de domínio - 08/10/2018
 <p align="justify">Por ser um domínio desconhecido pela maioria da equipe, optou-se por iniciar pelo <i>diagrama de domínio</i>. Ele representa à ideia inicial do grupo em relação ao que seria o jogo, sendo evoluído posteriormente em diagramas de classe.</p>
