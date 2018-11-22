@@ -7,7 +7,8 @@
 | 22/11/2018 | 0.4 | Atualização diagrama de Classe | Lucas Pereira |
 | 22/11/2018 | 0.5 | Atualização diagrama de Classe | Lucas Pereira |
 | 22/11/2018 | 0.6 | Atualização diagrama de Classe | Lucas Siqueira |
-| 22/11/2018 | 0.7 | Adição da data de criação das versões do diagrama e link do drive | Lucas Pereira |
+| 22/11/2018 | 0.7 | Adição da data de criação das versões do diagrama | Lucas Pereira |
+| 22/11/2018 | 0.8 | Adição de link para imagem ampliada | Lucas Siqueira |
 ___
 
 ## Sumário
@@ -36,24 +37,28 @@ Nossos diagramas foram feitos com a ferramenta [LucidChart](https://www.lucidcha
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V2.png)
 
+
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/diagramas_de_classe/Diagrama_de_Dominio_V1.png)
+
+
 ### Versão 0.2 - 08/11/2018
 <p align="justify"><i>Autores: Lucas Pereira e Lucas Siqueira</i></p>
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V3.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/diagramas_de_classe/Diagrama_de_Dominio_V3.png)
 
 ### Versão 0.3 - 21/11/2018
 <p align="justify"><i>Autores: Lucas Siqueira</i></p>
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V4.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/diagramas_de_classe/Diagrama_de_Dominio_V4.png)
+
 
 ### Versão 0.4 - 21/11/2018
 <p align="justify"><i>Autores: Lucas Siqueira</i></p>
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V5.png)
-
-### PDFs
-
-Para poder ver as imagens de forma ampliada e em formato pdf acesse nossa [pasta](https://drive.google.com/open?id=12pjWmP7Y0omin-NBESAajvjLBeD7-43U) de versionamento do artefato no [Drive](https://drive.google.com/).
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/diagramas_de_classe/Diagrama_de_Dominio_V5.png)
 
 ## 3. Referências
 >[1] - UML Diagrams. UML Class and Object Diagrams Overview .Disponível em https://www.uml-diagrams.org/class-diagrams-overview.html.
