@@ -45,17 +45,17 @@
 
 ![](./img/baseline/V2/V2_Baseline_de_Requisitos-Sheet1-1.png)
 
-[Imagem Ampliada]()
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/baseline/V2/V2_Baseline_de_Requisitos-Sheet1-1.png)
 
 
 ![](./img/baseline/V2/V2_Baseline_de_Requisitos-Sheet1-2.png)
 
-[Imagem Ampliada]()
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/baseline/V2/V2_Baseline_de_Requisitos-Sheet1-2.png)
 
 
 ![](./img/baseline/V2/V2_Baseline_de_Requisitos-Sheet1-3.png)
 
-[Imagem Ampliada]()
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/baseline/V2/V2_Baseline_de_Requisitos-Sheet1-3.png)
 
 
 ## 3. Referências
