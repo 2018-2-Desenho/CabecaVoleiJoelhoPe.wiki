@@ -8,6 +8,7 @@
 |29/08/2018|0.1|Criação do Documento|Thiago Ferreira|
 |19/09/2018|0.2|Adição Introdução do Documento|Thiago Ferreira|
 |04/10/2018|0.3|Adição dos Recursos Humanos, Equipamentos e Total|Paulo Lopes|
+|22/11/2018|0.4|Adição das Referências| Paulo Lopes|
 
 ## Sumário
 
@@ -15,6 +16,7 @@
 2. [Recursos Humanos](#2-recursos-humanos)</br>
 3. [Equipamento](#3-equipamento)</br>
 4. [Total](#4-total)</br>
+5. [Referências](5-referências)<br/>
 
 
 ## 1. Introdução
@@ -60,3 +62,6 @@ custo do aluno por hora = 11.510/408 = R$ 28,21
 |Recursos Humanos|R$ 25.896,78|
 |Equipamentos|R$ 26.639,64|
 |<strong>Total</strong>|R$ 52.536,42|
+
+## 5. Referências
+>[1] [Orçamento do Projeto - Classificação de Risco Pediátrico](https://github.com/fga-eps-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Orçamento)
