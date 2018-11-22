@@ -7,6 +7,7 @@
 | 06/08/2018 | 0.2 | Adicionando Politica de Commits, de Branches, Aprovação de Código e Uso de Issues | Guilherme Marques e Lucas Penido |
 | 06/08/2018 | 0.3 | Adicionando tópicos de Introdução e Ferramentas| Lucas Pereira |
 | 10/09/2018 | 0.4 | Adicionando diagrama de integração entre as ferramentas | Lucas Penido |
+| 22/11/2018 | 0.5 | Atualizando documento com as reais ferramentas utilizadas| Guilherme Marques |
 
 # Sumário
 
@@ -32,10 +33,8 @@
 |:----:|:------:|:---------:|
 | Git | - | Ferramenta para versionamento |
 | GitHub | - | Local para hospedagem do repositório do projeto |
-| Atom | - | Editor de texto |
+| NetBeans IDE | - | Editor de texto |
 | CodeClimate | - | Ferramenta para análise estática do código, execução da switch e geração dos relatórios de testes |
-| Travis | - | Ferramenta de integração contínua |
-| Maven | 3.5.4 |  Ferramenta de gerenciamento e compreensão |
 
 ### 2.1 Git
 
@@ -45,25 +44,18 @@
 
 <p align = "justify">Ferramenta utilizada para a hospedagem do repositório, controle de versão, revisão de código, marcação de atividades para os membros de time e documentação do projeto.</p>
 
-### 2.3 Atom
+### 2.3 NetBeans IDE
 
-<p align = "justify">Editor de texto adotado como padrão pela equipe. É utilizado devido aos seus plugins que auxiliam de maneira eficiente no gerenciamento da equipe.</p>
+<p align = "justify">IDE adotada como padrão pela equipe. É utilizada por conta de suas ferramentas e uma ótima integração com Java que auxiliam de maneira eficiente no gerenciamento da equipe.</p>
 
 ### 2.4 CodeClimate
 
 <p align = "justify">Ferramenta utilizada para análise estática de código, execução de suítes de teste e para geração de relatórios dos mesmos. Tem como objetivo facilitar a visualização dos dados obtidos através dos testes e da análise estática de código. Sua escolha se deu devido a sua simplicidade de utilização, além disso possui um diferencial crucial: sua integração com o Github.</p>
 
-### 2.5 TravisCI
-
-<p align = "justify">Ferramenta utilizada para realizar a integração contínua. É através dela que os testes serão executados a cada envio de atualização das branchs(push). O Travis CI também será de extrema importância na checagem de Pull Requests.</p>
-
-### 2.6 Maven
-
-<p align = "justify">É uma ferramenta de gerenciamento de dependências e do ciclo de vida de projetos de software no sentido técnico. Vai nos ajudar com o controle das dependências e também na execução do projeto e dos testes localmente.</p>
 
 ## 3. Diagrama de integração entre as ferramentas
 
-![](img/gcs/IntegracaoFerramentas.png)
+![Versão 2](img/gcs/IntegracaoFerramentas.png)
 
 ## 4. Políticas
 
@@ -80,21 +72,19 @@ Os commits devem ser criados logo em seguida à implementação de uma funcional
 
 ### 4.2 Política de Branches
 
-![](img/gcs/PoliticaBranchs.png)
+![](img/gcs/PoliticaBranchsV2.png)
 
-<p align = "justify">O repositório do projeto terá duas branches principais, sendo uma a branch estável, a <i>Master</i> e outra a branch de desenvolvimento, a <i>Devel</i>.</p>
+<p align = "justify">O repositório do projeto terá uma branch principal, sendo ela a branch estável, a <i>Master</i>.</p>
 
-<p align = "justify">A Master será a branch estável do projeto, sendo ela proveniente da Devel quando o pull request for aprovado. Por decisão da equipe na politica de branches, nenhum membro será autorizado a fazer commits diretamente na Master.</p>
+<p align = "justify">A Master será a branch estável do projeto, sendo ela proveniente da Devel quando o pull request for aprovado. Por decisão da equipe na politica de branches, nenhum membro será autorizado a fazer commits diretamente na <i>Master</i>.</p>
 
-<p align = "justify">A Devel será a branch de desenvolvimento, onde todas as funcionalidades serão integradas para depois serem passadas para a Master.</p>
-
-<p align = "justify">As branches auxiliares são para a criação das funcionalidades. Cada User History terá sua propria branch, criada a partir da Devel e terá como nomenclatura o seguinte padrão: </p>
+<p align = "justify">As branches auxiliares são para a criação das funcionalidades. Cada <i>User History</i> terá sua propria branch, criada a partir da <i>Master</i> e terá como nomenclatura o seguinte padrão: </p>
 
 ``` US[ID da User Story no backlog]-[Nome da User Story] ```
 
 ### 4.3 Política de Aprovação do Código
 
-<p align = "justify"> Para a aprovação do código, esse deve estar todo funcional e de acordo com a folha de estilo. Após a conclusão das funcionalidade criadas nas branches auxiliares devem ser integradas à Devel. Quando uma funcionalidade integrada à Devel estiver estável e testada, deverá ser realizado um pull request para a Master. O label desse pull request deve ser igual ao nome da história de usuário desenvolvida.</p>
+<p align = "justify"> Para a aprovação do código, esse deve estar todo funcional e de acordo com a folha de estilo. Após a conclusão das funcionalidade criadas nas branches auxiliares devem ser integradas à <i>Master</i>. Quando uma funcionalidade estiver estável e testada, deverá ser realizado um pull request para a <i>Master</i>. O label desse pull request deve ser igual ao nome da história de usuário desenvolvida e um comentário com <i>Resolved</i> #numero-da-branch.</p>
 
 <p align = "justify">Qualquer pessoa tem a permissão para verificar e aprovar os pull requests. Caso as especificações definidas não tenham sido atendidas o mesmo deverá ser recusado.</p>
 
