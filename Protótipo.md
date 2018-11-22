@@ -31,4 +31,4 @@ No menu principal, o usuário possui 5 opções:
 
 ## 3. Referências
 
-- [1] http://startupsorocaba.com/startup-sorocaba-o-que-sao-prototipos-de-baixa-e-alta-fidelidade/
+>[1] VIEIRA, Danielle. Startup Sorocaba: O que são protótipos de baixa e alta fidelidade?. Disponível em http://startupsorocaba.com/startup-sorocaba-o-que-sao-prototipos-de-baixa-e-alta-fidelidade/
