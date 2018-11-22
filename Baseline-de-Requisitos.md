@@ -29,32 +29,26 @@
 <p align="justify">Primeira versão da baseline de requisitos conforme escopo inicial</p>
 
 ![](./img/baseline/V1/V1_Baseline_de_Requisitos-Sheet1-1.png)
-
 [Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/baseline/V1/V1_Baseline_de_Requisitos-Sheet1-1.png)
 
 ![](./img/baseline/V1/V1_Baseline_de_Requisitos-Sheet1-2.png)
-
 [Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/baseline/V1/V1_Baseline_de_Requisitos-Sheet1-2.png)
 
 ![](./img/baseline/V1/V1_Baseline_de_Requisitos-Sheet1-3.png)
-
 [Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/baseline/V1/V1_Baseline_de_Requisitos-Sheet1-3.png)
 
 ### Versão 0.2
 <p align="justify">Segunda versão da baseline de requisitos. Os requisitos em <b>vermelho</b> não foram implementados.</p>
 
 ![](./img/baseline/V2/V2_Baseline_de_Requisitos-Sheet1-1.png)
-
 [Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/baseline/V2/V2_Baseline_de_Requisitos-Sheet1-1.png)
 
 
 ![](./img/baseline/V2/V2_Baseline_de_Requisitos-Sheet1-2.png)
-
 [Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/baseline/V2/V2_Baseline_de_Requisitos-Sheet1-2.png)
 
 
 ![](./img/baseline/V2/V2_Baseline_de_Requisitos-Sheet1-3.png)
-
 [Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/baseline/V2/V2_Baseline_de_Requisitos-Sheet1-3.png)
 
 
