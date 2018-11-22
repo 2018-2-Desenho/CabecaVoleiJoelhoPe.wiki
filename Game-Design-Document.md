@@ -184,7 +184,7 @@ A princípio o jogo não contará com editor de níveis
 
 ### 4.3.3 Animação dos personagens não jogáveis
 <p align="justify">Os personagens não jogáveis estarão somente no modo single-player e também possuirão a animação de chutar a bola.</p>
-<p align="justify">Devido à não implementação do modo single-player, o jogo não terá personagem não jogáveis.</p>
+<p align="justify">Devido à não implementação do modo single-player, o jogo não terá personagens não jogáveis.</p>
 
 # 5. Créditos
 Baseado no template criado por:
