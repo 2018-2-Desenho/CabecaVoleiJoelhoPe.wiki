@@ -35,17 +35,17 @@ Nossos diagramas foram feitos com a ferramenta [LucidChart](https://www.lucidcha
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V2.png)
 
-### Versão 0.2 - 02/11/2018
-<p align="justify"><i>Autores: Lucas Pereira</i></p>
+### Versão 0.2 - 08/11/2018
+<p align="justify"><i>Autores: Lucas Pereira e Lucas Siqueira</i></p>
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V3.png)
 
-### Versão 0.3 - --/--/2018
+### Versão 0.3 - 21/11/2018
 <p align="justify"><i>Autores: Lucas Siqueira</i></p>
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V4.png)
 
-### Versão 0.4 - --/--/2018
+### Versão 0.4 - 21/11/2018
 <p align="justify"><i>Autores: Lucas Siqueira</i></p>
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V5.png)
