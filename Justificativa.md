@@ -17,7 +17,7 @@
 <p align="justify">Os menus da camada de apresentação podem ser vistos executando o método <i>Main</i> da classe <i>Apresentacao</i> presente no pacote <i>apresentacao</i>.</p>
 
 ## Alterações nas regras do jogo
-<p align="justify">Novamente devido ao contexto da equipe e prazos, houveram as seguintes regras sofreram alterações e/ou não foram implementadas:</p>
+<p align="justify">Novamente devido ao contexto da equipe e prazos, as seguintes regras sofreram alterações e/ou não foram implementadas:</p>
 
 - 3 toques
 - Vantagem de 2 pontos
@@ -25,7 +25,7 @@
 
 <p align="justify"> Como o jogo está funcionando:</p>
 
-- O ponto se encerra quando a bola atinge o chão;
+- O ponto é contabilizado quando a bola atinge o chão;
 
 
 - A partida se encerra quando um dos jogadores obtém 7 pontos primeiro, não havendo mais a diferença de dois no caso de placar 6-6;
