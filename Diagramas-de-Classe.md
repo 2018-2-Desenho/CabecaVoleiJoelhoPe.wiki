@@ -6,6 +6,7 @@
 | 22/11/2018 | 0.3 | Adição diagrama de Domínio | Lucas Pereira e Guilherme Marques |
 | 22/11/2018 | 0.4 | Atualização diagrama de Classe | Lucas Pereira |
 | 22/11/2018 | 0.5 | Atualização diagrama de Classe | Lucas Pereira |
+| 22/11/2018 | 0.6 | Atualização diagrama de Classe | Lucas Siqueira |
 ___
 
 ## Sumário
@@ -38,6 +39,16 @@ Nossos diagramas foram feitos com a ferramenta [LucidChart](https://www.lucidcha
 <p align="justify"><i>Autores: Lucas Pereira</i></p>
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V3.png)
+
+### Versão 0.3 - --/--/2018
+<p align="justify"><i>Autores: Lucas Siqueira</i></p>
+
+![](./img/diagramas_de_classe/Diagrama_de_Dominio_V4.png)
+
+### Versão 0.4 - --/--/2018
+<p align="justify"><i>Autores: Lucas Siqueira</i></p>
+
+![](./img/diagramas_de_classe/Diagrama_de_Dominio_V5.png)
 
 ## 3. Referências
 >[1] - UML Diagrams. UML Class and Object Diagrams Overview .Disponível em https://www.uml-diagrams.org/class-diagrams-overview.html.
