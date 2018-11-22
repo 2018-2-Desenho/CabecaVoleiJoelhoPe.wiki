@@ -90,6 +90,6 @@ Após o encerramento da partida o usuário tem a seguinte opção:
 
 ## 5. Referências
 
->[1] Slide requisitos aula 07- Professores: Milene Serrano e Maurício Serrano
->[2] Sports Heads Volleyball. Disponível em http://www.clickjogos.com.br/jogos/sports-heads-volleyball/
->[3] Crab Ball. Disponível em http://www.clickjogos.com.br/Jogos-online/Esportes/Crab-Ball/
+>[1]  Slide da aula 07 da disciplina de Requisitos de Software da UnB-Gama - Professores: Milene Serrano e Maurício Serrano  
+>[2] Sports Heads Volleyball. Disponível em http://www.clickjogos.com.br/jogos/sports-heads-volleyball/  
+>[3] Crab Ball. Disponível em http://www.clickjogos.com.br/Jogos-online/Esportes/Crab-Ball/ 
