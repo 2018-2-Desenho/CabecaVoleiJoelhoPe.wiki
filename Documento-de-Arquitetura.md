@@ -16,6 +16,7 @@
 | 22/11/2018 | 1.3 | Versão 0.3 do diagrama de pacotes| Lucas Lermen |
 | 22/11/2018 | 1.4 | Adição de tabela para especificação resumida dos casos de uso | Lucas Pereira |
 | 22/11/2018 | 1.5 | Adição da especificação resumida dos casos de uso UC04, UC05, UC06 e UC07| Lucas Pereira |
+| 22/11/2018 | 1.6 | Adição da especificação resumida dos casos de uso UC01, UC02 e UC03| Lucas Siqueira |
 
 ## Sumário
 
@@ -121,9 +122,9 @@ Autores: Gabriela Moraes e Lucas Lermen
 
 | Caso de Uso | Visão Geral |
 |:--:|:--:|
-| UC01 - Escolher Arena |  |
-| UC02 - Escolher Personagem |  | 
-| UC03 - Jogar |  | 
+| UC01 - Escolher Arena | O usuário do jogo pode escolher qual arena deseja jogar entre oito opções. |
+| UC02 - Escolher Personagem | Os usuários do jogo podem escolher qual personagem cada um irá utilizar, primeiro será a escolha do jogador1 e depois do jogador2, é disponibilizado oito opções de personagem, sendo que não há limitação na escolha, ou seja, os jogadores podem escolher o mesmo personagem. | 
+| UC03 - Jogar | Após escolher a arena e os personagem o jogo é iniciado, nessa opção os jogadores disputam uma partida de futêvolei controlando seus personagens a partir de comandos do teclado, onde cada ponto é contado quando a bola atinge o chão do lado do adversário, esse caso de uso é encerrado quando a pontução de um dos jogadores chega em sete. | 
 | UC04 - Obter Ajuda | O Usuário do jogo pode acessar a opção "Obter Ajuda" no menu para visualizar o objetivo do jogo, as regras e os comandos disponíveis no teclado. |
 | UC05 - Alterar Configurações | O Usuário do jogo pode acessar a opção "Alterar Configurações" no menu para poder gerenciar o som do jogo, aumentando, diminuindo ou desligando. |
 | UC06 - Consultar Créditos | O Usuário do jogo pode acessar a opção "Consultar Créditos" no menu para visualizar créditos sobre imagens, sprites e desenvolvedores. |
