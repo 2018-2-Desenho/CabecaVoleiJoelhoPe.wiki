@@ -40,4 +40,4 @@
 
 
 ## 3. Referências
-- [1] Slide 32 e 33 da aula 07 da disciplina de Requisitos de Software da UnB-Gama - Professores: Milene Serrano e Maurício Serrano
+>[1] Slide 32 e 33 da aula 07 da disciplina de Requisitos de Software da UnB-Gama - Professores: Milene Serrano e Maurício Serrano
