@@ -7,7 +7,7 @@
 | 06/08/2018 | 0.2 | Adicionando Politica de Commits, de Branches, Aprovação de Código e Uso de Issues | Guilherme Marques e Lucas Penido |
 | 06/08/2018 | 0.3 | Adicionando tópicos de Introdução e Ferramentas| Lucas Pereira |
 | 10/09/2018 | 0.4 | Adicionando diagrama de integração entre as ferramentas | Lucas Penido |
-| 22/11/2018 | 0.5 | Atualizando documento com as ferramentas utilizadas e adicionando conclusão| Guilherme Marques |
+| 22/11/2018 | 0.5 | Atualizando documento com as ferramentas utilizadas| Guilherme Marques |
 
 # Sumário
 
@@ -113,16 +113,3 @@ Os commits devem ser criados logo em seguida à implementação de uma funcional
 <p align = "justify"> O padrão do nome das issues terá o seguinte formato: US< número da história>-< Nome definido para a história pela equipe >. </p>
 
 * Exemplo : "US01-UserStories".
-
-### 6. Conclusão (Após a finalização do projeto)
-
-<p align = "justify">O Plano de Gestão de Configuração de Software, teve que ser atualizado durante o semestre por conta da dificuldade das ferramenta e da ineficiencia delas em cumprir seus papeis. Algumas ferramentas de integração também foram retiradas por decisão do grupo, pois algumas dessas ferramentas não seriam utilizadas e portanto não faria sentido mante-las</p>
-
-
-<p align = "justify">Mudanças feitas: </p>
-
-* O Atom foi substituido pelo NetBeans por conta da integração dele com Java e as ferramentas já prontas da IDE NetBeans.
-
-* As ferramentas Maven e Travis CI foram retiradas, pois não iriamos utiliza-las.
-
-* A Política de Branchs também foi mudada para se adequar melhor à disciplina.
