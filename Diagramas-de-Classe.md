@@ -34,4 +34,4 @@ ___
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_V3.png)
 
 ## 3. Referências
->[1] - UML Diagrams.Disponível em: https://www.uml-diagrams.org/class-diagrams-overview.html. Acessado em 12/11/2018.
+>[1] - UML Diagrams. UML Class and Object Diagrams Overview .Disponível em https://www.uml-diagrams.org/class-diagrams-overview.html.
