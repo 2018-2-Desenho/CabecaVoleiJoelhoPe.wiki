@@ -30,18 +30,33 @@
 
 ![](./img/baseline/V1/V1_Baseline_de_Requisitos-Sheet1-1.png)
 
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/baseline/V1/V1_Baseline_de_Requisitos-Sheet1-1.png)
+
 ![](./img/baseline/V1/V1_Baseline_de_Requisitos-Sheet1-2.png)
 
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/baseline/V1/V1_Baseline_de_Requisitos-Sheet1-2.png)
+
 ![](./img/baseline/V1/V1_Baseline_de_Requisitos-Sheet1-3.png)
+
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/baseline/V1/V1_Baseline_de_Requisitos-Sheet1-3.png)
 
 ### Versão 0.2
 <p align="justify">Segunda versão da baseline de requisitos. Os requisitos em <b>vermelho</b> não foram implementados.</p>
 
 ![](./img/baseline/V2/V2_Baseline_de_Requisitos-Sheet1-1.png)
 
+[Imagem Ampliada]()
+
+
 ![](./img/baseline/V2/V2_Baseline_de_Requisitos-Sheet1-2.png)
 
+[Imagem Ampliada]()
+
+
 ![](./img/baseline/V2/V2_Baseline_de_Requisitos-Sheet1-3.png)
+
+[Imagem Ampliada]()
+
 
 ## 3. Referências
 >[1] FUNPAR. Criação de uma Baseline. Disponivel em <http://www.funpar.ufpr.br:8080/rup/process/workflow/conf_mgt/co_basel.htm> 
