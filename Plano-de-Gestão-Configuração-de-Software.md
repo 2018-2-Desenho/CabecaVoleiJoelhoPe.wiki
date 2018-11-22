@@ -78,12 +78,13 @@ Os commits devem ser criados logo em seguida à implementação de uma funcional
 
 ### 4.2 Política de Branches
 
+## Versão 0.1
+
 ![](img/gcs/PoliticaBranchs.png)
-<p align="center">Versão 1</p>
+
+## Versão 0.2
 
 ![](img/gcs/PoliticaBranchsV2.png)
-<p align="center">Versão 2</p>
-
 
 <p align = "justify">O repositório do projeto terá uma branch principal, sendo ela a branch estável, a <i>Master</i>.</p>
 
