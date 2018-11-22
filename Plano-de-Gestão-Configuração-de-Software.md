@@ -55,16 +55,13 @@
 
 ## 3. Diagrama de integração entre as ferramentas
 
-<<<<<<< HEAD
+## Versão 0.1
+
 ![Versão 1](img/gcs/IntegracaoFerramentas.png)
 
-<p align="center">Versão 1</p>
+## Versão 0.2
 
 ![Versão 2](img/gcs/IntegracaoFerramentasV2.png)
-<p align="center">Versão 2</p>
-=======
-![Versão 2](img/gcs/IntegracaoFerramentasV2.png)
->>>>>>> 05905ced7afdc99f55f2ef0ac65e5810ddfdbef8
 
 ## 4. Políticas
 
