@@ -6,6 +6,7 @@
 ## Adequações na metodologia
 
 ## Restrição na plataforma Linux
+<p align="justify">A equipe testou o funcionamento do jogo na plataforma Linux e o mesmo não está funcionando adequadamente. Logo, a plataforma almejada pela equipe é somente o Windows.</p>
 
 ## Retirada do modo Single-Player
 
