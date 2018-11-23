@@ -8,7 +8,7 @@
 | 22/11/2018 | 0.5 | Atualização diagrama de Classe | Lucas Pereira |
 | 22/11/2018 | 0.6 | Atualização diagrama de Classe | Lucas Siqueira |
 | 22/11/2018 | 0.7 | Adição da data de criação das versões do diagrama | Lucas Pereira |
-| 22/11/2018 | 0.8 | Adição de link para imagem ampliada | Lucas Siqueira |
+| 22/11/2018 | 0.8 | Adição de link para imagem ampliada | Lucas Pereira |
 ___
 
 ## Sumário
