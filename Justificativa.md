@@ -1,7 +1,7 @@
 ## Histórico de revisão
 | Data | Versão | Descrição | Autor(es) |
 |:--:|:--:|:--:|:--:|
-| 21/11/2018 | 0.1 | Criação do documento | Gabriela Moraes |
+| 21/11/2018 | 0.1 | Criação do documento, Contexto da equipe, Retirada do modo Single-Player, Restrição na plataforma Linux, Falha na integração com a camada de Apresentação e Alterações nas regras do jogo | Gabriela Moraes |
 | 22/11/2018 | 0.2 | Alterações dos comandos | Lucas Penido |
 | 22/11/2018 | 0.3 | Alterações no gcs | Guilherme Marques |
 
