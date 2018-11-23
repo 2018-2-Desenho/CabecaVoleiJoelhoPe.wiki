@@ -161,7 +161,7 @@ Esse diagrama apresenta, em <b>vermelho</b>, as ligações que não puderam ser 
 <p align="justify">O diagrama abaixo apresenta, dentro da visão divida em pacotes, quais classes estão contidas dentro de cada pacote.  
 Autores: Lucas Lermen, Lucas Siqueira e Paulo Lopes
 
-![](./img/diagramas/DiagramaPacotes_Classes.png)
+![](./img/diagramas_de_classe/DiagramaPacotes_Classes.png)
 
 As versões do diagrama de classes podem ser vizualizadas [aqui](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Diagramas-de-Classe).
 
