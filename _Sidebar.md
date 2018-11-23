@@ -65,8 +65,6 @@ ___
 - [[:heavy_check_mark: Sprint 8 | Sprint 8]]
 - [[:heavy_check_mark: Sprint 9 | Sprint 9]]
 
-##### Documentos
-
 
 ##### Modelos
 - [[:book: Modelo de Ata de Reunião | Modelo de Ata de Reunião ]]
