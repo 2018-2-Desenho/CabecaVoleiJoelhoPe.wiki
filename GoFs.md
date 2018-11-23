@@ -55,7 +55,7 @@ Os GoF's são padrões documentados no livro escrito em 1995 pela gangue de quat
  * ImageManager,
  * InputManager.
 
-![](./img/GOFS/Diagrama_de_Dominio_Singleton_AudioManager.png)
+![](./img/GOFS/Diagrama_de_Dominio_Singleton_AudioManager.png | width=100)
 
 ![](./img/GOFS/Diagrama_de_Dominio_Singleton_FontManager.png)
 
