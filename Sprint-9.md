@@ -25,10 +25,10 @@
 
 Tarefas|Status
 --|--
-TS06 - Integrar Menus ||
-TS07 - Aplicar padrão de projeto Builder ||
-TS08 - Aplicar padrão State no Player ||
-Refatorar e atualizar documentação ||
-Refatorar e atualizar diagrama de classes ||
+TS06 - Integrar Menus |Não concluído|
+TS07 - Aplicar padrão de projeto Builder |Concluído|
+TS08 - Aplicar padrão State no Player |Concluído|
+Refatorar e atualizar documentação |Concluído|
+Refatorar e atualizar diagrama de classes |Concluído|
 
 ### 3.2 Retrospectiva Coletiva
