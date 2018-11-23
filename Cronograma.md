@@ -34,7 +34,7 @@ ___
 ### 2.3. Versão 0.3
 <p align="justify"> Terceira versão do cronograma. O grupo estava enfrentando problemas de comunicação e para mitigar o problema foi estabelecido uma reunião fixa as segundas-feiras, o que acarretou na mudança do cronograma para as sprints terem seu término na segunda-feira.</p>
 
-![](img/cronograma/CronogramaProjetoDesenho04.png)
+![](./img/cronograma/CronogramaProjetoDesenho04.png)
 
 ## 3. Referências
 >[1] SIGNIFICADOS. Significado de cronograma. Disponível em https://www.significados.com.br/cronograma/
