@@ -32,6 +32,11 @@ Os GoF's são padrões documentados no livro escrito em 1995 pela gangue de quat
  * AbstractGameBuilder,
  * GameBuilder.
 
+![](./img/GOFS/Diagrama_de_Dominio_Builder.png)
+
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/GOFS/Diagrama_de_Dominio_Builder.png)
+
+
 ## State
 <p align="justify">O <i>State</i> é um padrão de projeto comportamental que altera seus comportamento entre estados pré-definidos.</p>
 
