@@ -68,7 +68,7 @@ Nossos diagramas foram feitos com a ferramenta [LucidChart](https://www.lucidcha
 <p align="justify"><i>Autores: Todo grupo</i></p>
 
 ![](./img/diagramas_de_classe/Diagrama_de_Domínio_VF.png)
-[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/diagramas_de_classe/Diagrama_de_Domínio_VF.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/diagramas_de_classe/Diagrama_de_Dominio_VF.png)
 
 
 ## 3. Referências
