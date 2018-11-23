@@ -5,6 +5,7 @@ Data|Descrição|Versão|Autor(es)
 20/11/2018| 0.2| Adição Introdução do documento| Thiago Ferreira
 21/11/2018| 0.3| Estruturação Documento e descrição GoF's| Thiago Ferreira
 22/11/2018| 0.4| Adicionando introdução dos padrões e as listas das classes que estão usando os mesmos| Guilherme Marques
+22/11/2018| 0.5| Pequenas adições| Lucas Pereira
 
 ## Introdução
 Este artefato é responsável por documentar e explicitar os padrões arquiteturais aplicados no projeto da disciplina de Desenho e Arquitetura de Software. Os padrões GoF's aqui registrados são expostos com uma explicação do porque estes foram utilizados, juntamente com o código referente a aplicação do mesmo, sua diagramação adaptada ao código e uma breve explicação do propósito deste.
@@ -26,6 +27,7 @@ Os GoF's são padrões documentados no livro escrito em 1995 pela gangue de quat
 
 <p align="justify">As classes que possuem esse padrão são:</p>
  
+ * GameBuilderDirector,
  * AbstractGameBuilder,
  * GameBuilder.
 
@@ -63,6 +65,7 @@ Os GoF's são padrões documentados no livro escrito em 1995 pela gangue de quat
 
 <p align="justify">As classes que possuem esse padrão são:</p>
 
+ * CollisionDetectorDynamic,
  * ColisionDetector.
 
 ## Strategy
@@ -71,3 +74,5 @@ Os GoF's são padrões documentados no livro escrito em 1995 pela gangue de quat
 <p align="justify">As classes que possuem esse padrão são:</p>
 
  * BufferStrategy.
+
+Obs: Essa é uma classe interna do JDK da linguagem java, apenas estamos destacando que essa classe implementa o padrão Strategy.
