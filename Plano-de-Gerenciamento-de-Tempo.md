@@ -44,6 +44,7 @@
 ### 2.4. Estimar as durações das atividades
 <p align="justify">Processo que realiza a estimativa do número de períodos de trabalho que serão necessários para terminar atividades específicas e com os recursos estimados. [5]</p>
 <p align="justify">A estimativa das durações das atividades será feita por meio de pontuações nas reuniões de planejamento das sprints.</p>
+<p align="justify">A pontuação de histórias havia sido pré-estabelecida no primeiro desenho da metodologia, porém o grupo não utilizou esse método levando a sua retirada da metodologia, logo a estimativa das durações das atividades foi feita considerando o conhecimento e tempo de sprint.</p>
 
 ### 2.5. Desenvolver o cronograma
 <p align="justify">Processo que realiza a análise das sequências das atividades, suas durações, recursos necessários e restrições do cronograma visando assim criar o modelo do cronograma do projeto. [5]</p>
