@@ -17,6 +17,7 @@
 | 22/11/2018 | 1.4 | Adição de tabela para especificação resumida dos casos de uso | Lucas Pereira |
 | 22/11/2018 | 1.5 | Adição da especificação resumida dos casos de uso UC04, UC05, UC06 e UC07| Lucas Pereira |
 | 22/11/2018 | 1.6 | Adição da especificação resumida dos casos de uso UC01, UC02 e UC03| Lucas Siqueira |
+| 22/11/2018 | 1.7 | Adição do diagrama de pacotes/classes | Lucas Lermen |
 
 ## Sumário
 
@@ -157,6 +158,10 @@ Esse diagrama apresenta, em <b>vermelho</b>, as ligações que não puderam ser 
 
 
 ## 5.2.1 Classes
+<p align="justify">O diagrama abaixo apresenta, dentro da visão divida em pacotes, quais classes estão contidas dentro de cada pacote.  
+Autores: Lucas Lermen, Lucas Siqueira e Paulo Lopes
+
+![](./img/diagramas/DiagramaPacotes_Classes.png)
 
 As versões do diagrama de classes podem ser vizualizadas [aqui](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Diagramas-de-Classe).
 
