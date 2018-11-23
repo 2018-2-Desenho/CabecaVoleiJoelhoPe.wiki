@@ -15,7 +15,7 @@ O catálogo de princípios GRASP (General Responsibility Assignment Software Pri
 
 ## GRASP's Presentes no Projeto
 
-#### Criação
+#### Criador
 
 A criação de objetos é uma das atividades mais comuns em um sistema orientado a objetos. Qual classe é responsável por criar objetos é uma propriedade fundamental do relacionamento entre objetos de classes particulares.
 
