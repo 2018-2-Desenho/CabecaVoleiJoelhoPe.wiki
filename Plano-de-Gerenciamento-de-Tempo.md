@@ -59,7 +59,7 @@
 
 ## 4. Nível de precisão necessário e unidades de medida que serão utilizadas
 <p align="justify">Para o cronograma não será necessário um alto nível de precisão. As atividades serão estimadas em horas por meio da utilização de pontuação para as histórias de usuário e em dias por meio da divisão em sprints. </p>
-
+<p align="justify">A unidade de horas não foi utilizada. </p>
 
 ## 5. Cronograma do projeto
 O cronograma do projeto está Disponível no link: [Cronograma](https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Cronograma)
