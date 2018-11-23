@@ -25,7 +25,7 @@
 
 ### Menu Configurações
 
-![](./img/prints_dos_menus/print_MenuConfigurações.png)
+![](./img/prints_dos_menus/print_MenuConfiguracoes.png)
 
 ### Menu Ajuda
 
