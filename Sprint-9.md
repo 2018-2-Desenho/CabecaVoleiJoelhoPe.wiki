@@ -32,3 +32,4 @@ Refatorar e atualizar documentação |Concluído|
 Refatorar e atualizar diagrama de classes |Concluído|
 
 ### 3.2 Retrospectiva Coletiva
+O grupo conseguiu, apesar dos prazos apertados, entregar um projeto estável e apresentável. Ocorreu um esforço notável em que todos os integrantes do grupo deram o máximo para concluir a entrega do projeto. Porém, chegou-se a um consenso de que esse esforço todo não seria necessário se as sprints anteriores tivessem sido melhor conduzidas.
