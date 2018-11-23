@@ -31,7 +31,7 @@
 # Aspectos de reutilização do Cabeça Vôlei Joelho e Pé
 <p align="justify">A arquitetura proposta não pode ser classificada como um framework em sua totalidade, porém possui diversos aspectos similares.
 
-<p align="justify">Se fosse estendida para um framework seria do tipo **Caixa Branca**, já que a reutilização estaria nos pontos flexíveis ou hot-spots que seriam os padrões de projeto aplicados.</p> 
+<p align="justify">Se fosse estendida para um framework seria do tipo <b>Caixa Branca</b>, já que a reutilização estaria nos pontos flexíveis ou hot-spots que seriam os padrões de projeto aplicados.</p> 
 
 <p align="justify">Esses pontos flexíveis de reutilização podem ser visualizados <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Diagramas-de-Classe">clicando aqui</a> </p>
 
