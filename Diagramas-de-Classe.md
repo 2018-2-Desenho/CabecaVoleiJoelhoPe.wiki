@@ -9,6 +9,7 @@
 | 22/11/2018 | 0.6 | Atualização diagrama de Classe | Lucas Siqueira |
 | 22/11/2018 | 0.7 | Adição da data de criação das versões do diagrama | Lucas Pereira |
 | 22/11/2018 | 0.8 | Adição de link para imagem ampliada | Lucas Siqueira |
+| 23/11/2018 | 0.9 | Adição de Camada de Apresentação do diagrama | Lucas Penido |
 ___
 
 ## Sumário
@@ -70,6 +71,12 @@ Nossos diagramas foram feitos com a ferramenta [LucidChart](https://www.lucidcha
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_VF.png)
 [Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/diagramas_de_classe/Diagrama_de_Dominio_VF.png)
 
+O diagrama a abaixo representa a camada de apresentação do jogo que não pôde ser integrada com o diagrama à cima devido a limitação com a ferramenta.
+
+<p align="justify"><i>Autores: Lucas Penido</i></p>
+
+![](./img/diagramas_de_classe/Diagrama_em_branco.png)
+[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/diagramas_de_classe/Diagrama_em_branco.png)
 
 ## 3. Referências
 >[1] - UML Diagrams. UML Class and Object Diagrams Overview .Disponível em https://www.uml-diagrams.org/class-diagrams-overview.html.
