@@ -1,3 +1,7 @@
+## Alteração no escopo
+
+<p align="justify">O presente documento foi confeccionado baseado no escopo inicial e durante o desenvolvimento foram realizadas alterações desse escopo. Para verificá-las <a href="https://github.com/2018-2-Desenho/CabecaVoleiJoelhoPe/wiki/Justificativa">clique aqui</a> </p>
+
 ﻿## Histórico de revisão
 | Data | Versão | Descrição | Autor(es) |
 |:--:|:--:|:--:|:--:|
@@ -76,7 +80,6 @@ O diagrama a abaixo representa a camada de apresentação do jogo que não pôde
 <p align="justify"><i>Autores: Lucas Penido</i></p>
 
 ![](./img/diagramas_de_classe/Diagrama_em_branco.png)
-[Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/diagramas_de_classe/Diagrama_em_branco.png)
 
 ## 3. Referências
 >[1] - UML Diagrams. UML Class and Object Diagrams Overview .Disponível em https://www.uml-diagrams.org/class-diagrams-overview.html.
