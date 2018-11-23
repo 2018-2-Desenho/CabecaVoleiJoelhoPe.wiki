@@ -65,7 +65,7 @@ Nossos diagramas foram feitos com a ferramenta [LucidChart](https://www.lucidcha
 [Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/diagramas_de_classe/Diagrama_de_Dominio_V5.png)
 
 ### Versão 0.5 - 22/11/2018
-<p align="justify"><i>Autores: Todo grupo</i></p>
+Autores: Todo grupo
 
 ![](./img/diagramas_de_classe/Diagrama_de_Dominio_VF.png)
 [Imagem Ampliada](https://raw.githubusercontent.com/wiki/2018-2-Desenho/CabecaVoleiJoelhoPe/img/diagramas_de_classe/Diagrama_de_Domínio_VF.png)
