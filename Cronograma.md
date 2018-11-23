@@ -37,4 +37,4 @@ ___
 ![](./img/cronograma/CronogramaProjetoDesenho03.png)
 
 ## 3. Referências
-- [1] https://www.significados.com.br/cronograma/
+>[1] SIGNIFICADOS. Significado de cronograma. Disponível em https://www.significados.com.br/cronograma/
