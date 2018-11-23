@@ -47,6 +47,7 @@ ___
 ___
 #### Dinâmica V - Arquitetura
 - [[:books: Documento de Arquitetura | Documento-de-Arquitetura]]
+- [[:arrows_counterclockwise: Reutilização | Reutilização]]
 ___
 #### Iniciativas Extras
 - [[:speech_balloon: Argumentação | Argumentação]]
@@ -61,8 +62,8 @@ ___
 - [[:heavy_check_mark: Sprint 5 | Sprint 5]]
 - [[:heavy_check_mark: Sprint 6 | Sprint 6]]
 - [[:heavy_check_mark: Sprint 7 | Sprint 7]]
-- [[:heavy_check_mark:Sprint 8 | Sprint 8]]
-- [[:watch: Sprint 9 | Sprint 9]]
+- [[:heavy_check_mark: Sprint 8 | Sprint 8]]
+- [[:heavy_check_mark: Sprint 9 | Sprint 9]]
 
 ##### Documentos
 

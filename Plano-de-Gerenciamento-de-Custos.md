@@ -38,12 +38,12 @@ R$ 5.510,00 por aluno a cada semestre
 
 total de horas = 24 x 17 = 408 horas
 
-custo do aluno por hora = 11.510/408 = R$ 28,21
+custo do aluno por hora = 5.510/408 = R$ 13,50
 
 ||Integrantes|Horas por Semana|Semanas|Preço por Pessoa|Custo no Projeto|
 |---|---|---|---|---|---|
-|Equipe de Projeto|9|6|17|R$ 28,21|R$ 25.896,78|
-|<strong>Total</strong>|||||R$ 25.896,78|
+|Equipe de Projeto|9|6|17|R$ 13,50|R$ 12,393,00|
+|<strong>Total</strong>|||||R$ 12,393,00|
 
 ## 3. Equipamento
 
@@ -59,9 +59,9 @@ custo do aluno por hora = 11.510/408 = R$ 28,21
 
 ||Custo Total|
 |---|---|
-|Recursos Humanos|R$ 25.896,78|
+|Recursos Humanos|R$ 12,393,00|
 |Equipamentos|R$ 26.639,64|
-|<strong>Total</strong>|R$ 52.536,42|
+|<strong>Total</strong>|R$ 39.032,64|
 
 ## 5. Referências
 >[1] [Orçamento do Projeto - Classificação de Risco Pediátrico](https://github.com/fga-eps-mds/2017.2-Classificacao-de-Risco-Pediatrico/wiki/Orçamento)

@@ -22,19 +22,19 @@ ___
 
 ## 2. Cronogramas
 ### 2.1. Versão 0.1
-<p align="justify"> Versão inicial do cronograma, com um detalhamento mais geral das sprints.
+<p align="justify"> Versão inicial do cronograma, com um detalhamento mais geral das sprints.</p>
 
 ![](./img/cronograma/CronogramaProjetoDesenho.png)
 
 ### 2.2. Versão 0.2
-<p align="justify"> Segunda versão do cronograma. Devido a necessidades de projeto, o prazo final da pré-fase/Sprint 0 foi postergado, resultando na diminuição do número de sprints.
+<p align="justify"> Segunda versão do cronograma. Devido a necessidades de projeto, o prazo final da pré-fase/Sprint 0 foi postergado, resultando na diminuição do número de sprints.</p>
 
 ![](./img/cronograma/CronogramaProjetoDesenho02.png)
 
 ### 2.3. Versão 0.3
-<p align="justify"> Terceira versão do cronograma. O grupo estava enfrentando problemas de comunicação e para mitigar o problema foi estabelecido uma reunião fixa as segundas-feiras, o que acarretou na mudança do cronograma para as sprints terem seu término na segunda-feira.
+<p align="justify"> Terceira versão do cronograma. O grupo estava enfrentando problemas de comunicação e para mitigar o problema foi estabelecido uma reunião fixa as segundas-feiras, o que acarretou na mudança do cronograma para as sprints terem seu término na segunda-feira.</p>
 
-![](./img/cronograma/CronogramaProjetoDesenho04.png)
+![](./img/cronograma/CronogramaProjetoDesenho4.png)
 
 ## 3. Referências
 >[1] SIGNIFICADOS. Significado de cronograma. Disponível em https://www.significados.com.br/cronograma/

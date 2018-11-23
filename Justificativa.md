@@ -1,9 +1,9 @@
 ## Histórico de revisão
 | Data | Versão | Descrição | Autor(es) |
 |:--:|:--:|:--:|:--:|
-| 21/11/2018 | 0.1 | Criação do documento | Gabriela Moraes |
+| 21/11/2018 | 0.1 | Criação do documento, Contexto da equipe, Retirada do modo Single-Player, Restrição na plataforma Linux, Falha na integração com a camada de Apresentação e Alterações nas regras do jogo | Gabriela Moraes |
 | 22/11/2018 | 0.2 | Alterações dos comandos | Lucas Penido |
-| 22/11/2018 | 0.3 | Alterações no gcs | Guilherme Marques |
+| 22/11/2018 | 0.3 | Alterações no GCS | Guilherme Marques |
 
 ## Contexto da equipe
 <p align="justify">Nenhum dos integrantes possuía um alto nível de conhecimento em Java e em desenvolvimento de jogos, portanto, a curva de aprendizagem e novos desafios nunca antes enfrentados são fatores que não podem ser desconsiderados.</p>
