@@ -47,6 +47,7 @@ ___
 ___
 #### Dinâmica V - Arquitetura
 - [[:books: Documento de Arquitetura | Documento-de-Arquitetura]]
+- [[:speech_balloon: Reutilização | Reutilização]]
 ___
 #### Iniciativas Extras
 - [[:speech_balloon: Argumentação | Argumentação]]
