@@ -16,7 +16,38 @@
 
 ## Falha na integração com a camada de Apresentação
 <p align="justify">Os menus da camada de <b>apresentação</b> foram desenvolvidos em paralelo ao jogo no intuito de otimizar o prazo e o planejamento, porém por falhas de comunicação foram utilizadas lógicas diferentes. Foram realizadas diversas tentativas de integração e duas reuniões com esse objetivo sem sucesso, então a equipe optou por focar na aplicação de padrões de projeto e arquiteturais, e fazer um menu na classe Main executado no console para demonstrar as funcionalidades de <b>escolha de personagem, escolha de arena, opção de jogar e opção de sair</b> que seriam desempenhadas pelo menu da camada de apresentação.</p>
-<p align="justify">Os menus da camada de apresentação podem ser vistos executando o método <i>Main</i> da classe <i>Apresentacao</i> presente no pacote <i>apresentacao</i>.</p>
+
+<p align="justify">Os menus da camada de apresentação podem ser vistos executando o método <i>Main</i> da classe <i>Apresentacao</i> presente no pacote <i>apresentacao</i>. Demonstração abaixo: </p>
+
+### Menu Principal
+
+![](./img/prints_dos_menus/print_MenuPrincipal.png)
+
+### Menu Configurações
+
+![](./img/prints_dos_menus/print_MenuConfigurações.png)
+
+### Menu Ajuda
+
+![](./img/prints_dos_menus/print_MenuAjuda.png)
+
+### Menu Créditos
+
+![](./img/prints_dos_menus/print_MenuCreditos.png)
+
+### Menu Escolha de Arena
+
+![](./img/prints_dos_menus/print_EscolhaArena.png)
+
+### Menu Escolha do Jogador
+
+- Jogador 1
+
+![](./img/prints_dos_menus/print_EscolhaJogador1.png)
+
+- Jogador 2
+
+![](./img/prints_dos_menus/print_EscolhaJogador2.png)
 
 ## Alterações nas regras do jogo
 <p align="justify">Novamente devido ao contexto da equipe e prazos, as seguintes regras sofreram alterações e/ou não foram implementadas:</p>
